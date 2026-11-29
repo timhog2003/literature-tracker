@@ -1,8 +1,25 @@
 {
-  "date": "2026-11-28",
-  "fetched": "2026-11-28T09:04:08+00:00",
+  "date": "2026-11-29",
+  "fetched": "2026-11-29T08:58:51+00:00",
   "domains": {
     "socialSecurity": [
+      {
+        "id": "doi:10.1111/jori.70087",
+        "doi": "10.1111/jori.70087",
+        "url": "https://doi.org/10.1111/jori.70087",
+        "title": "Issue Information: Journal of Risk and Insurance 4/2026",
+        "authors": [],
+        "abstract": "",
+        "source": "Journal of Risk and Insurance",
+        "issn": "0022-4367",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-11-29",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1111/1468-0009.70140",
         "doi": "10.1111/1468-0009.70140",
@@ -25530,6 +25547,31 @@
           "agingHealth"
         ],
         "firstSeen": "2026-11-28",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08573-6",
+        "doi": "10.1186/s12877-026-08573-6",
+        "url": "https://doi.org/10.1186/s12877-026-08573-6",
+        "title": "Content, implementation methods, and adjustment strategies for dietary interventions in older adults with hip fractures: a scoping review",
+        "authors": [
+          "Yumei Peng",
+          "Yang Li",
+          "Shiyi Bai",
+          "Luoxi Yang",
+          "Yang Song",
+          "Mei He"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-11-28",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-11-29",
         "fetched_from": "crossref"
       },
       {
@@ -53809,6 +53851,165 @@
           "healthReform"
         ],
         "firstSeen": "2026-11-25",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmp2612982",
+        "doi": "10.1056/nejmp2612982",
+        "url": "https://doi.org/10.1056/nejmp2612982",
+        "title": "The “Food Is Medicine” Movement — Historical Roots and Current Approaches",
+        "authors": [
+          "Hannah Posner",
+          "Kevin G. Volpp"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-11-28",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-11-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmp2606463",
+        "doi": "10.1056/nejmp2606463",
+        "url": "https://doi.org/10.1056/nejmp2606463",
+        "title": "Unmatched",
+        "authors": [
+          "Emily Bloch"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-11-28",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-11-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmp2612255",
+        "doi": "10.1056/nejmp2612255",
+        "url": "https://doi.org/10.1056/nejmp2612255",
+        "title": "Metabolic Liver Disease and Alcohol-Related Semaglutide Coverage Restrictions",
+        "authors": [
+          "Bryant Shuey",
+          "Claire Durkin",
+          "J. Travis Donahoe",
+          "Eden Y. Bernstein"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-11-28",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-11-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmicm2611165",
+        "doi": "10.1056/nejmicm2611165",
+        "url": "https://doi.org/10.1056/nejmicm2611165",
+        "title": "Inflammation of a Canal of Nuck Cyst Owing to Incarcerated Appendicitis",
+        "authors": [
+          "Mohamed El-Mahrouk",
+          "Andrea Simon"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-11-28",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-11-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1007/s40273-026-01671-8",
+        "doi": "10.1007/s40273-026-01671-8",
+        "url": "https://doi.org/10.1007/s40273-026-01671-8",
+        "title": "Consensus-Based Quality Assurance Framework for NICE Technology Appraisal Models: InterTASC Quality Assurance Checklist for External Assessment Groups (IQ-Check)",
+        "authors": [
+          "Dawn Lee",
+          "Maiwenn Al",
+          "Nicky J. Welton",
+          "Tracey Jhita",
+          "Sarah Davis"
+        ],
+        "abstract": "",
+        "source": "PharmacoEconomics",
+        "issn": "1170-7690",
+        "date": "2026-11-28",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-11-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1007/s40273-026-01691-4",
+        "doi": "10.1007/s40273-026-01691-4",
+        "url": "https://doi.org/10.1007/s40273-026-01691-4",
+        "title": "Cost-Effectiveness of Recent Biomarker-Guided Targeted Therapies and Immunotherapies in Metastatic Colorectal Cancer: A Systematic Review",
+        "authors": [
+          "Josep Darbà",
+          "Meritxell Ascanio",
+          "Antonio Rodríguez"
+        ],
+        "abstract": "",
+        "source": "PharmacoEconomics",
+        "issn": "1170-7690",
+        "date": "2026-11-28",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-11-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1007/s40273-026-01698-x",
+        "doi": "10.1007/s40273-026-01698-x",
+        "url": "https://doi.org/10.1007/s40273-026-01698-x",
+        "title": "Using Patient and Public Involvement to Enhance the Relevance and Applicability of a Multiple Technology Assessment for NICE: Evidence Assessment Group Perspective",
+        "authors": [
+          "Eugenie Evelynne Johnson",
+          "Nicole O’Connor",
+          "Ryan P. W. Kenny",
+          "Giovany Orozco-Leal",
+          "Nawaraj Bhattarai",
+          "Louise Tanner",
+          "Lakshmi Jayachandran",
+          "Julia Whitehall",
+          "Hannah O’Keefe",
+          "Claire Eastaugh",
+          "Opeyemi Agbeleye",
+          "Negar Yousefzadeh",
+          "Fiona R. Beyer",
+          "Stephen Rice",
+          "Gill Norman",
+          "Gurdeep S. Sagoo"
+        ],
+        "abstract": "",
+        "source": "PharmacoEconomics",
+        "issn": "1170-7690",
+        "date": "2026-11-28",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-11-29",
         "fetched_from": "crossref"
       },
       {
@@ -98706,6 +98907,31 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1186/s12877-026-08573-6",
+        "doi": "10.1186/s12877-026-08573-6",
+        "url": "https://doi.org/10.1186/s12877-026-08573-6",
+        "title": "Content, implementation methods, and adjustment strategies for dietary interventions in older adults with hip fractures: a scoping review",
+        "authors": [
+          "Yumei Peng",
+          "Yang Li",
+          "Shiyi Bai",
+          "Luoxi Yang",
+          "Yang Song",
+          "Mei He"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-11-28",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-11-29",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08760-5",
         "doi": "10.1186/s12877-026-08760-5",
         "url": "https://doi.org/10.1186/s12877-026-08760-5",
@@ -99502,80 +99728,6 @@
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1093/aje/kwag300",
-        "doi": "10.1093/aje/kwag300",
-        "url": "https://doi.org/10.1093/aje/kwag300",
-        "title": "Longitudinal utility of the Berlin questionnaire to assess obstructive sleep apnea risk: a sequence analysis approach",
-        "authors": [
-          "Alexandra K Mueller",
-          "David G Goldfarb",
-          "Rachel Zeig-Owens",
-          "Kristina V Dang",
-          "David J Prezant",
-          "David W Appel"
-        ],
-        "abstract": "",
-        "source": "American Journal of Epidemiology",
-        "issn": "0002-9262",
-        "date": "2026-11-25",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "healthReform"
-        ],
-        "firstSeen": "2026-11-26",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1093/aje/kwag302",
-        "doi": "10.1093/aje/kwag302",
-        "url": "https://doi.org/10.1093/aje/kwag302",
-        "title": "Role of simulation-based analyses in self-controlled vaccine effectiveness studies",
-        "authors": [
-          "Rafia Bosan",
-          "Tu P H Trang",
-          "Caroline Korves",
-          "Yinong Young-Xu"
-        ],
-        "abstract": "",
-        "source": "American Journal of Epidemiology",
-        "issn": "0002-9262",
-        "date": "2026-11-25",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "healthReform"
-        ],
-        "firstSeen": "2026-11-26",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1093/aje/kwag303",
-        "doi": "10.1093/aje/kwag303",
-        "url": "https://doi.org/10.1093/aje/kwag303",
-        "title": "COVID-19 pandemic and productivity among epidemiologists: results from the 2021 Society for Epidemiologic Research Diversity &amp; inclusion survey",
-        "authors": [
-          "Lindsay Fernández-Rhodes",
-          "Brooke S Staley",
-          "Nour Makarem",
-          "Hridya R Gardner",
-          "Luther-King O Fasehun",
-          "David S Fink",
-          "Cara L Frankenfeld"
-        ],
-        "abstract": "",
-        "source": "American Journal of Epidemiology",
-        "issn": "0002-9262",
-        "date": "2026-11-25",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "healthReform"
-        ],
-        "firstSeen": "2026-11-26",
-        "fetched_from": "crossref"
-      },
-      {
         "id": "doi:10.1111/jgs.70856",
         "doi": "10.1111/jgs.70856",
         "url": "https://doi.org/10.1111/jgs.70856",
@@ -99665,6 +99817,80 @@
           "agingHealth"
         ],
         "firstSeen": "2026-11-28",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag300",
+        "doi": "10.1093/aje/kwag300",
+        "url": "https://doi.org/10.1093/aje/kwag300",
+        "title": "Longitudinal utility of the Berlin questionnaire to assess obstructive sleep apnea risk: a sequence analysis approach",
+        "authors": [
+          "Alexandra K Mueller",
+          "David G Goldfarb",
+          "Rachel Zeig-Owens",
+          "Kristina V Dang",
+          "David J Prezant",
+          "David W Appel"
+        ],
+        "abstract": "",
+        "source": "American Journal of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-11-25",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-11-26",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag302",
+        "doi": "10.1093/aje/kwag302",
+        "url": "https://doi.org/10.1093/aje/kwag302",
+        "title": "Role of simulation-based analyses in self-controlled vaccine effectiveness studies",
+        "authors": [
+          "Rafia Bosan",
+          "Tu P H Trang",
+          "Caroline Korves",
+          "Yinong Young-Xu"
+        ],
+        "abstract": "",
+        "source": "American Journal of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-11-25",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-11-26",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag303",
+        "doi": "10.1093/aje/kwag303",
+        "url": "https://doi.org/10.1093/aje/kwag303",
+        "title": "COVID-19 pandemic and productivity among epidemiologists: results from the 2021 Society for Epidemiologic Research Diversity &amp; inclusion survey",
+        "authors": [
+          "Lindsay Fernández-Rhodes",
+          "Brooke S Staley",
+          "Nour Makarem",
+          "Hridya R Gardner",
+          "Luther-King O Fasehun",
+          "David S Fink",
+          "Cara L Frankenfeld"
+        ],
+        "abstract": "",
+        "source": "American Journal of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-11-25",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-11-26",
         "fetched_from": "crossref"
       },
       {
@@ -153301,10 +153527,10 @@
     ]
   },
   "totals": {
-    "socialSecurity": 1627,
-    "elderCare": 1125,
-    "healthReform": 1664,
-    "agingHealth": 1615,
+    "socialSecurity": 1628,
+    "elderCare": 1126,
+    "healthReform": 1671,
+    "agingHealth": 1616,
     "socialWork": 578
   },
   "feeds_ok": 41
