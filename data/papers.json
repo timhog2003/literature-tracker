@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "fetched": "2026-11-29T08:58:51+00:00",
+  "date": "2026-11-30",
+  "fetched": "2026-11-30T10:07:23+00:00",
   "domains": {
     "socialSecurity": [
       {
@@ -25490,6 +25490,120 @@
       }
     ],
     "elderCare": [
+      {
+        "id": "doi:10.1093/gerona/glag269",
+        "doi": "10.1093/gerona/glag269",
+        "url": "https://doi.org/10.1093/gerona/glag269",
+        "title": "Effect of hearing intervention versus health education control on frailty: a secondary analysis of the ACHIEVE study",
+        "authors": [
+          "Carlotta M Jarach",
+          "Sahar Assi",
+          "Jennifer A Deal",
+          "Adele M Goman",
+          "Alison R Huang",
+          "Frank R Lin",
+          "Pablo Martinez-Amezcua",
+          "Christine M Mitchell",
+          "James R Pike",
+          "Jennifer A Schrack",
+          "Josef Coresh",
+          "Nicholas S Reed",
+          "Emmanuel E Garcia Morales"
+        ],
+        "abstract": "Abstract                                        Background                     Observational evidence exists on the association between frailty and hearing loss; however, whether a hearing intervention can influence frailty progression remains unclear.                                                           Methods                     We conducted a secondary analysis of the Aging and Cognitive Health Evaluation in Elders (ACHIEVE) trial, a 3-year, multicenter randomized controlled trial including 977 community-dwelling adults aged 70-84 years with untreated bilateral hearing loss and no cognitive impairment. Participants were randomized to hearing intervention or health education control. Frailty status was assessed annually using a modified and validated physical frailty phenotype and categorized as robust, pre-frail, or frail. Generalized ordered logistic regression models with multiple imputations for missing data were used to estimate the effect of the intervention on frailty progression, adjusting for demographic, clinical, and hearing-related covariates.                                                           Results                     At baseline, 53.7% of participants were robust, 43.7% pre-frail, and 2.6% frail. Over three years of follow-up, the hearing intervention was not statistically significantly associated with a change in frailty status. Results were consistent across recruitment sources, frailty components, and did not differ in any of the sensitivity analyses conducted, including per-protocol and complier average causal effect models.                                                           Conclusions                     There was no statistically significant evidence that hearing intervention improved frailty over three years in a largely robust or pre-frail population. These findings suggest that in this generally well-functioning population, hearing care may be insufficient on its own to modify frailty progression, or this population was too robust, underscoring the need for multidisciplinary approaches to frailty prevention, as well as clinical trials specifically designed to study this relationship.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-11-30",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-11-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08756-1",
+        "doi": "10.1186/s12877-026-08756-1",
+        "url": "https://doi.org/10.1186/s12877-026-08756-1",
+        "title": "Factors influencing sleep disorders in older adults with coronary disease: a random forest and logistic regression analysis",
+        "authors": [
+          "Xuejun Xu",
+          "Guozheng Shen",
+          "Yue Yang",
+          "Yu Liu",
+          "Fei Wang",
+          "Jiaoping Zhang",
+          "Yongxia Chen",
+          "Xiumu Yang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-11-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-11-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08713-y",
+        "doi": "10.1186/s12877-026-08713-y",
+        "url": "https://doi.org/10.1186/s12877-026-08713-y",
+        "title": "Admission haemoglobin and mortality in hospital and after discharge in older adults with COVID-19: a retrospective cohort study",
+        "authors": [
+          "Michał Chojnicki",
+          "Alicja Płóciniczak",
+          "Sławomir Tobis",
+          "Jakub Kisiel",
+          "Katarzyna Wieczorowska-Tobis",
+          "Agnieszka Neumann-Podczaska",
+          "Arleta Kowala-Piaskowska",
+          "Ewa Deskur-Śmielecka"
+        ],
+        "abstract": "Abstract                                        Background                     Older adults who survive hospitalisation for COVID-19 remain at risk after discharge. We examined admission findings associated with mortality during hospitalisation and after discharge, and tested whether the haemoglobin association differed between these phases.                                                           Methods                     This single-centre retrospective cohort included 305 consecutive patients aged ≥ 60 years hospitalised in Poland during May–December 2021. We assessed in-hospital and 180-day all-cause mortality after discharge. Cox Elastic Net models explored admission predictors, with repeated nested cross-validation. Cox models assessed haemoglobin and WHO-defined anaemia after adjustment for age, sex, performance status and creatinine, and directly compared associations between phases. Post-discharge analyses were exploratory.                                                           Results                                            Ninety-nine patients (32.5%) died in hospital. Among 202 survivors with valid discharge dates, 24 died within 180 days, including 15 within 30 days. The adjusted post-discharge hazard ratio (HR) was 0.69 per 1 g/dL higher haemoglobin (95% confidence interval [CI] 0.57–0.84). The secondary anaemia estimate was 9.05 (2.57–31.84), with 180-day mortality of 29.2% versus 2.3% and 37.4 fewer days of restricted mean survival to 180 days (95% CI 21.2–53.6). The in-hospital constant-coefficient haemoglobin HR was 1.04 (0.93–1.17), although the association varied over time. The post-discharge/in-hospital HR ratio was 0.66 (0.53–0.82;                       p                        &lt; 0.001); the difference persisted after accounting for time variation. The initial ten-variable admission score’s post-discharge HR fell from 2.68 per standard deviation (1.70–4.22) to 1.53 (0.78–3.03) after adjustment for age, sex, performance status and creatinine. Elastic Net retained 12 in-hospital predictors spanning acute illness and geriatric vulnerability, and haemoglobin and performance status after discharge.                                                                                Conclusions                     Lower admission haemoglobin was associated with post-discharge mortality across sensitivity analyses within this cohort, with a different association in hospital. The admission risk score’s association weakened after adjustment. These exploratory findings require external validation.                                                           Clinical trial number                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-11-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-11-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08744-5",
+        "doi": "10.1186/s12877-026-08744-5",
+        "url": "https://doi.org/10.1186/s12877-026-08744-5",
+        "title": "Digital health literacy among older adults: a hybrid concept analysis",
+        "authors": [
+          "Yangyi Chen",
+          "Qian Zhang",
+          "Xifeng Liang",
+          "Xi Wen",
+          "Yuqi Miao",
+          "Mengyao Li",
+          "Zhu Guo",
+          "Huiling Li",
+          "Maomin Jiang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-11-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-11-30",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1186/s12877-026-08623-z",
         "doi": "10.1186/s12877-026-08623-z",
@@ -98848,6 +98962,120 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1093/gerona/glag269",
+        "doi": "10.1093/gerona/glag269",
+        "url": "https://doi.org/10.1093/gerona/glag269",
+        "title": "Effect of hearing intervention versus health education control on frailty: a secondary analysis of the ACHIEVE study",
+        "authors": [
+          "Carlotta M Jarach",
+          "Sahar Assi",
+          "Jennifer A Deal",
+          "Adele M Goman",
+          "Alison R Huang",
+          "Frank R Lin",
+          "Pablo Martinez-Amezcua",
+          "Christine M Mitchell",
+          "James R Pike",
+          "Jennifer A Schrack",
+          "Josef Coresh",
+          "Nicholas S Reed",
+          "Emmanuel E Garcia Morales"
+        ],
+        "abstract": "Abstract                                        Background                     Observational evidence exists on the association between frailty and hearing loss; however, whether a hearing intervention can influence frailty progression remains unclear.                                                           Methods                     We conducted a secondary analysis of the Aging and Cognitive Health Evaluation in Elders (ACHIEVE) trial, a 3-year, multicenter randomized controlled trial including 977 community-dwelling adults aged 70-84 years with untreated bilateral hearing loss and no cognitive impairment. Participants were randomized to hearing intervention or health education control. Frailty status was assessed annually using a modified and validated physical frailty phenotype and categorized as robust, pre-frail, or frail. Generalized ordered logistic regression models with multiple imputations for missing data were used to estimate the effect of the intervention on frailty progression, adjusting for demographic, clinical, and hearing-related covariates.                                                           Results                     At baseline, 53.7% of participants were robust, 43.7% pre-frail, and 2.6% frail. Over three years of follow-up, the hearing intervention was not statistically significantly associated with a change in frailty status. Results were consistent across recruitment sources, frailty components, and did not differ in any of the sensitivity analyses conducted, including per-protocol and complier average causal effect models.                                                           Conclusions                     There was no statistically significant evidence that hearing intervention improved frailty over three years in a largely robust or pre-frail population. These findings suggest that in this generally well-functioning population, hearing care may be insufficient on its own to modify frailty progression, or this population was too robust, underscoring the need for multidisciplinary approaches to frailty prevention, as well as clinical trials specifically designed to study this relationship.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-11-30",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-11-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08756-1",
+        "doi": "10.1186/s12877-026-08756-1",
+        "url": "https://doi.org/10.1186/s12877-026-08756-1",
+        "title": "Factors influencing sleep disorders in older adults with coronary disease: a random forest and logistic regression analysis",
+        "authors": [
+          "Xuejun Xu",
+          "Guozheng Shen",
+          "Yue Yang",
+          "Yu Liu",
+          "Fei Wang",
+          "Jiaoping Zhang",
+          "Yongxia Chen",
+          "Xiumu Yang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-11-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-11-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08713-y",
+        "doi": "10.1186/s12877-026-08713-y",
+        "url": "https://doi.org/10.1186/s12877-026-08713-y",
+        "title": "Admission haemoglobin and mortality in hospital and after discharge in older adults with COVID-19: a retrospective cohort study",
+        "authors": [
+          "Michał Chojnicki",
+          "Alicja Płóciniczak",
+          "Sławomir Tobis",
+          "Jakub Kisiel",
+          "Katarzyna Wieczorowska-Tobis",
+          "Agnieszka Neumann-Podczaska",
+          "Arleta Kowala-Piaskowska",
+          "Ewa Deskur-Śmielecka"
+        ],
+        "abstract": "Abstract                                        Background                     Older adults who survive hospitalisation for COVID-19 remain at risk after discharge. We examined admission findings associated with mortality during hospitalisation and after discharge, and tested whether the haemoglobin association differed between these phases.                                                           Methods                     This single-centre retrospective cohort included 305 consecutive patients aged ≥ 60 years hospitalised in Poland during May–December 2021. We assessed in-hospital and 180-day all-cause mortality after discharge. Cox Elastic Net models explored admission predictors, with repeated nested cross-validation. Cox models assessed haemoglobin and WHO-defined anaemia after adjustment for age, sex, performance status and creatinine, and directly compared associations between phases. Post-discharge analyses were exploratory.                                                           Results                                            Ninety-nine patients (32.5%) died in hospital. Among 202 survivors with valid discharge dates, 24 died within 180 days, including 15 within 30 days. The adjusted post-discharge hazard ratio (HR) was 0.69 per 1 g/dL higher haemoglobin (95% confidence interval [CI] 0.57–0.84). The secondary anaemia estimate was 9.05 (2.57–31.84), with 180-day mortality of 29.2% versus 2.3% and 37.4 fewer days of restricted mean survival to 180 days (95% CI 21.2–53.6). The in-hospital constant-coefficient haemoglobin HR was 1.04 (0.93–1.17), although the association varied over time. The post-discharge/in-hospital HR ratio was 0.66 (0.53–0.82;                       p                        &lt; 0.001); the difference persisted after accounting for time variation. The initial ten-variable admission score’s post-discharge HR fell from 2.68 per standard deviation (1.70–4.22) to 1.53 (0.78–3.03) after adjustment for age, sex, performance status and creatinine. Elastic Net retained 12 in-hospital predictors spanning acute illness and geriatric vulnerability, and haemoglobin and performance status after discharge.                                                                                Conclusions                     Lower admission haemoglobin was associated with post-discharge mortality across sensitivity analyses within this cohort, with a different association in hospital. The admission risk score’s association weakened after adjustment. These exploratory findings require external validation.                                                           Clinical trial number                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-11-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-11-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08744-5",
+        "doi": "10.1186/s12877-026-08744-5",
+        "url": "https://doi.org/10.1186/s12877-026-08744-5",
+        "title": "Digital health literacy among older adults: a hybrid concept analysis",
+        "authors": [
+          "Yangyi Chen",
+          "Qian Zhang",
+          "Xifeng Liang",
+          "Xi Wen",
+          "Yuqi Miao",
+          "Mengyao Li",
+          "Zhu Guo",
+          "Huiling Li",
+          "Maomin Jiang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-11-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-11-30",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08623-z",
         "doi": "10.1186/s12877-026-08623-z",
         "url": "https://doi.org/10.1186/s12877-026-08623-z",
@@ -153528,9 +153756,9 @@
   },
   "totals": {
     "socialSecurity": 1628,
-    "elderCare": 1126,
+    "elderCare": 1130,
     "healthReform": 1671,
-    "agingHealth": 1616,
+    "agingHealth": 1620,
     "socialWork": 578
   },
   "feeds_ok": 41
