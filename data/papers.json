@@ -1,8 +1,30 @@
 {
-  "date": "2026-12-05",
-  "fetched": "2026-12-05T09:25:37+00:00",
+  "date": "2026-12-06",
+  "fetched": "2026-12-06T09:06:28+00:00",
   "domains": {
     "socialSecurity": [
+      {
+        "id": "doi:10.1111/1468-0009.70144",
+        "doi": "10.1111/1468-0009.70144",
+        "url": "https://doi.org/10.1111/1468-0009.70144",
+        "title": "Revisiting Medicaid's Long‐Standing Institution for Mental Diseases (IMD) Exclusion: Evidence from Free‐Standing Psychiatric Hospitals in the United States",
+        "authors": [
+          "FADI MARTINOS",
+          "DAVID FRISVOLD",
+          "DAN SHANE"
+        ],
+        "abstract": "Policy Points                                                                                                                                         The United States faces a high burden of substance use disorders and serious mental illness alongside a continued decrease in the numbers of psychiatric beds and inpatient psychiatric units. In this context, free‐standing psychiatric hospitals (FSPHs) play an important role in the behavioral health care continuum, particularly for individuals requiring inpatient care.                                                                                         The findings of this study suggest that the waiver of the Institution for Mental Diseases exclusion has improved the utilization of Medicaid‐covered inpatient care at certain FSPHs, but these gains have not been evenly distributed. Rather, the increases have been concentrated among for‐profit FSPHs and FSPHs with higher bed capacities.                                                                                         Policy makers and practitioners designing these waivers should reconsider their incentive structure. This could include conditioning federal matching funds on states’ commitment to investing in FSPHs and the populations they serve.                                                                                                                                                                                        Context                     The Institution for Mental Diseases exclusion is a federal mandate that prohibits federal financing for services provided to individuals aged 21 to 64 years in IMDs. In 2015, the Centers for Medicare &amp; Medicaid Services issued guidance allowing states to waive this exclusion for individuals treated for substance use disorders in IMDs, and in 2018, CMS expanded the waiver program to include individuals treated for serious mental illnesses. This study explores the impact of these waivers on the utilization of inpatient care at free‐standing psychiatric hospitals (FSPHs) in the United States.                                                           Methods                     A difference‐in‐differences design was used to estimate changes in inpatient days and inpatient discharges where the expected payer was Medicaid (i.e., Medicaid inpatient days and discharges) and inpatient lengths of stay at FSPHs. Changes were also estimated on the basis of the hospitals’ ownership and bed capacity. The study period spanned the years from 2013 to 2022 and included 4,513 hospital‐year observations and 502 unique FSPHs. Data were extracted from the RAND version of the Healthcare Provider Cost Reporting Information System, the American Hospital Association Survey, and the American Community Survey, as well as from Kaiser Family Foundation's Medicaid waiver tracker.                                                           Findings                                            Analysis of the data revealed increases of 2,563 Medicaid inpatient days (                       P                        &lt; .05) and 268 Medicaid inpatient discharges (                       P                        &lt; .01) among for‐profit FSPHs, representing 43% and 40% relative increases, respectively, from the baseline period. In addition, an increase of 3,025 Medicaid inpatient days (                       P                        &lt; .05) was found among FSPHs with higher bed capacities, representing a 30% relative increase from the baseline period. Changes in Medicaid inpatient days represented 8% and 3.5% of total staffed bed days among for‐profit FSPHs and FSPHs with a higher bed capacities, respectively. The inpatient length of stay increased by 1.1 days (                       P                        &lt; .05) among for‐profit FSPHs, constituting a 10% relative increase from the baseline period.                                                                                Conclusions                     The study findings suggest that IMD exclusion waivers may increase Medicaid‐covered inpatient care only at for‐profit FSPHs and FSPHs with higher bed capacities.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-03",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1111/jori.70087",
         "doi": "10.1111/jori.70087",
@@ -26094,6 +26116,215 @@
     ],
     "elderCare": [
       {
+        "id": "doi:10.1186/s12877-026-08688-w",
+        "doi": "10.1186/s12877-026-08688-w",
+        "url": "https://doi.org/10.1186/s12877-026-08688-w",
+        "title": "Evaluation of the relationship between anemia and frontal QRS-T angle in geriatric patients evaluation of the relationship between anemia and frontal QRS-T angle in geriatric patients",
+        "authors": [
+          "Mehmet Kaan Poyraz",
+          "Mustafa Yilmaz"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08699-7",
+        "doi": "10.1186/s12877-026-08699-7",
+        "url": "https://doi.org/10.1186/s12877-026-08699-7",
+        "title": "Accelerometer-measured time reallocations across 24-hour movement behaviours and risks of cardiovascular disease, cancer, and mortality in older adults: a prospective cohort study",
+        "authors": [
+          "Junyu Wang",
+          "Chaoyu Guo",
+          "Shenghui Guo",
+          "Yixin Liang",
+          "Yong Yang",
+          "Bopeng Qiu",
+          "Sitong Chen",
+          "Peijie Chen",
+          "Wei Huang",
+          "Jie Zhuang"
+        ],
+        "abstract": "Abstract                                        Background                     Sleep, sedentary behaviour, light-intensity physical activity (LPA), and moderate-to-vigorous physical activity (MVPA) form a finite 24-hour movement composition. Evidence is limited on how reallocating time across these behaviours relates to cardiovascular disease (CVD), cancer, and mortality in older adults.                                                           Methods                     This prospective cohort study included 41,485 UK Biobank participants (mean age 66.50 years [SD 4.10]) aged 60 years or older without prevalent CVD or cancer. Seven-day wrist accelerometry conducted in 2013-2015 was processed using a validated machine-learning algorithm to classify sleep, sedentary behaviour, LPA, and MVPA. Fully adjusted compositional Cox models estimated hazard ratios (HRs) and 95% confidence intervals (CIs) for reallocating 30 min/day between behaviours, with follow-up through 30 November 2022.                                                           Results                     A total of 2,457 all-cause deaths, 6,541 incident CVD events, 395 CVD deaths, 5,140 incident cancer events, and 1,276 cancer deaths occurred. Reallocating 30 min/day of sedentary behaviour to sleep, LPA, and MVPA was associated with lower all-cause mortality, with HRs of 0.977 (95% CI 0.961-0.992), 0.951 (0.940-0.963), and 0.939 (0.914-0.965), respectively. Corresponding HRs for incident CVD were 0.988 (0.978-0.997), 0.984 (0.977-0.992), and 0.954 (0.938-0.971). Reallocating sedentary behaviour to sleep or LPA was associated with lower CVD mortality [HR 0.948 (0.911-0.987) and 0.941 (0.913-0.970), respectively]. Reallocating sedentary behaviour to LPA or MVPA was associated with lower cancer mortality [HR 0.976 (0.960-0.993) and 0.950 (0.915-0.987), respectively], whereas neither reallocation was associated with incident cancer. Reallocating sedentary behaviour to sleep was associated with a slightly higher risk of incident cancer [HR 1.021 (1.010-1.033)].                                                           Conclusions                     Reallocating sedentary time to LPA or MVPA was associated with lower all-cause mortality, incident CVD, and cancer mortality, whereas associations involving incident cancer and sleep were less consistent. Replacing sedentary time with feasible daily movement, particularly LPA, may represent a pragmatic whole-day target for healthy ageing, although causality cannot be inferred.                                                           Trial registration number                     N/A (observational cohort study; no clinical trial registration required).",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08759-y",
+        "doi": "10.1186/s12877-026-08759-y",
+        "url": "https://doi.org/10.1186/s12877-026-08759-y",
+        "title": "Post-thrombectomy prediction of futile recanalization in patients aged ≥ 80 years with large vessel occlusion: a multicenter cohort study",
+        "authors": [
+          "Anyu Liao",
+          "Minxing Zhao",
+          "Kang Yuan",
+          "Kangmo Huang",
+          "Yufu Lu",
+          "Qiushi Lv",
+          "Weichen Dong",
+          "Lulu Xiao",
+          "Xianjun Huang",
+          "Zhiliang Guo",
+          "Ruibing Guo",
+          "Nana Zhao",
+          "Rui Liu",
+          "Wenhua Liu",
+          "Wusheng Zhu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08603-3",
+        "doi": "10.1186/s12877-026-08603-3",
+        "url": "https://doi.org/10.1186/s12877-026-08603-3",
+        "title": "Effects of vibration training on muscle strength, muscle mass and physical function in sarcopenia: a systematic review and meta-analysis of randomized controlled trials",
+        "authors": [
+          "Wenping Zhang",
+          "Wenjing Zhang",
+          "Xiaoduo Yao",
+          "Jiahui Yang",
+          "Min Wang",
+          "Jiawei Li",
+          "Mingyang Yao",
+          "Jiqin Tang",
+          "Liduan Wang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08800-0",
+        "doi": "10.1186/s12877-026-08800-0",
+        "url": "https://doi.org/10.1186/s12877-026-08800-0",
+        "title": "Integrating family support and community services for older adults with cognitive frailty: protocol for a community-based cluster randomized controlled trial",
+        "authors": [
+          "Xiaoxia Hou",
+          "Jiao Xue",
+          "Luyang Li",
+          "Wei Qin",
+          "Wenwen Hou",
+          "Ying Cao",
+          "Kai Zhao",
+          "Sunjie Zhang",
+          "Jing Chang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08558-5",
+        "doi": "10.1186/s12877-026-08558-5",
+        "url": "https://doi.org/10.1186/s12877-026-08558-5",
+        "title": "A novel broad learning system with CNN and PCA for diagnostic prediction of Alzheimer’s disease*",
+        "authors": [
+          "Jing Wang",
+          "Jiahao Wang",
+          "Haixia Qin",
+          "Junwei Duan",
+          "Rongjun Chen",
+          "C. L. Philip Chen"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08812-w",
+        "doi": "10.1186/s12877-026-08812-w",
+        "url": "https://doi.org/10.1186/s12877-026-08812-w",
+        "title": "Reliability and validity of the Chinese version of the Global Comfort Scale–Elderly (CGCS-E) among older adults with chronic diseases",
+        "authors": [
+          "Yujin Mei",
+          "Linge Li",
+          "Haifang Qin",
+          "Huifen Li"
+        ],
+        "abstract": "Abstract                                        Background                     The Chinese aging population is growing rapidly. Concurrently, older adults are increasingly affected by chronic diseases, which cause discomfort. The Global Comfort Scale-Elderly has shown acceptable measurement properties in geriatric patients with chronic diseases. Nevertheless, its validity for Chinese patients remains to be established. This study aimed to translate the scale into Chinese and assess its reliability and validity among Chinese older adults with chronic diseases.                                                           Methods                     The Chinese version of the Global Comfort Scale-Elderly was developed with permission from the original author, employing a modified Brislin translation model alongside cross-cultural adaptation procedures. A total of 338 older adults with chronic diseases were recruited via consecutive sampling. We analyzed the collected questionnaires, including item distribution analysis, determination of the critical ratio, and correlation coefficients. Content validity was assessed using the content validity index, while construct validity was evaluated through exploratory and confirmatory factor analyses. Reliability was assessed using Cronbach’s α and test-retest reliability.                                                           Results                                            After item screening, the final Chinese version of the Global Comfort Scale-Elderly retained 31 items across five dimensions. The five-factor structure revealed by exploratory factor analysis accounted for 65.247% of the variance, enabling in-depth exploration of its structure. Test-retest reliability was favorable, with an intraclass correlation coefficient ICC of 0.952 for the total scale and 0.916–0.938 for the subscales. For validity, I-CVI values ranged from 0.840 to 1.000 and the S-CVI was 0.988 for the scale. In addition, the Kaiser-Meyer-Olkin measure was 0.854. Bartlett’s test of sphericity was statistically significant (χ² = 3087.206,                       P                        &lt; 0.001). Confirmatory factor analysis revealed acceptable model fit indices for most indices: CMIN/DF = 1.932; CFI = 0.918; RMSEA = 0.068; PNFI = 0.739; GFI = 0.803; TLI = 0.906; IFI = 0.906. The Cronbach’s α of the total scale was 0.929, ranging from 0.751 to 0.939 for the subscales.                                                                                Conclusion                     The validation results indicate that the Chinese version of the Global Comfort Scale-Elderly demonstrates acceptable psychometric properties, with acceptable validity and reliability, making it a suitable instrument for assessing comfort in older adults with chronic diseases in China.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08659-1",
+        "doi": "10.1186/s12877-026-08659-1",
+        "url": "https://doi.org/10.1186/s12877-026-08659-1",
+        "title": "Anxiety levels, speech, spatial perception and quality of hearing in older orthopedic patients: a cross-sectional study",
+        "authors": [
+          "Neslihan Söylemez",
+          "Ömer Tanrıverdi"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/geront/gnag270",
         "doi": "10.1093/geront/gnag270",
         "url": "https://doi.org/10.1093/geront/gnag270",
@@ -30530,6 +30761,74 @@
           "socialWork"
         ],
         "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120106",
+        "doi": "10.1016/j.socscimed.2026.120106",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120106",
+        "title": "No Negative Reviews? Mechanisms Generating Patients’ Love Affair with Online Medical Platforms in China",
+        "authors": [
+          "Yingzhe Zhu"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120093",
+        "doi": "10.1016/j.socscimed.2026.120093",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120093",
+        "title": "Pathology and Power: Cancer diagnostics amidst scarcity and improvisation in Haiti and Tanzania",
+        "authors": [
+          "Thandeka Cochrane",
+          "Rebecca Henderson"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120142",
+        "doi": "10.1016/j.socscimed.2026.120142",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120142",
+        "title": "Worlds of Healthcare and Long-Term Care. A Typology of OECD Countries",
+        "authors": [
+          "Claus Wendt",
+          "Philipp Linden"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
         "fetched_from": "crossref"
       },
       {
@@ -59417,6 +59716,88 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1056/nejmicm2609707",
+        "doi": "10.1056/nejmicm2609707",
+        "url": "https://doi.org/10.1056/nejmicm2609707",
+        "title": "Chemical Ocular Injury from Acid",
+        "authors": [
+          "Shaolei Han",
+          "Tingting Wang"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-05",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmp2610481",
+        "doi": "10.1056/nejmp2610481",
+        "url": "https://doi.org/10.1056/nejmp2610481",
+        "title": "Bring Back the Storytellers",
+        "authors": [
+          "Jerome P. Kassirer",
+          "Abraham Verghese",
+          "Ralph I. Horwitz"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-05",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmp2612545",
+        "doi": "10.1056/nejmp2612545",
+        "url": "https://doi.org/10.1056/nejmp2612545",
+        "title": "Covering Clinical Trial Costs — Challenging Proposed Boundaries",
+        "authors": [
+          "Udit Singhal",
+          "Kristian D. Stensland",
+          "Joseph M. Unger",
+          "Todd M. Morgan"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-05",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmp2613252",
+        "doi": "10.1056/nejmp2613252",
+        "url": "https://doi.org/10.1056/nejmp2613252",
+        "title": "Beyond a Single Tragedy — Rethinking Postpartum Care in the United States",
+        "authors": [
+          "Pervez Sultan"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-05",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1001/jama.2026.24058",
         "doi": "10.1001/jama.2026.24058",
         "url": "https://doi.org/10.1001/jama.2026.24058",
@@ -60218,6 +60599,28 @@
           "healthReform"
         ],
         "firstSeen": "2026-12-04",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70144",
+        "doi": "10.1111/1468-0009.70144",
+        "url": "https://doi.org/10.1111/1468-0009.70144",
+        "title": "Revisiting Medicaid's Long‐Standing Institution for Mental Diseases (IMD) Exclusion: Evidence from Free‐Standing Psychiatric Hospitals in the United States",
+        "authors": [
+          "FADI MARTINOS",
+          "DAVID FRISVOLD",
+          "DAN SHANE"
+        ],
+        "abstract": "Policy Points                                                                                                                                         The United States faces a high burden of substance use disorders and serious mental illness alongside a continued decrease in the numbers of psychiatric beds and inpatient psychiatric units. In this context, free‐standing psychiatric hospitals (FSPHs) play an important role in the behavioral health care continuum, particularly for individuals requiring inpatient care.                                                                                         The findings of this study suggest that the waiver of the Institution for Mental Diseases exclusion has improved the utilization of Medicaid‐covered inpatient care at certain FSPHs, but these gains have not been evenly distributed. Rather, the increases have been concentrated among for‐profit FSPHs and FSPHs with higher bed capacities.                                                                                         Policy makers and practitioners designing these waivers should reconsider their incentive structure. This could include conditioning federal matching funds on states’ commitment to investing in FSPHs and the populations they serve.                                                                                                                                                                                        Context                     The Institution for Mental Diseases exclusion is a federal mandate that prohibits federal financing for services provided to individuals aged 21 to 64 years in IMDs. In 2015, the Centers for Medicare &amp; Medicaid Services issued guidance allowing states to waive this exclusion for individuals treated for substance use disorders in IMDs, and in 2018, CMS expanded the waiver program to include individuals treated for serious mental illnesses. This study explores the impact of these waivers on the utilization of inpatient care at free‐standing psychiatric hospitals (FSPHs) in the United States.                                                           Methods                     A difference‐in‐differences design was used to estimate changes in inpatient days and inpatient discharges where the expected payer was Medicaid (i.e., Medicaid inpatient days and discharges) and inpatient lengths of stay at FSPHs. Changes were also estimated on the basis of the hospitals’ ownership and bed capacity. The study period spanned the years from 2013 to 2022 and included 4,513 hospital‐year observations and 502 unique FSPHs. Data were extracted from the RAND version of the Healthcare Provider Cost Reporting Information System, the American Hospital Association Survey, and the American Community Survey, as well as from Kaiser Family Foundation's Medicaid waiver tracker.                                                           Findings                                            Analysis of the data revealed increases of 2,563 Medicaid inpatient days (                       P                        &lt; .05) and 268 Medicaid inpatient discharges (                       P                        &lt; .01) among for‐profit FSPHs, representing 43% and 40% relative increases, respectively, from the baseline period. In addition, an increase of 3,025 Medicaid inpatient days (                       P                        &lt; .05) was found among FSPHs with higher bed capacities, representing a 30% relative increase from the baseline period. Changes in Medicaid inpatient days represented 8% and 3.5% of total staffed bed days among for‐profit FSPHs and FSPHs with a higher bed capacities, respectively. The inpatient length of stay increased by 1.1 days (                       P                        &lt; .05) among for‐profit FSPHs, constituting a 10% relative increase from the baseline period.                                                                                Conclusions                     The study findings suggest that IMD exclusion waivers may increase Medicaid‐covered inpatient care only at for‐profit FSPHs and FSPHs with higher bed capacities.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-03",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-06",
         "fetched_from": "crossref"
       },
       {
@@ -63310,6 +63713,112 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1016/j.socscimed.2026.120095",
+        "doi": "10.1016/j.socscimed.2026.120095",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120095",
+        "title": "Developing expert consensus on Guidance for Realist Economic Evaluation: a modified Delphi Study",
+        "authors": [
+          "T.M. Oh.",
+          "A. Fletcher.",
+          "R. Anderson.",
+          "R.M. Baker.",
+          "C. Donaldson.",
+          "L. Fenocchi.",
+          "V. Hibberd.",
+          "M.B. Kumar.",
+          "S. Redgate.",
+          "G. Westhorp.",
+          "G. Wong.",
+          "S.M. Dalkin.",
+          "A. Bate."
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120112",
+        "doi": "10.1016/j.socscimed.2026.120112",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120112",
+        "title": "Informational Framing and Public Preferences for Funding High-Cost Cancer Medicines in Finland",
+        "authors": [
+          "Hector Bahamonde",
+          "Mikko Niemelä",
+          "Katri Aaltonen"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120139",
+        "doi": "10.1016/j.socscimed.2026.120139",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120139",
+        "title": "Loneliness, scam risk, and the formation of weak ties among older adults in Taiwan: qualitative evidence for public health interventions",
+        "authors": [
+          "Dorothy A. Yen",
+          "Mustafa F. Özbilgin",
+          "Fu-ren Lin",
+          "Yi-Chun Ou",
+          "ShaoJie Jhou"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120096",
+        "doi": "10.1016/j.socscimed.2026.120096",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120096",
+        "title": "Moral Reckoning Across Sub-Saharan Africa: Navigating Global Oncology’s ‘Ethic of Equivalence’",
+        "authors": [
+          "Henry Llewellyn"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1001/jama.2026.12754",
         "doi": "10.1001/jama.2026.12754",
         "url": "https://doi.org/10.1001/jama.2026.12754",
@@ -65471,112 +65980,6 @@
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1016/j.socscimed.2026.120095",
-        "doi": "10.1016/j.socscimed.2026.120095",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120095",
-        "title": "Developing expert consensus on Guidance for Realist Economic Evaluation: a modified Delphi Study",
-        "authors": [
-          "T.M. Oh.",
-          "A. Fletcher.",
-          "R. Anderson.",
-          "R.M. Baker.",
-          "C. Donaldson.",
-          "L. Fenocchi.",
-          "V. Hibberd.",
-          "M.B. Kumar.",
-          "S. Redgate.",
-          "G. Westhorp.",
-          "G. Wong.",
-          "S.M. Dalkin.",
-          "A. Bate."
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-05",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/j.socscimed.2026.120112",
-        "doi": "10.1016/j.socscimed.2026.120112",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120112",
-        "title": "Informational Framing and Public Preferences for Funding High-Cost Cancer Medicines in Finland",
-        "authors": [
-          "Hector Bahamonde",
-          "Mikko Niemelä",
-          "Katri Aaltonen"
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-05",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/j.socscimed.2026.120139",
-        "doi": "10.1016/j.socscimed.2026.120139",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120139",
-        "title": "Loneliness, scam risk, and the formation of weak ties among older adults in Taiwan: qualitative evidence for public health interventions",
-        "authors": [
-          "Dorothy A. Yen",
-          "Mustafa F. Özbilgin",
-          "Fu-ren Lin",
-          "Yi-Chun Ou",
-          "ShaoJie Jhou"
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-05",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/j.socscimed.2026.120096",
-        "doi": "10.1016/j.socscimed.2026.120096",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120096",
-        "title": "Moral Reckoning Across Sub-Saharan Africa: Navigating Global Oncology’s ‘Ethic of Equivalence’",
-        "authors": [
-          "Henry Llewellyn"
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-05",
-        "fetched_from": "crossref"
-      },
-      {
         "id": "doi:10.1016/s0140-6736(26)02337-8",
         "doi": "10.1016/s0140-6736(26)02337-8",
         "url": "https://doi.org/10.1016/s0140-6736(26)02337-8",
@@ -65707,6 +66110,102 @@
           "healthReform"
         ],
         "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120106",
+        "doi": "10.1016/j.socscimed.2026.120106",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120106",
+        "title": "No Negative Reviews? Mechanisms Generating Patients’ Love Affair with Online Medical Platforms in China",
+        "authors": [
+          "Yingzhe Zhu"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120093",
+        "doi": "10.1016/j.socscimed.2026.120093",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120093",
+        "title": "Pathology and Power: Cancer diagnostics amidst scarcity and improvisation in Haiti and Tanzania",
+        "authors": [
+          "Thandeka Cochrane",
+          "Rebecca Henderson"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120142",
+        "doi": "10.1016/j.socscimed.2026.120142",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120142",
+        "title": "Worlds of Healthcare and Long-Term Care. A Typology of OECD Countries",
+        "authors": [
+          "Claus Wendt",
+          "Philipp Linden"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.jval.2026.11.013",
+        "doi": "10.1016/j.jval.2026.11.013",
+        "url": "https://doi.org/10.1016/j.jval.2026.11.013",
+        "title": "How Can We Make Innovative Pricing and Payment Models a “Win” from All Perspectives: Recommendations from the HI-PRIX Horizon Europe Project",
+        "authors": [
+          "Ardito V",
+          "Berdud M",
+          "Cavallaro L",
+          "Darrow B",
+          "Cole A",
+          "Drummond M",
+          "Hodgson S",
+          "Hofer M",
+          "Jofre-Bonet M",
+          "Ciani O"
+        ],
+        "abstract": "",
+        "source": "Value in Health",
+        "issn": "1098-3015",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-06",
         "fetched_from": "crossref"
       },
       {
@@ -110961,6 +111460,316 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1186/s12877-026-08688-w",
+        "doi": "10.1186/s12877-026-08688-w",
+        "url": "https://doi.org/10.1186/s12877-026-08688-w",
+        "title": "Evaluation of the relationship between anemia and frontal QRS-T angle in geriatric patients evaluation of the relationship between anemia and frontal QRS-T angle in geriatric patients",
+        "authors": [
+          "Mehmet Kaan Poyraz",
+          "Mustafa Yilmaz"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08699-7",
+        "doi": "10.1186/s12877-026-08699-7",
+        "url": "https://doi.org/10.1186/s12877-026-08699-7",
+        "title": "Accelerometer-measured time reallocations across 24-hour movement behaviours and risks of cardiovascular disease, cancer, and mortality in older adults: a prospective cohort study",
+        "authors": [
+          "Junyu Wang",
+          "Chaoyu Guo",
+          "Shenghui Guo",
+          "Yixin Liang",
+          "Yong Yang",
+          "Bopeng Qiu",
+          "Sitong Chen",
+          "Peijie Chen",
+          "Wei Huang",
+          "Jie Zhuang"
+        ],
+        "abstract": "Abstract                                        Background                     Sleep, sedentary behaviour, light-intensity physical activity (LPA), and moderate-to-vigorous physical activity (MVPA) form a finite 24-hour movement composition. Evidence is limited on how reallocating time across these behaviours relates to cardiovascular disease (CVD), cancer, and mortality in older adults.                                                           Methods                     This prospective cohort study included 41,485 UK Biobank participants (mean age 66.50 years [SD 4.10]) aged 60 years or older without prevalent CVD or cancer. Seven-day wrist accelerometry conducted in 2013-2015 was processed using a validated machine-learning algorithm to classify sleep, sedentary behaviour, LPA, and MVPA. Fully adjusted compositional Cox models estimated hazard ratios (HRs) and 95% confidence intervals (CIs) for reallocating 30 min/day between behaviours, with follow-up through 30 November 2022.                                                           Results                     A total of 2,457 all-cause deaths, 6,541 incident CVD events, 395 CVD deaths, 5,140 incident cancer events, and 1,276 cancer deaths occurred. Reallocating 30 min/day of sedentary behaviour to sleep, LPA, and MVPA was associated with lower all-cause mortality, with HRs of 0.977 (95% CI 0.961-0.992), 0.951 (0.940-0.963), and 0.939 (0.914-0.965), respectively. Corresponding HRs for incident CVD were 0.988 (0.978-0.997), 0.984 (0.977-0.992), and 0.954 (0.938-0.971). Reallocating sedentary behaviour to sleep or LPA was associated with lower CVD mortality [HR 0.948 (0.911-0.987) and 0.941 (0.913-0.970), respectively]. Reallocating sedentary behaviour to LPA or MVPA was associated with lower cancer mortality [HR 0.976 (0.960-0.993) and 0.950 (0.915-0.987), respectively], whereas neither reallocation was associated with incident cancer. Reallocating sedentary behaviour to sleep was associated with a slightly higher risk of incident cancer [HR 1.021 (1.010-1.033)].                                                           Conclusions                     Reallocating sedentary time to LPA or MVPA was associated with lower all-cause mortality, incident CVD, and cancer mortality, whereas associations involving incident cancer and sleep were less consistent. Replacing sedentary time with feasible daily movement, particularly LPA, may represent a pragmatic whole-day target for healthy ageing, although causality cannot be inferred.                                                           Trial registration number                     N/A (observational cohort study; no clinical trial registration required).",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08759-y",
+        "doi": "10.1186/s12877-026-08759-y",
+        "url": "https://doi.org/10.1186/s12877-026-08759-y",
+        "title": "Post-thrombectomy prediction of futile recanalization in patients aged ≥ 80 years with large vessel occlusion: a multicenter cohort study",
+        "authors": [
+          "Anyu Liao",
+          "Minxing Zhao",
+          "Kang Yuan",
+          "Kangmo Huang",
+          "Yufu Lu",
+          "Qiushi Lv",
+          "Weichen Dong",
+          "Lulu Xiao",
+          "Xianjun Huang",
+          "Zhiliang Guo",
+          "Ruibing Guo",
+          "Nana Zhao",
+          "Rui Liu",
+          "Wenhua Liu",
+          "Wusheng Zhu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08603-3",
+        "doi": "10.1186/s12877-026-08603-3",
+        "url": "https://doi.org/10.1186/s12877-026-08603-3",
+        "title": "Effects of vibration training on muscle strength, muscle mass and physical function in sarcopenia: a systematic review and meta-analysis of randomized controlled trials",
+        "authors": [
+          "Wenping Zhang",
+          "Wenjing Zhang",
+          "Xiaoduo Yao",
+          "Jiahui Yang",
+          "Min Wang",
+          "Jiawei Li",
+          "Mingyang Yao",
+          "Jiqin Tang",
+          "Liduan Wang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08800-0",
+        "doi": "10.1186/s12877-026-08800-0",
+        "url": "https://doi.org/10.1186/s12877-026-08800-0",
+        "title": "Integrating family support and community services for older adults with cognitive frailty: protocol for a community-based cluster randomized controlled trial",
+        "authors": [
+          "Xiaoxia Hou",
+          "Jiao Xue",
+          "Luyang Li",
+          "Wei Qin",
+          "Wenwen Hou",
+          "Ying Cao",
+          "Kai Zhao",
+          "Sunjie Zhang",
+          "Jing Chang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08558-5",
+        "doi": "10.1186/s12877-026-08558-5",
+        "url": "https://doi.org/10.1186/s12877-026-08558-5",
+        "title": "A novel broad learning system with CNN and PCA for diagnostic prediction of Alzheimer’s disease*",
+        "authors": [
+          "Jing Wang",
+          "Jiahao Wang",
+          "Haixia Qin",
+          "Junwei Duan",
+          "Rongjun Chen",
+          "C. L. Philip Chen"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08812-w",
+        "doi": "10.1186/s12877-026-08812-w",
+        "url": "https://doi.org/10.1186/s12877-026-08812-w",
+        "title": "Reliability and validity of the Chinese version of the Global Comfort Scale–Elderly (CGCS-E) among older adults with chronic diseases",
+        "authors": [
+          "Yujin Mei",
+          "Linge Li",
+          "Haifang Qin",
+          "Huifen Li"
+        ],
+        "abstract": "Abstract                                        Background                     The Chinese aging population is growing rapidly. Concurrently, older adults are increasingly affected by chronic diseases, which cause discomfort. The Global Comfort Scale-Elderly has shown acceptable measurement properties in geriatric patients with chronic diseases. Nevertheless, its validity for Chinese patients remains to be established. This study aimed to translate the scale into Chinese and assess its reliability and validity among Chinese older adults with chronic diseases.                                                           Methods                     The Chinese version of the Global Comfort Scale-Elderly was developed with permission from the original author, employing a modified Brislin translation model alongside cross-cultural adaptation procedures. A total of 338 older adults with chronic diseases were recruited via consecutive sampling. We analyzed the collected questionnaires, including item distribution analysis, determination of the critical ratio, and correlation coefficients. Content validity was assessed using the content validity index, while construct validity was evaluated through exploratory and confirmatory factor analyses. Reliability was assessed using Cronbach’s α and test-retest reliability.                                                           Results                                            After item screening, the final Chinese version of the Global Comfort Scale-Elderly retained 31 items across five dimensions. The five-factor structure revealed by exploratory factor analysis accounted for 65.247% of the variance, enabling in-depth exploration of its structure. Test-retest reliability was favorable, with an intraclass correlation coefficient ICC of 0.952 for the total scale and 0.916–0.938 for the subscales. For validity, I-CVI values ranged from 0.840 to 1.000 and the S-CVI was 0.988 for the scale. In addition, the Kaiser-Meyer-Olkin measure was 0.854. Bartlett’s test of sphericity was statistically significant (χ² = 3087.206,                       P                        &lt; 0.001). Confirmatory factor analysis revealed acceptable model fit indices for most indices: CMIN/DF = 1.932; CFI = 0.918; RMSEA = 0.068; PNFI = 0.739; GFI = 0.803; TLI = 0.906; IFI = 0.906. The Cronbach’s α of the total scale was 0.929, ranging from 0.751 to 0.939 for the subscales.                                                                                Conclusion                     The validation results indicate that the Chinese version of the Global Comfort Scale-Elderly demonstrates acceptable psychometric properties, with acceptable validity and reliability, making it a suitable instrument for assessing comfort in older adults with chronic diseases in China.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08659-1",
+        "doi": "10.1186/s12877-026-08659-1",
+        "url": "https://doi.org/10.1186/s12877-026-08659-1",
+        "title": "Anxiety levels, speech, spatial perception and quality of hearing in older orthopedic patients: a cross-sectional study",
+        "authors": [
+          "Neslihan Söylemez",
+          "Ömer Tanrıverdi"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261511865",
+        "doi": "10.1177/13872877261511865",
+        "url": "https://doi.org/10.1177/13872877261511865",
+        "title": "Test-retest reliability of the MyCog Dimensional Change Card Sort and Picture Sequence Memory tests among older adults",
+        "authors": [
+          "Yusuke Shono",
+          "Laura Curtis",
+          "Stephanie Batio",
+          "Julia Noelani Yoshino Benavente",
+          "Michael Bass",
+          "Maria Varela Diaz",
+          "Greg Byrne",
+          "Andrew Cooper",
+          "Callie Madison Jones",
+          "Richard Gershon",
+          "Michael S. Wolf",
+          "Cindy J. Nowinski",
+          "Stephanie Ruth Young"
+        ],
+        "abstract": "Background                     The early detection of cognitive decline in older adults, including mild cognitive impairment and Alzheimer's disease and related dementia, remains a challenge in primary care. MyCog is a brief, self-administered, tablet-based cognitive screening platform with demonstrated sound psychometric and clinical validity.                                                           Objective                     We examined the test-retest reliability of MyCog subtests: MyCog Dimensional Change Card Sort (DCCS) and Picture Sequence Memory (PSM).                                                           Methods                                            Cognitively intact older adults (                       N                        = 50;                                                M                         age                                               = 75.50,                       SD                        = 5.03, range [67, 86]) drawn from a larger clinical validation study completed baseline and retest assessments (mean interval = 16.22 days, SD = 3.86). Linear mixed-effects and Bayesian Poisson generalized linear mixed-effects models were used to estimate intraclass correlation coefficients (ICCs) for consistency (ICC[C,1]) and agreement (ICC[A,1]). Retest-related (e.g., practice effects) and retest interval effects were also evaluated.                                                                                Results                     Across three scoring metrics of speed and accuracy, MyCog DCCS scores showed moderate test-retest reliability, (ICC[C,1] range: 0.635–0.721; ICC[A,1] range: 0.537–0.650), with systematic retest-related improvements. MyCog PSM scores showed moderate test-retest reliability (ICC[C,1] = 0.739; ICC[A,1] = 0.728), with small and inconclusive retest-related change. Absolute agreement was modestly attenuated for MyCog DCCS and minimally attenuated for MyCog PSM. No retest-interval effects were observed for either subtest.                                                           Conclusions                     MyCog DCCS and PSM demonstrated rank-order consistency over the short interval, despite retest-related improvements in MyCog DCCS. These findings provide initial evidence of the test-retest reliability of MyCog subtest scores and highlight the importance of accounting for retest-related changes when interpreting repeated cognitive task scores.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-05",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261511866",
+        "doi": "10.1177/13872877261511866",
+        "url": "https://doi.org/10.1177/13872877261511866",
+        "title": "A multimodal database for detecting cognitive impairment associated with Alzheimer's disease using central auditory and physiological measures: A pilot study",
+        "authors": [
+          "Christopher Niemczak",
+          "Miriam Boutros",
+          "Jenna Stevenson",
+          "Nesrine Rahmouni",
+          "Pedro Rosa-Neto",
+          "Rachel E. Bouserhal"
+        ],
+        "abstract": "Background                     Alzheimer's disease (AD) is the most common cause of dementia, and early, scalable and non-invasive markers are needed to supplement neuropsychological and imaging assessment. Central auditory processing declines early in the disease, and in-ear devices offer a route to measuring it outside the clinic, but no dataset has combined central auditory testing with simultaneous speech, oculomotor and physiological recording in a biomarker-confirmed sample.                                                           Objective                     This pilot study introduces the Gaze and Auditory Response Database for Evaluating Neurocognitive Impairment and Alzheimer's disease (GARDENIA), a multimodal dataset designed to evaluate the potential of central auditory tests (CATs) and biosignals for detecting AD-associated cognitive impairment and assess their acquisition through a single wearable platform.                                                           Methods                     Twenty participants with AD-associated cognitive impairment or unimpaired cognition completed CATs using a research-grade in-ear device. The dataset integrates in-ear biosignals, pupillometry, eye tracking, and speech responses. CAT performance was analyzed for group differences, adjusting for age and multiple comparisons.                                                           Results                     Before age adjustment, cognitively impaired participants performed significantly worse than controls on all CAT measures. After adjusting for age and controlling the false discovery rate, dichotic measures remained significant, whereas speech-in-noise measures did not. All four tests were successfully administered through the in-ear device demonstrating feasibility.                                                           Conclusions                     GARDENIA provides preliminary evidence that multimodal in-ear and auditory measures, particularly dichotic CATs, may serve as candidate non-invasive markers of cognitive impairment. Confirmation in a larger, age-matched sample is required. These findings support the utility of hearables for simultaneous behavioral and physiological assessment in research on AD-associated cognitive impairment.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-05",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261512395",
+        "doi": "10.1177/13872877261512395",
+        "url": "https://doi.org/10.1177/13872877261512395",
+        "title": "The relationship between interthalamic adhesion size, cognition, and cerebrospinal fluid biomarkers across Alzheimer's disease stages",
+        "authors": [
+          "Phoebe Rush",
+          "Gonzalo Forno",
+          "Julie P. Vidal",
+          "Emmanuel J. Barbeau",
+          "Michael Hornberger"
+        ],
+        "abstract": "Background                     The interthalamic adhesion (IA) is a morphologically variable connection between the left and right thalami. Its role in Alzheimer's disease (AD) and prodromal stages remains unexplored.                                                           Objective                     This study aims to investigate IA size across AD stages, and its relationship to brain structures, cognition, and biomarkers.                                                           Methods                     Volumetric analysis of the IA was conducted in 462 participants from the Alzheimer's Disease Neuroimaging Initiative (ADNI), including healthy controls, early and late mild cognitive impairment (EMCI and LMCI), and AD. Associations between the IA size, hippocampal, thalamic and third ventricle volumes, alongside cognition and AD cerebrospinal fluid biomarkers, were investigated.                                                           Results                     IA size did not differ significantly across disease stages. For all diagnostic groups, IA size was negatively associated with third ventricle volume. Larger IA sizes were associated with larger hippocampal volumes in LMCI and AD, which was also associated with better cognitive performance in AD. In EMCI, elevated phosphorylated and total tau levels were associated with IA size.                                                           Conclusions                     Our findings show stage-specific associations with AD pathology, brain structures, and cognition. Overall, the IA shows measurable relationships with structural and clinical features of AD across stages. These findings are cross-sectional and associative in nature, highlighting the need for longitudinal and multimodal studies to further investigate the role of the IA in disease progression.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-05",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261512398",
+        "doi": "10.1177/13872877261512398",
+        "url": "https://doi.org/10.1177/13872877261512398",
+        "title": "Psychometric evaluation of an existing Korean research version of the subjective cognitive decline questionnaire",
+        "authors": [
+          "Wonjin Seo",
+          "Yi-Ran Li",
+          "Eun Lee",
+          "Yeonwook Kang",
+          "Woo Jung Kim"
+        ],
+        "abstract": "Background                     Subjective cognitive decline (SCD) may represent an early manifestation of cognitive change relevant to Alzheimer's disease, but Korean evidence for multidomain self-report measures remains limited.                                                           Objective                     To evaluate the psychometric performance and translation history of a Korean research version of the Subjective Cognitive Decline Questionnaire (SCD-Q).                                                           Methods                     The sample included 165 older adults. Translation history was reconstructed through written clarification and comparison of the English self-report source form, the 2015 Korean thesis form, and cohort form. Item performance, reliability, dimensional structure, external associations, and sensitivity analyses were examined.                                                           Results                     The English self-report form was forward-translated by a graduate student, reviewed by the thesis supervisor, back-translated by an external Korean–English bilingual individual, and finalized after comparison with the source. No scored item was added or deleted, although the Korean form included a “not applicable” option and omitted three unscored global questions. Internal consistency was good (Cronbach's alpha=0.87; omega total=0.95; omega hierarchical=0.73). One-factor exploratory loadings ranged from 0.36 to 0.77, but the Kaiser-Meyer-Olkin (KMO) statistic was 0.34, parallel analysis suggested multiple factors, and the tetrachoric matrix required smoothing. One-factor categorical CFA showed acceptable fit; a three-domain model fit slightly better but had highly correlated factors. Scores correlated with subjective memory complaints, functional difficulty, and depressive symptoms; correlations with objective cognitive measures were small and nonsignificant.                                                           Conclusions                     The 24-item sum showed good reliability and meaningful external associations. However, the findings did not establish a definitive dimensional structure or preferred scoring approach and should be regarded as preliminary psychometric evidence.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-05",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/geront/gnag270",
         "doi": "10.1093/geront/gnag270",
         "url": "https://doi.org/10.1093/geront/gnag270",
@@ -111431,6 +112240,38 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1111/jgs.70833",
+        "doi": "10.1111/jgs.70833",
+        "url": "https://doi.org/10.1111/jgs.70833",
+        "title": "Caregiver Experiences With Hospital at Home in the United States: A Qualitative Study",
+        "authors": [
+          "Ksenia Gorbenko",
+          "Julia Hart",
+          "Brittni Howard",
+          "Sasha Perez‐Greenemeier",
+          "Jeannys Nnemnbeng",
+          "Anupama Goyal",
+          "Chrisanne Timpe",
+          "Tuyet Trinh Truong",
+          "Linda V. DeCherrie",
+          "David Levine",
+          "Bruce Leff",
+          "Albert Siu",
+          "Abigail Baim‐Lance"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Hospital‐at‐Home (HaH) programs expanded significantly in the United States under the Centers for Medicare and Medicaid Services (CMS) Acute Hospital Care at Home (AHCaH) waiver. Support from family members of patients receiving HaH care is common. However, the detailed understanding of family caregivers' roles and experiences with HaH is incompletely understood. We examined caregiver experiences to identify implications for HaH program design and health policy.                                                           Participants and Setting                     Family caregivers, ≥ 18 years of age, whose loved ones received HaH care in the year prior to the interview.                                                           Methods                     We used rapid qualitative design. We conducted semi‐structured interviews via Zoom and analyzed the data using structured template summaries and focused thematic coding of transcripts.                                                           Results                     Nineteen caregivers participated; most were white female spouses of patients from the Northeast and Midwest. We identified five themes: (1) preference for home as a site of care; (2) respect for home space through transparent visit planning; (3) substantial variation in caregiver capacity to receive HaH depending on their employment, health status, and availability of respite care; (4) caregiver gratitude for hands‐on learning; and (5) professionalism, inclusion, and trust in HaH staff.                                                           Conclusions                     Caregivers reported a positive experience with HaH overall. Findings highlight the urgent need for structured caregiver support, transparent communication, and program designs that treat HaH as a household intervention provided in people's homes.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-03",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/aje/kwag292",
         "doi": "10.1093/aje/kwag292",
         "url": "https://doi.org/10.1093/aje/kwag292",
@@ -111867,38 +112708,6 @@
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1111/jgs.70833",
-        "doi": "10.1111/jgs.70833",
-        "url": "https://doi.org/10.1111/jgs.70833",
-        "title": "Caregiver Experiences With Hospital at Home in the United States: A Qualitative Study",
-        "authors": [
-          "Ksenia Gorbenko",
-          "Julia Hart",
-          "Brittni Howard",
-          "Sasha Perez‐Greenemeier",
-          "Jeannys Nnemnbeng",
-          "Anupama Goyal",
-          "Chrisanne Timpe",
-          "Tuyet Trinh Truong",
-          "Linda V. DeCherrie",
-          "David Levine",
-          "Bruce Leff",
-          "Albert Siu",
-          "Abigail Baim‐Lance"
-        ],
-        "abstract": "ABSTRACT                                        Background                     Hospital‐at‐Home (HaH) programs expanded significantly in the United States under the Centers for Medicare and Medicaid Services (CMS) Acute Hospital Care at Home (AHCaH) waiver. Support from family members of patients receiving HaH care is common. However, the detailed understanding of family caregivers' roles and experiences with HaH is incompletely understood. We examined caregiver experiences to identify implications for HaH program design and health policy.                                                           Participants and Setting                     Family caregivers, ≥ 18 years of age, whose loved ones received HaH care in the year prior to the interview.                                                           Methods                     We used rapid qualitative design. We conducted semi‐structured interviews via Zoom and analyzed the data using structured template summaries and focused thematic coding of transcripts.                                                           Results                     Nineteen caregivers participated; most were white female spouses of patients from the Northeast and Midwest. We identified five themes: (1) preference for home as a site of care; (2) respect for home space through transparent visit planning; (3) substantial variation in caregiver capacity to receive HaH depending on their employment, health status, and availability of respite care; (4) caregiver gratitude for hands‐on learning; and (5) professionalism, inclusion, and trust in HaH staff.                                                           Conclusions                     Caregivers reported a positive experience with HaH overall. Findings highlight the urgent need for structured caregiver support, transparent communication, and program designs that treat HaH as a household intervention provided in people's homes.",
-        "source": "Journal of the American Geriatrics Society",
-        "issn": "0002-8614",
-        "date": "2026-12-03",
-        "subjects": [],
-        "domains": [
-          "elderCare",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-05",
-        "fetched_from": "crossref"
-      },
-      {
         "id": "doi:10.1093/gerona/glag274",
         "doi": "10.1093/gerona/glag274",
         "url": "https://doi.org/10.1093/gerona/glag274",
@@ -112229,6 +113038,26 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1097/ede.0000000000002070",
+        "doi": "10.1097/ede.0000000000002070",
+        "url": "https://doi.org/10.1097/ede.0000000000002070",
+        "title": "Bridging human and veterinary knowledge to understand livestock-related impacts on child health",
+        "authors": [
+          "Cécile Chevrier"
+        ],
+        "abstract": "",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-12-02",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1177/13872877261509649",
         "doi": "10.1177/13872877261509649",
         "url": "https://doi.org/10.1177/13872877261509649",
@@ -112249,26 +113078,6 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-02",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1097/ede.0000000000002070",
-        "doi": "10.1097/ede.0000000000002070",
-        "url": "https://doi.org/10.1097/ede.0000000000002070",
-        "title": "Bridging human and veterinary knowledge to understand livestock-related impacts on child health",
-        "authors": [
-          "Cécile Chevrier"
-        ],
-        "abstract": "",
-        "source": "Epidemiology",
-        "issn": "1044-3983",
-        "date": "2026-12-02",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "healthReform"
-        ],
-        "firstSeen": "2026-12-05",
         "fetched_from": "crossref"
       },
       {
@@ -115821,6 +116630,112 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1016/j.socscimed.2026.120095",
+        "doi": "10.1016/j.socscimed.2026.120095",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120095",
+        "title": "Developing expert consensus on Guidance for Realist Economic Evaluation: a modified Delphi Study",
+        "authors": [
+          "T.M. Oh.",
+          "A. Fletcher.",
+          "R. Anderson.",
+          "R.M. Baker.",
+          "C. Donaldson.",
+          "L. Fenocchi.",
+          "V. Hibberd.",
+          "M.B. Kumar.",
+          "S. Redgate.",
+          "G. Westhorp.",
+          "G. Wong.",
+          "S.M. Dalkin.",
+          "A. Bate."
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120112",
+        "doi": "10.1016/j.socscimed.2026.120112",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120112",
+        "title": "Informational Framing and Public Preferences for Funding High-Cost Cancer Medicines in Finland",
+        "authors": [
+          "Hector Bahamonde",
+          "Mikko Niemelä",
+          "Katri Aaltonen"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120139",
+        "doi": "10.1016/j.socscimed.2026.120139",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120139",
+        "title": "Loneliness, scam risk, and the formation of weak ties among older adults in Taiwan: qualitative evidence for public health interventions",
+        "authors": [
+          "Dorothy A. Yen",
+          "Mustafa F. Özbilgin",
+          "Fu-ren Lin",
+          "Yi-Chun Ou",
+          "ShaoJie Jhou"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120096",
+        "doi": "10.1016/j.socscimed.2026.120096",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120096",
+        "title": "Moral Reckoning Across Sub-Saharan Africa: Navigating Global Oncology’s ‘Ethic of Equivalence’",
+        "authors": [
+          "Henry Llewellyn"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1016/s0140-6736(26)02350-0",
         "doi": "10.1016/s0140-6736(26)02350-0",
         "url": "https://doi.org/10.1016/s0140-6736(26)02350-0",
@@ -116972,6 +117887,99 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1016/s0140-6736(26)02337-8",
+        "doi": "10.1016/s0140-6736(26)02337-8",
+        "url": "https://doi.org/10.1016/s0140-6736(26)02337-8",
+        "title": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China",
+        "authors": [
+          "Ziming Li",
+          "Zhangzhou Huang",
+          "Yutao Liu",
+          "Shaonan Xie",
+          "Haiyong Wang",
+          "Jingxun Wu",
+          "Siyuan Huang",
+          "Yinghua Ji",
+          "Yu Liu",
+          "Wei Cui",
+          "Hui Luo",
+          "Yongsheng Wang",
+          "Haifeng Liu",
+          "Xiaomei Su",
+          "Wei Guo",
+          "Qingfeng Li",
+          "Yong Fang",
+          "Qian Chu",
+          "Jinlong Hu",
+          "Zhongmin Zhang",
+          "Chunling Liu",
+          "Tianqing Chu",
+          "Liang Han",
+          "Yan Yu",
+          "Yu Yao",
+          "Ke-Jing Tang",
+          "Lin Xiao",
+          "Hua Zheng",
+          "Yongfeng Yu",
+          "Ziqiang Tian",
+          "Bin Yang",
+          "Yongxing Chen",
+          "Dongcheng Liao",
+          "Li Zhuang",
+          "Chao Zhang",
+          "Bin Liu",
+          "Xiaorong Dong",
+          "Bo Jin",
+          "Shaozhang Zhou",
+          "Longhua Sun",
+          "Peng Chen",
+          "Changlu Hu",
+          "Renping Wan",
+          "Wei Xiong",
+          "Xicheng Wang",
+          "Yu Zhang",
+          "Anhui Shi",
+          "Jia Hou",
+          "Liqiong Zhang",
+          "Xuechao Wan",
+          "Yangzhi Su",
+          "Kai Zou",
+          "Shun Lu"
+        ],
+        "abstract": "",
+        "source": "The Lancet",
+        "issn": "0140-6736",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/s0140-6736(26)02397-4",
+        "doi": "10.1016/s0140-6736(26)02397-4",
+        "url": "https://doi.org/10.1016/s0140-6736(26)02397-4",
+        "title": "Post-osimertinib standard of care for EGFR-mutated non-small-cell lung cancer",
+        "authors": [
+          "Olivier Bylicki",
+          "Alice Mogenet"
+        ],
+        "abstract": "",
+        "source": "The Lancet",
+        "issn": "0140-6736",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1177/13872877261511310",
         "doi": "10.1177/13872877261511310",
         "url": "https://doi.org/10.1177/13872877261511310",
@@ -117114,205 +118122,6 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-01",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/j.socscimed.2026.120095",
-        "doi": "10.1016/j.socscimed.2026.120095",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120095",
-        "title": "Developing expert consensus on Guidance for Realist Economic Evaluation: a modified Delphi Study",
-        "authors": [
-          "T.M. Oh.",
-          "A. Fletcher.",
-          "R. Anderson.",
-          "R.M. Baker.",
-          "C. Donaldson.",
-          "L. Fenocchi.",
-          "V. Hibberd.",
-          "M.B. Kumar.",
-          "S. Redgate.",
-          "G. Westhorp.",
-          "G. Wong.",
-          "S.M. Dalkin.",
-          "A. Bate."
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-05",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/j.socscimed.2026.120112",
-        "doi": "10.1016/j.socscimed.2026.120112",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120112",
-        "title": "Informational Framing and Public Preferences for Funding High-Cost Cancer Medicines in Finland",
-        "authors": [
-          "Hector Bahamonde",
-          "Mikko Niemelä",
-          "Katri Aaltonen"
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-05",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/j.socscimed.2026.120139",
-        "doi": "10.1016/j.socscimed.2026.120139",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120139",
-        "title": "Loneliness, scam risk, and the formation of weak ties among older adults in Taiwan: qualitative evidence for public health interventions",
-        "authors": [
-          "Dorothy A. Yen",
-          "Mustafa F. Özbilgin",
-          "Fu-ren Lin",
-          "Yi-Chun Ou",
-          "ShaoJie Jhou"
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-05",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/j.socscimed.2026.120096",
-        "doi": "10.1016/j.socscimed.2026.120096",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120096",
-        "title": "Moral Reckoning Across Sub-Saharan Africa: Navigating Global Oncology’s ‘Ethic of Equivalence’",
-        "authors": [
-          "Henry Llewellyn"
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-05",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/s0140-6736(26)02337-8",
-        "doi": "10.1016/s0140-6736(26)02337-8",
-        "url": "https://doi.org/10.1016/s0140-6736(26)02337-8",
-        "title": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China",
-        "authors": [
-          "Ziming Li",
-          "Zhangzhou Huang",
-          "Yutao Liu",
-          "Shaonan Xie",
-          "Haiyong Wang",
-          "Jingxun Wu",
-          "Siyuan Huang",
-          "Yinghua Ji",
-          "Yu Liu",
-          "Wei Cui",
-          "Hui Luo",
-          "Yongsheng Wang",
-          "Haifeng Liu",
-          "Xiaomei Su",
-          "Wei Guo",
-          "Qingfeng Li",
-          "Yong Fang",
-          "Qian Chu",
-          "Jinlong Hu",
-          "Zhongmin Zhang",
-          "Chunling Liu",
-          "Tianqing Chu",
-          "Liang Han",
-          "Yan Yu",
-          "Yu Yao",
-          "Ke-Jing Tang",
-          "Lin Xiao",
-          "Hua Zheng",
-          "Yongfeng Yu",
-          "Ziqiang Tian",
-          "Bin Yang",
-          "Yongxing Chen",
-          "Dongcheng Liao",
-          "Li Zhuang",
-          "Chao Zhang",
-          "Bin Liu",
-          "Xiaorong Dong",
-          "Bo Jin",
-          "Shaozhang Zhou",
-          "Longhua Sun",
-          "Peng Chen",
-          "Changlu Hu",
-          "Renping Wan",
-          "Wei Xiong",
-          "Xicheng Wang",
-          "Yu Zhang",
-          "Anhui Shi",
-          "Jia Hou",
-          "Liqiong Zhang",
-          "Xuechao Wan",
-          "Yangzhi Su",
-          "Kai Zou",
-          "Shun Lu"
-        ],
-        "abstract": "",
-        "source": "The Lancet",
-        "issn": "0140-6736",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-05",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/s0140-6736(26)02397-4",
-        "doi": "10.1016/s0140-6736(26)02397-4",
-        "url": "https://doi.org/10.1016/s0140-6736(26)02397-4",
-        "title": "Post-osimertinib standard of care for EGFR-mutated non-small-cell lung cancer",
-        "authors": [
-          "Olivier Bylicki",
-          "Alice Mogenet"
-        ],
-        "abstract": "",
-        "source": "The Lancet",
-        "issn": "0140-6736",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-05",
         "fetched_from": "crossref"
       },
       {
@@ -146224,6 +147033,74 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1016/j.socscimed.2026.120106",
+        "doi": "10.1016/j.socscimed.2026.120106",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120106",
+        "title": "No Negative Reviews? Mechanisms Generating Patients’ Love Affair with Online Medical Platforms in China",
+        "authors": [
+          "Yingzhe Zhu"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120093",
+        "doi": "10.1016/j.socscimed.2026.120093",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120093",
+        "title": "Pathology and Power: Cancer diagnostics amidst scarcity and improvisation in Haiti and Tanzania",
+        "authors": [
+          "Thandeka Cochrane",
+          "Rebecca Henderson"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120142",
+        "doi": "10.1016/j.socscimed.2026.120142",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120142",
+        "title": "Worlds of Healthcare and Long-Term Care. A Typology of OECD Countries",
+        "authors": [
+          "Claus Wendt",
+          "Philipp Linden"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/gerona/glag269",
         "doi": "10.1093/gerona/glag269",
         "url": "https://doi.org/10.1093/gerona/glag269",
@@ -146610,24 +147487,6 @@
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1097/ede.0000000000002064",
-        "doi": "10.1097/ede.0000000000002064",
-        "url": "https://doi.org/10.1097/ede.0000000000002064",
-        "title": "Response to comments on Wiliamson et al. (OpenSAFELY): Retraction",
-        "authors": [],
-        "abstract": "",
-        "source": "Epidemiology",
-        "issn": "1044-3983",
-        "date": "2026-11-30",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "healthReform"
-        ],
-        "firstSeen": "2026-12-02",
-        "fetched_from": "crossref"
-      },
-      {
         "id": "doi:10.1093/ageing/afag333",
         "doi": "10.1093/ageing/afag333",
         "url": "https://doi.org/10.1093/ageing/afag333",
@@ -146760,6 +147619,24 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1097/ede.0000000000002064",
+        "doi": "10.1097/ede.0000000000002064",
+        "url": "https://doi.org/10.1097/ede.0000000000002064",
+        "title": "Response to comments on Wiliamson et al. (OpenSAFELY): Retraction",
+        "authors": [],
+        "abstract": "",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-11-30",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-02",
         "fetched_from": "crossref"
       },
       {
@@ -188290,6 +189167,30 @@
     ],
     "socialWork": [
       {
+        "id": "doi:10.1093/bjsw/bcag305",
+        "doi": "10.1093/bjsw/bcag305",
+        "url": "https://doi.org/10.1093/bjsw/bcag305",
+        "title": "Poison or antidote? The role of social networks in social support among people living in poverty",
+        "authors": [
+          "Songyun Shi",
+          "Chenhong Peng",
+          "Jiayin Yuan",
+          "Liping Zhao",
+          "Yu-Chih Chen",
+          "Paul S F Yip"
+        ],
+        "abstract": "Abstract                   Whether social networks are a poison or an antidote for people in poverty is debated. Using two-wave Hong Kong panel data and random-effects models, we examine the associations between social networks and social support and how these associations vary by poverty status. We find that people in poverty have smaller, less diverse networks and receive less social support than their non-poor counterparts, with men in poverty exhibiting the most constrained networks and lowest support levels. These associations vary by network characteristics, support type, and gender. Larger networks generally correlate with greater support for people in poverty. Interaction analyses reveal that larger networks are more strongly associated with financial support among men in poverty, whereas network homogeneity is more strongly associated with daily living support among women in poverty compared to their non-poor counterparts. Conversely, network heterogeneity is negatively associated with social support among women in poverty. Overall, social networks act as an “antidote” for people in poverty, as they derive greater support from their networks than the non-poor. Nevertheless, the potential disadvantages of network heterogeneity warrant attention. Our findings offer practical implications for social work by informing gender- and network-specific strategies for poverty alleviation programs that leverage social capital.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-05",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1007/s10896-026-01171-5",
         "doi": "10.1007/s10896-026-01171-5",
         "url": "https://doi.org/10.1007/s10896-026-01171-5",
@@ -188353,6 +189254,52 @@
           "socialWork"
         ],
         "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/14680173261510664",
+        "doi": "10.1177/14680173261510664",
+        "url": "https://doi.org/10.1177/14680173261510664",
+        "title": "Refining the Notion of Professional Sensitivity in Social Work",
+        "authors": [
+          "Terhi Myller",
+          "Anne Airaksinen"
+        ],
+        "abstract": "Summary                                            Sensitivity is a widely used concept in professional social work, in both literature and practice. This study clarifies and defines the concept of sensitivity in professional social work practice based on prior international studies (                       n                        = 38) and social work practitioner interviews (                       n                        = 11). The study aims to structure the content and features of the concept of sensitivity in professional practice in social work, and analyse the attributes, antecedents and consequences of the concept used. The study used Rodgers’ Concept Analysis, and the data were analysed by inductively thematising and synthesising attributes, antecedents and consequences.                                                                                Findings                     Findings indicate that professional sensitivity does not arise spontaneously. Its emergence requires the following antecedents: a professional approach by the practitioner, appreciation of the reciprocal nature of work practice, emotional openness to sensitivity, and reflexivity. Attributes of sensitivity in professional social work practices emphasise the manifestation of social work practitioner-related and reciprocity-related elements. They encompass embodiments of sensitivity in interaction, as well as the ethical, moral, and emotional dimensions that shape how a practitioner perceives and responds to others. Professional sensitivity has consequences that shape the quality of client work, dilemmas in work practices, and issues of power and responsibility in the organization and at the policy level.                                                           Applications                     The conceptual structure of professional sensitivity may be applied to developing social work practices, advancing practitioner wellbeing, and informing management. Additionally, the knowledge generated may benefit policymakers and decision-makers responsible for developing guidelines that shape the organisation and provision of social work services.",
+        "source": "Journal of Social Work",
+        "issn": "1468-0173",
+        "date": "2026-12-04",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/10497315261513293",
+        "doi": "10.1177/10497315261513293",
+        "url": "https://doi.org/10.1177/10497315261513293",
+        "title": "Postintervention Maintenance in PTSD, Anxiety, and Depression Among Migrant Youth: Multilevel Meta-Analyses",
+        "authors": [
+          "Maryam Rafieifar",
+          "Sajede Tavakoli",
+          "Jaclyn Kirsch",
+          "Blessing Ramsey-Soroghaye",
+          "Hanna Haran",
+          "Sadaf Sedaghatshoar",
+          "Herman Nuake Kofi Agboh",
+          "Diane B. Mitschke"
+        ],
+        "abstract": "Purpose                     This study estimated changes in posttraumatic stress disorder (PTSD), anxiety, and depression among immigrant and refugee youth following psychosocial interventions and examined whether improvements were maintained.                                                           Method                                            This systematic review and multilevel meta-analysis used database searches, targeted searches, and citation tracking to identify 59 eligible studies. Multilevel random-effects models estimated Hedges’                       g                       for each outcome and examined pretest-to-posttest change, posttest-to-follow-up maintenance, between-group effects, moderators, and sensitivity.                                                                                Results                                            Intervention groups improved in PTSD (                       g                        = 0.96, 95% confidence interval [CI] [0.73, 1.19]), anxiety (                       g                        = 0.46, 95% CI [0.29, 0.64]), and depression (                       g                        = 0.45, 95% CI [0.20, 0.71]). Posttest-to-follow-up changes were nonsignificant, consistent with maintenance of initial improvements. Interventions outperformed comparisons for PTSD (                       g                        = 0.42, 95% CI [0.16, 0.69]) but not for anxiety or depression.                                                                                Discussion                     Psychosocial interventions show the clearest evidence for treating PTSD. Heterogeneity and very low-certainty comparative evidence require cautious interpretation and stronger controlled follow-up research.",
+        "source": "Research on Social Work Practice",
+        "issn": "1049-7315",
+        "date": "2026-12-04",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
         "fetched_from": "crossref"
       },
       {
@@ -190540,6 +191487,112 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1016/j.socscimed.2026.120095",
+        "doi": "10.1016/j.socscimed.2026.120095",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120095",
+        "title": "Developing expert consensus on Guidance for Realist Economic Evaluation: a modified Delphi Study",
+        "authors": [
+          "T.M. Oh.",
+          "A. Fletcher.",
+          "R. Anderson.",
+          "R.M. Baker.",
+          "C. Donaldson.",
+          "L. Fenocchi.",
+          "V. Hibberd.",
+          "M.B. Kumar.",
+          "S. Redgate.",
+          "G. Westhorp.",
+          "G. Wong.",
+          "S.M. Dalkin.",
+          "A. Bate."
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120112",
+        "doi": "10.1016/j.socscimed.2026.120112",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120112",
+        "title": "Informational Framing and Public Preferences for Funding High-Cost Cancer Medicines in Finland",
+        "authors": [
+          "Hector Bahamonde",
+          "Mikko Niemelä",
+          "Katri Aaltonen"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120139",
+        "doi": "10.1016/j.socscimed.2026.120139",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120139",
+        "title": "Loneliness, scam risk, and the formation of weak ties among older adults in Taiwan: qualitative evidence for public health interventions",
+        "authors": [
+          "Dorothy A. Yen",
+          "Mustafa F. Özbilgin",
+          "Fu-ren Lin",
+          "Yi-Chun Ou",
+          "ShaoJie Jhou"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120096",
+        "doi": "10.1016/j.socscimed.2026.120096",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120096",
+        "title": "Moral Reckoning Across Sub-Saharan Africa: Navigating Global Oncology’s ‘Ethic of Equivalence’",
+        "authors": [
+          "Henry Llewellyn"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1016/j.childyouth.2026.109255",
         "doi": "10.1016/j.childyouth.2026.109255",
         "url": "https://doi.org/10.1016/j.childyouth.2026.109255",
@@ -191365,112 +192418,6 @@
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1016/j.socscimed.2026.120095",
-        "doi": "10.1016/j.socscimed.2026.120095",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120095",
-        "title": "Developing expert consensus on Guidance for Realist Economic Evaluation: a modified Delphi Study",
-        "authors": [
-          "T.M. Oh.",
-          "A. Fletcher.",
-          "R. Anderson.",
-          "R.M. Baker.",
-          "C. Donaldson.",
-          "L. Fenocchi.",
-          "V. Hibberd.",
-          "M.B. Kumar.",
-          "S. Redgate.",
-          "G. Westhorp.",
-          "G. Wong.",
-          "S.M. Dalkin.",
-          "A. Bate."
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-05",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/j.socscimed.2026.120112",
-        "doi": "10.1016/j.socscimed.2026.120112",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120112",
-        "title": "Informational Framing and Public Preferences for Funding High-Cost Cancer Medicines in Finland",
-        "authors": [
-          "Hector Bahamonde",
-          "Mikko Niemelä",
-          "Katri Aaltonen"
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-05",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/j.socscimed.2026.120139",
-        "doi": "10.1016/j.socscimed.2026.120139",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120139",
-        "title": "Loneliness, scam risk, and the formation of weak ties among older adults in Taiwan: qualitative evidence for public health interventions",
-        "authors": [
-          "Dorothy A. Yen",
-          "Mustafa F. Özbilgin",
-          "Fu-ren Lin",
-          "Yi-Chun Ou",
-          "ShaoJie Jhou"
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-05",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/j.socscimed.2026.120096",
-        "doi": "10.1016/j.socscimed.2026.120096",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120096",
-        "title": "Moral Reckoning Across Sub-Saharan Africa: Navigating Global Oncology’s ‘Ethic of Equivalence’",
-        "authors": [
-          "Henry Llewellyn"
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-05",
-        "fetched_from": "crossref"
-      },
-      {
         "id": "doi:10.1016/j.childyouth.2026.109371",
         "doi": "10.1016/j.childyouth.2026.109371",
         "url": "https://doi.org/10.1016/j.childyouth.2026.109371",
@@ -191515,6 +192462,74 @@
           "socialWork"
         ],
         "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120106",
+        "doi": "10.1016/j.socscimed.2026.120106",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120106",
+        "title": "No Negative Reviews? Mechanisms Generating Patients’ Love Affair with Online Medical Platforms in China",
+        "authors": [
+          "Yingzhe Zhu"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120093",
+        "doi": "10.1016/j.socscimed.2026.120093",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120093",
+        "title": "Pathology and Power: Cancer diagnostics amidst scarcity and improvisation in Haiti and Tanzania",
+        "authors": [
+          "Thandeka Cochrane",
+          "Rebecca Henderson"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120142",
+        "doi": "10.1016/j.socscimed.2026.120142",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120142",
+        "title": "Worlds of Healthcare and Long-Term Care. A Typology of OECD Countries",
+        "authors": [
+          "Claus Wendt",
+          "Philipp Linden"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
         "fetched_from": "crossref"
       },
       {
@@ -204776,11 +205791,11 @@
     ]
   },
   "totals": {
-    "socialSecurity": 1654,
-    "elderCare": 1318,
-    "healthReform": 1926,
-    "agingHealth": 2986,
-    "socialWork": 714
+    "socialSecurity": 1655,
+    "elderCare": 1329,
+    "healthReform": 1935,
+    "agingHealth": 3001,
+    "socialWork": 720
   },
   "feeds_ok": 41
 }
