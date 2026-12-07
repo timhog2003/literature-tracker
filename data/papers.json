@@ -1,8 +1,75 @@
 {
-  "date": "2026-12-06",
-  "fetched": "2026-12-06T09:06:28+00:00",
+  "date": "2026-12-07",
+  "fetched": "2026-12-07T10:08:36+00:00",
   "domains": {
     "socialSecurity": [
+      {
+        "id": "doi:10.1111/1468-0009.70145",
+        "doi": "10.1111/1468-0009.70145",
+        "url": "https://doi.org/10.1111/1468-0009.70145",
+        "title": "Funding Pandemic Preparedness With Reverse Catastrophe Bonds",
+        "authors": [
+          "THOMAS KELLY",
+          "NATALIE KIILU"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Governments systematically underfund pandemic stockpiles due to political constraints because voters reward disaster response but not preparation, and unused stockpiles generate political backlash despite their high social value.                                                                                         Reverse catastrophe bonds incentivize private suppliers to stockpile medical countermeasures at their own expense and receive payment only when supplies are deployed during emergencies, shifting financial risk from taxpayers while decentralizing forecasting to market actors.                                                                                                                                                                                        Context                     Disaster preparation via strategic stockpiles is consistently underfunded. Politicians face pressure from voters to respond to disasters, not to prepare for them, undermining political incentives to invest in disaster preparation, including pandemic preparation. Yet, expected costs of future pandemics remain high, and the estimated value of pandemic preparation is high. Private actors have little incentive to maintain strategic stockpiles because the costs of developing and maintaining such supplies are high relative to the uncertain profit that would only materialize if a pandemic occurs.                                                           Methods                     This paper proposes a novel financing mechanism, reverse catastrophe bonds, to overcome political constraints for funding strategic stockpiles. We propose a model where private suppliers pay for the creation and maintenance of medical countermeasures and other disaster‐ready supplies in exchange for the government sponsor agreeing to purchase such private stockpiles at a set premium when a disaster occurs. This would allow governments to avoid unpopular spending on disaster stockpiling, increase societal levels of stockpiling, incentivize private actors to predict and prepare for disasters, and allow the government to distribute emergency goods via social rather than market mechanisms during disasters or pandemics. This model is a form of contingent purchasing agreement related to, but distinct from, advance market commitments.                                                           Findings                     Unlike advance market commitments, reverse catastrophe bonds shift risk from government sponsors to private suppliers. This model also decentralizes product selection and quantity stockpiling decisions.                                                           Conclusions                     Reverse catastrophe bonds offer a politically feasible path to expanded pandemic stockpiling. The mechanism encourages research and development investment in medical countermeasures, increases stockpile diversity, and allows democratic allocation during crises while avoiding price gouging. We discuss how such a system could be integrated into existing disaster preparation frameworks in the United States and the United Kingdom.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70146",
+        "doi": "10.1111/1468-0009.70146",
+        "url": "https://doi.org/10.1111/1468-0009.70146",
+        "title": "What Makes Public Health Policy Last? A Concept‐Mapping Framework for Policy Sustainability",
+        "authors": [
+          "SARAH MORELAND‐RUSSELL",
+          "JESSICA GANNON",
+          "REBEKAH R. JACOB",
+          "EDEN MERSIEHAZEN",
+          "ABEL REGASSA",
+          "KAREN JOYNT MADDOX",
+          "ROSS C. BROWNSON"
+        ],
+        "abstract": "Policy Points                                                                                                                                         The sustainability of public health policy does not rest simply on whether a law, regulation, or governing instrument remains in place; it also depends on implementation, enforcement, accountability, legitimacy, adaptation, resources, and continued population benefit.                                                                                         This developmental mixed‐methods study identified eight expert‐derived domains of public health policy sustainability that can help policymakers, public health agencies, advocates, and researchers assess where policies are vulnerable to erosion after adoption.                                                                                         In this expert sample, resources and funding were rated, on average, as the most important and least feasible domain, suggesting that durable public health impact requires sustained investment and administrative capacity after enactment.                                                                                                                                                                                        Context                     Public health policies are often judged by adoption, but their population health value depends on whether they are sustained over time. Policies may remain formally enacted while losing enforcement capacity, administrative support, public legitimacy, or equity impact. Despite policy's central role in population health, policy sustainability remains undertheorized in health policy research.                                                           Methods                                            We conducted a developmental mixed‐methods study to identify the core components of public health policy sustainability. The study integrated a scoping review, expert input, and concept mapping. Public health and policy experts from academia, government, advocacy, and practice participated in brainstorming (                       n                        = 68) and in sorting and/or rating activities (                       n                        = 49). Participants generated statements in response to a prompt about what helps an effective public health policy last over time. We consolidated and analyzed statements using multidimensional scaling and hierarchical cluster analysis. Participants rated each statement on importance and feasibility. Ratings were summarized descriptively.                                                                                Findings                     Participants generated 240 statements, which were reduced to 70 unique items. Concept mapping identified eight domains of public health policy sustainability: societal benefit, accountability, evidence and equity, strategic communication, resources and funding, implementation, partner and stakeholder engagement, and policy design and alignment. Importance ratings were generally higher than feasibility ratings. Resources and funding had the highest mean importance and lowest mean feasibility ratings. Evidence and equity had the highest mean feasibility rating; these descriptive patterns are exploratory.                                                           Conclusions                     The sustainability of public health policy is multidimensional and involves more than the adoption or continuation of certain policies. Sustained policy appears to depend on continued benefit, accountability, implementation support, stakeholder engagement, and alignment with changing systems and contexts. This framework provides a foundation for future measurement, empirical testing, and efforts to strengthen the durability of public health policy.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70139",
+        "doi": "10.1111/1468-0009.70139",
+        "url": "https://doi.org/10.1111/1468-0009.70139",
+        "title": "Future Models of AI‐Augmented Primary Care: Lessons From High‐Stakes Industries",
+        "authors": [
+          "LUKE N. ALLEN"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Devolving clinical decision‐making tasks to artificial intelligence (AI) could transform primary care, which can deliver approximately 90% of essential health interventions. However, the greatest efficiency, quality, and cost gains are predicated on maintaining the ability to identify and act on inevitable system failures.                                                                                         Automation experiences from other high‐stakes industries offer three potential models of AI augmentation: clinicians as copilots (working alongside synthetic colleagues), clinicians as remote supervisors (overseeing semiautonomous AI clinical agents), and clinicians as system managers (setting parameters for largely autonomous AI care provider systems). In each scenario, staff will require additional skills, supportive regulations, and significant ongoing simulation training to maintain relevant competencies.                                                                                         The impact of AI augmentation will vary widely by context, with the greatest potential gains for populations currently experiencing the worst access to high‐quality care (notably low‐income and remote populations). Policymakers should consider which model is most appropriate given their existing priorities, resources, and population needs.                                                                                                                                                                                        Context                     Artificial intelligence (AI) could transform primary care by improving access, quality, and efficiency while addressing global workforce shortages. However, delegating clinical decisions to increasingly autonomous systems raises fundamental questions about human oversight, professional competence, accountability, and patient safety. Experiences from other high‐stakes industries offer lessons for designing future models of AI‐augmented care.                                                           Methods                     This Perspective draws on illustrative examples from aviation, nuclear power, algorithmic trading, autonomous vehicles, and autonomous weapons systems. It examines how these sectors have delegated decision‐making to automated systems, with particular attention to workforce implications, human oversight, system failures, and legal accountability. Cross‐cutting lessons are used to develop a conceptual framework for AI‐augmented primary care.                                                           Findings                                            Three potential models are identified: (1)                       clinicians as copilots                       , working alongside AI systems while retaining responsibility for individual clinical decisions; (2)                       clinicians as remote supervisors                       , overseeing AI agents that autonomously manage high‐volume, low‐risk encounters and escalate complex cases; and (3)                       clinicians as system managers                       , setting parameters and monitoring largely autonomous care systems at population scale. Each model offers different opportunities for improving access, quality, and efficiency, but introduces distinct risks. Lessons from other industries highlight the dangers of automation bias, degradation of clinical skills, inadequate situational awareness, systematic failures at scale, and assigning clinicians responsibility for decisions they cannot meaningfully control. More autonomous models may reduce workforce requirements but demand stronger regulatory safeguards, continuous monitoring, simulation training, and contingency arrangements.                                                                                Conclusions                     AI augmentation stands to fundamentally reshape primary care. Policymakers should consider different models of human‐AI collaboration according to local needs, capabilities, and risk tolerance, rather than assuming that human oversight must take a single form. Safe implementation will require aligning accountability with meaningful control.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1111/1468-0009.70144",
         "doi": "10.1111/1468-0009.70144",
@@ -26116,6 +26183,57 @@
     ],
     "elderCare": [
       {
+        "id": "doi:10.1186/s12877-026-08071-9",
+        "doi": "10.1186/s12877-026-08071-9",
+        "url": "https://doi.org/10.1186/s12877-026-08071-9",
+        "title": "Geriatric syndromes, multimorbidity, and life satisfaction among older adults in India: a cross-sectional analysis of the Longitudinal Ageing Study in India (LASI)",
+        "authors": [
+          "Bhrigu Jain",
+          "Akash Jaiswal",
+          "Mujtaba Waris",
+          "Jeetendra Yadav",
+          "Pramod Kumar",
+          "Prasun Chatterjee"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08806-8",
+        "doi": "10.1186/s12877-026-08806-8",
+        "url": "https://doi.org/10.1186/s12877-026-08806-8",
+        "title": "Association of type 2 diabetes management on recurrent urinary tract infection risk and antibiotic resistance in geriatric women",
+        "authors": [
+          "Sreya Gandra",
+          "Sara Papp",
+          "Zoe Bass",
+          "Alana L. Christie",
+          "Sara Begole",
+          "Jessica de Araujo Paula",
+          "Philippe Zimmern"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08688-w",
         "doi": "10.1186/s12877-026-08688-w",
         "url": "https://doi.org/10.1186/s12877-026-08688-w",
@@ -26322,6 +26440,31 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08809-5",
+        "doi": "10.1186/s12877-026-08809-5",
+        "url": "https://doi.org/10.1186/s12877-026-08809-5",
+        "title": "Large language models versus emergency physicians for care-level classification and mortality prediction in older adults with trauma: a blinded comparative evaluation using a prospectively collected cohort",
+        "authors": [
+          "Mehmet Ali Ata",
+          "Ali Aygun",
+          "Ibrahim Caltekin",
+          "Adem Koksal",
+          "Mehmet Seyfettin Sarıbas",
+          "Omer Yusuf Erdurmus"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-07",
         "fetched_from": "crossref"
       },
       {
@@ -30832,6 +30975,28 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1016/j.socscimed.2026.120138",
+        "doi": "10.1016/j.socscimed.2026.120138",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120138",
+        "title": "Between Flesh and Institution: A Topology of Embodied Subjectivity in Childbirth",
+        "authors": [
+          "Orli Dahan"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/gerona/glag269",
         "doi": "10.1093/gerona/glag269",
         "url": "https://doi.org/10.1093/gerona/glag269",
@@ -31350,6 +31515,59 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/ageing/afag354",
+        "doi": "10.1093/ageing/afag354",
+        "url": "https://doi.org/10.1093/ageing/afag354",
+        "title": "Best practice in preoperative and postoperative delirium assessment in patients with acute hip fracture: position paper from the Fragility Fracture Network",
+        "authors": [
+          "Rose S Penfold",
+          "Niamh A Merriman",
+          "Hui Min Khor",
+          "Karen Hertz",
+          "José L Dinamarca-Montecinos",
+          "Rhona McGlasson",
+          "Jacqueline C T Close",
+          "Cristina Ojeda-Thies",
+          "Alasdair M J MacLullich",
+          "Antony Johansen"
+        ],
+        "abstract": "Abstract                   Delirium is a severe and common neuropsychiatric condition that affects at least 1 in 4 patients with acute hip fracture. Integration of standardised delirium assessment into hip fracture care pathways is essential for early detection and effective management to improve patient outcomes. However, delirium assessment in national guidelines and hip fracture registries is inconsistent. There is a lack of standardisation, with variation in recommended tools, timing and frequency of assessment. Founded in 2011, the Fragility Fracture Network (FFN) is a global multidisciplinary organisation that aims to improve the management and secondary prevention of fragility fractures, while also promoting the wider establishment of hip fracture registries. This position paper from the FFN outlines existing evidence to support delirium assessment as part of routine hip fracture care and provides key recommendations for healthcare providers, policymakers and researchers. These recommendations aim to enhance the quality and consistency of delirium assessment and ultimately improve outcomes globally for patients with hip fracture. To support implementation, this paper distinguishes general perioperative delirium guidance, hip fracture registry/audit data capture and hip fracture-specific clinical standards, and emphasises monitoring of both assessment completion and positive score rates.",
+        "source": "Age and Ageing",
+        "issn": "0002-0729",
+        "date": "2026-11-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/ageing/afag349",
+        "doi": "10.1093/ageing/afag349",
+        "url": "https://doi.org/10.1093/ageing/afag349",
+        "title": "Dose–response relationship between exercise and cognitive function in older people with mild cognitive impairment: a Bayesian network meta-analysis",
+        "authors": [
+          "Linlin Yang",
+          "Xiaoan Chen",
+          "Zhichao Yuan",
+          "Yuwei Shan",
+          "Ming Hu"
+        ],
+        "abstract": "Abstract                                        Background                     Exercise interventions are regarded as an important nonpharmacological approach for improving cognitive function in older people with mild cognitive impairment. However, the relative effects of different exercise modalities and their most favourable dose ranges remain unclear.                                                           Methods                     A systematic review and Bayesian network meta-analysis of randomised controlled trials was conducted to compare the effects of different exercise modalities on cognitive function in older people with mild cognitive impairment. Exercise dose was standardised as metabolic equivalent minutes per week (MET-min/week), and a model-based dose–response network meta-analysis was further performed to examine the association between exercise dose and cognitive improvement.                                                           Results                     A total of 38 studies were included. Multicomponent exercise had the highest ranking probability and showed favourable relative effects, although comparisons with mind–body exercise and resistance training remained uncertain. Dose–response analysis indicated a nonlinear association between exercise dose and cognitive improvement. The posterior median curve peaked at ~906 MET-min/week, corresponding to a predicted effect size of 1.30, while at least 80% of the maximum predicted effect was achieved between 495 and 1200 MET-min/week. Cognitive benefits increased most markedly between 300 and 600 MET-min/week and then gradually plateaued. Peak doses varied across exercise modalities, with multicomponent exercise showing the widest high-benefit dose range.                                                           Conclusions                     Both exercise modality and dose influence cognitive improvement in older people with mild cognitive impairment. Multicomponent exercise may provide greater cognitive benefits, while moderate-to-high doses may be more favourable. These findings provide evidence to inform the selection of exercise modality and dose prescription for older people with mild cognitive impairment.",
+        "source": "Age and Ageing",
+        "issn": "0002-0729",
+        "date": "2026-11-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-07",
         "fetched_from": "crossref"
       },
       {
@@ -59716,6 +59934,73 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1111/1468-0009.70145",
+        "doi": "10.1111/1468-0009.70145",
+        "url": "https://doi.org/10.1111/1468-0009.70145",
+        "title": "Funding Pandemic Preparedness With Reverse Catastrophe Bonds",
+        "authors": [
+          "THOMAS KELLY",
+          "NATALIE KIILU"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Governments systematically underfund pandemic stockpiles due to political constraints because voters reward disaster response but not preparation, and unused stockpiles generate political backlash despite their high social value.                                                                                         Reverse catastrophe bonds incentivize private suppliers to stockpile medical countermeasures at their own expense and receive payment only when supplies are deployed during emergencies, shifting financial risk from taxpayers while decentralizing forecasting to market actors.                                                                                                                                                                                        Context                     Disaster preparation via strategic stockpiles is consistently underfunded. Politicians face pressure from voters to respond to disasters, not to prepare for them, undermining political incentives to invest in disaster preparation, including pandemic preparation. Yet, expected costs of future pandemics remain high, and the estimated value of pandemic preparation is high. Private actors have little incentive to maintain strategic stockpiles because the costs of developing and maintaining such supplies are high relative to the uncertain profit that would only materialize if a pandemic occurs.                                                           Methods                     This paper proposes a novel financing mechanism, reverse catastrophe bonds, to overcome political constraints for funding strategic stockpiles. We propose a model where private suppliers pay for the creation and maintenance of medical countermeasures and other disaster‐ready supplies in exchange for the government sponsor agreeing to purchase such private stockpiles at a set premium when a disaster occurs. This would allow governments to avoid unpopular spending on disaster stockpiling, increase societal levels of stockpiling, incentivize private actors to predict and prepare for disasters, and allow the government to distribute emergency goods via social rather than market mechanisms during disasters or pandemics. This model is a form of contingent purchasing agreement related to, but distinct from, advance market commitments.                                                           Findings                     Unlike advance market commitments, reverse catastrophe bonds shift risk from government sponsors to private suppliers. This model also decentralizes product selection and quantity stockpiling decisions.                                                           Conclusions                     Reverse catastrophe bonds offer a politically feasible path to expanded pandemic stockpiling. The mechanism encourages research and development investment in medical countermeasures, increases stockpile diversity, and allows democratic allocation during crises while avoiding price gouging. We discuss how such a system could be integrated into existing disaster preparation frameworks in the United States and the United Kingdom.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70146",
+        "doi": "10.1111/1468-0009.70146",
+        "url": "https://doi.org/10.1111/1468-0009.70146",
+        "title": "What Makes Public Health Policy Last? A Concept‐Mapping Framework for Policy Sustainability",
+        "authors": [
+          "SARAH MORELAND‐RUSSELL",
+          "JESSICA GANNON",
+          "REBEKAH R. JACOB",
+          "EDEN MERSIEHAZEN",
+          "ABEL REGASSA",
+          "KAREN JOYNT MADDOX",
+          "ROSS C. BROWNSON"
+        ],
+        "abstract": "Policy Points                                                                                                                                         The sustainability of public health policy does not rest simply on whether a law, regulation, or governing instrument remains in place; it also depends on implementation, enforcement, accountability, legitimacy, adaptation, resources, and continued population benefit.                                                                                         This developmental mixed‐methods study identified eight expert‐derived domains of public health policy sustainability that can help policymakers, public health agencies, advocates, and researchers assess where policies are vulnerable to erosion after adoption.                                                                                         In this expert sample, resources and funding were rated, on average, as the most important and least feasible domain, suggesting that durable public health impact requires sustained investment and administrative capacity after enactment.                                                                                                                                                                                        Context                     Public health policies are often judged by adoption, but their population health value depends on whether they are sustained over time. Policies may remain formally enacted while losing enforcement capacity, administrative support, public legitimacy, or equity impact. Despite policy's central role in population health, policy sustainability remains undertheorized in health policy research.                                                           Methods                                            We conducted a developmental mixed‐methods study to identify the core components of public health policy sustainability. The study integrated a scoping review, expert input, and concept mapping. Public health and policy experts from academia, government, advocacy, and practice participated in brainstorming (                       n                        = 68) and in sorting and/or rating activities (                       n                        = 49). Participants generated statements in response to a prompt about what helps an effective public health policy last over time. We consolidated and analyzed statements using multidimensional scaling and hierarchical cluster analysis. Participants rated each statement on importance and feasibility. Ratings were summarized descriptively.                                                                                Findings                     Participants generated 240 statements, which were reduced to 70 unique items. Concept mapping identified eight domains of public health policy sustainability: societal benefit, accountability, evidence and equity, strategic communication, resources and funding, implementation, partner and stakeholder engagement, and policy design and alignment. Importance ratings were generally higher than feasibility ratings. Resources and funding had the highest mean importance and lowest mean feasibility ratings. Evidence and equity had the highest mean feasibility rating; these descriptive patterns are exploratory.                                                           Conclusions                     The sustainability of public health policy is multidimensional and involves more than the adoption or continuation of certain policies. Sustained policy appears to depend on continued benefit, accountability, implementation support, stakeholder engagement, and alignment with changing systems and contexts. This framework provides a foundation for future measurement, empirical testing, and efforts to strengthen the durability of public health policy.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70139",
+        "doi": "10.1111/1468-0009.70139",
+        "url": "https://doi.org/10.1111/1468-0009.70139",
+        "title": "Future Models of AI‐Augmented Primary Care: Lessons From High‐Stakes Industries",
+        "authors": [
+          "LUKE N. ALLEN"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Devolving clinical decision‐making tasks to artificial intelligence (AI) could transform primary care, which can deliver approximately 90% of essential health interventions. However, the greatest efficiency, quality, and cost gains are predicated on maintaining the ability to identify and act on inevitable system failures.                                                                                         Automation experiences from other high‐stakes industries offer three potential models of AI augmentation: clinicians as copilots (working alongside synthetic colleagues), clinicians as remote supervisors (overseeing semiautonomous AI clinical agents), and clinicians as system managers (setting parameters for largely autonomous AI care provider systems). In each scenario, staff will require additional skills, supportive regulations, and significant ongoing simulation training to maintain relevant competencies.                                                                                         The impact of AI augmentation will vary widely by context, with the greatest potential gains for populations currently experiencing the worst access to high‐quality care (notably low‐income and remote populations). Policymakers should consider which model is most appropriate given their existing priorities, resources, and population needs.                                                                                                                                                                                        Context                     Artificial intelligence (AI) could transform primary care by improving access, quality, and efficiency while addressing global workforce shortages. However, delegating clinical decisions to increasingly autonomous systems raises fundamental questions about human oversight, professional competence, accountability, and patient safety. Experiences from other high‐stakes industries offer lessons for designing future models of AI‐augmented care.                                                           Methods                     This Perspective draws on illustrative examples from aviation, nuclear power, algorithmic trading, autonomous vehicles, and autonomous weapons systems. It examines how these sectors have delegated decision‐making to automated systems, with particular attention to workforce implications, human oversight, system failures, and legal accountability. Cross‐cutting lessons are used to develop a conceptual framework for AI‐augmented primary care.                                                           Findings                                            Three potential models are identified: (1)                       clinicians as copilots                       , working alongside AI systems while retaining responsibility for individual clinical decisions; (2)                       clinicians as remote supervisors                       , overseeing AI agents that autonomously manage high‐volume, low‐risk encounters and escalate complex cases; and (3)                       clinicians as system managers                       , setting parameters and monitoring largely autonomous care systems at population scale. Each model offers different opportunities for improving access, quality, and efficiency, but introduces distinct risks. Lessons from other industries highlight the dangers of automation bias, degradation of clinical skills, inadequate situational awareness, systematic failures at scale, and assigning clinicians responsibility for decisions they cannot meaningfully control. More autonomous models may reduce workforce requirements but demand stronger regulatory safeguards, continuous monitoring, simulation training, and contingency arrangements.                                                                                Conclusions                     AI augmentation stands to fundamentally reshape primary care. Policymakers should consider different models of human‐AI collaboration according to local needs, capabilities, and risk tolerance, rather than assuming that human oversight must take a single form. Safe implementation will require aligning accountability with meaningful control.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1056/nejmicm2609707",
         "doi": "10.1056/nejmicm2609707",
         "url": "https://doi.org/10.1056/nejmicm2609707",
@@ -60004,6 +60289,28 @@
           "healthReform"
         ],
         "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70144",
+        "doi": "10.1111/1468-0009.70144",
+        "url": "https://doi.org/10.1111/1468-0009.70144",
+        "title": "Revisiting Medicaid's Long‐Standing Institution for Mental Diseases (IMD) Exclusion: Evidence from Free‐Standing Psychiatric Hospitals in the United States",
+        "authors": [
+          "FADI MARTINOS",
+          "DAVID FRISVOLD",
+          "DAN SHANE"
+        ],
+        "abstract": "Policy Points                                                                                                                                         The United States faces a high burden of substance use disorders and serious mental illness alongside a continued decrease in the numbers of psychiatric beds and inpatient psychiatric units. In this context, free‐standing psychiatric hospitals (FSPHs) play an important role in the behavioral health care continuum, particularly for individuals requiring inpatient care.                                                                                         The findings of this study suggest that the waiver of the Institution for Mental Diseases exclusion has improved the utilization of Medicaid‐covered inpatient care at certain FSPHs, but these gains have not been evenly distributed. Rather, the increases have been concentrated among for‐profit FSPHs and FSPHs with higher bed capacities.                                                                                         Policy makers and practitioners designing these waivers should reconsider their incentive structure. This could include conditioning federal matching funds on states’ commitment to investing in FSPHs and the populations they serve.                                                                                                                                                                                        Context                     The Institution for Mental Diseases exclusion is a federal mandate that prohibits federal financing for services provided to individuals aged 21 to 64 years in IMDs. In 2015, the Centers for Medicare &amp; Medicaid Services issued guidance allowing states to waive this exclusion for individuals treated for substance use disorders in IMDs, and in 2018, CMS expanded the waiver program to include individuals treated for serious mental illnesses. This study explores the impact of these waivers on the utilization of inpatient care at free‐standing psychiatric hospitals (FSPHs) in the United States.                                                           Methods                     A difference‐in‐differences design was used to estimate changes in inpatient days and inpatient discharges where the expected payer was Medicaid (i.e., Medicaid inpatient days and discharges) and inpatient lengths of stay at FSPHs. Changes were also estimated on the basis of the hospitals’ ownership and bed capacity. The study period spanned the years from 2013 to 2022 and included 4,513 hospital‐year observations and 502 unique FSPHs. Data were extracted from the RAND version of the Healthcare Provider Cost Reporting Information System, the American Hospital Association Survey, and the American Community Survey, as well as from Kaiser Family Foundation's Medicaid waiver tracker.                                                           Findings                                            Analysis of the data revealed increases of 2,563 Medicaid inpatient days (                       P                        &lt; .05) and 268 Medicaid inpatient discharges (                       P                        &lt; .01) among for‐profit FSPHs, representing 43% and 40% relative increases, respectively, from the baseline period. In addition, an increase of 3,025 Medicaid inpatient days (                       P                        &lt; .05) was found among FSPHs with higher bed capacities, representing a 30% relative increase from the baseline period. Changes in Medicaid inpatient days represented 8% and 3.5% of total staffed bed days among for‐profit FSPHs and FSPHs with a higher bed capacities, respectively. The inpatient length of stay increased by 1.1 days (                       P                        &lt; .05) among for‐profit FSPHs, constituting a 10% relative increase from the baseline period.                                                                                Conclusions                     The study findings suggest that IMD exclusion waivers may increase Medicaid‐covered inpatient care only at for‐profit FSPHs and FSPHs with higher bed capacities.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-03",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-06",
         "fetched_from": "crossref"
       },
       {
@@ -60599,28 +60906,6 @@
           "healthReform"
         ],
         "firstSeen": "2026-12-04",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1111/1468-0009.70144",
-        "doi": "10.1111/1468-0009.70144",
-        "url": "https://doi.org/10.1111/1468-0009.70144",
-        "title": "Revisiting Medicaid's Long‐Standing Institution for Mental Diseases (IMD) Exclusion: Evidence from Free‐Standing Psychiatric Hospitals in the United States",
-        "authors": [
-          "FADI MARTINOS",
-          "DAVID FRISVOLD",
-          "DAN SHANE"
-        ],
-        "abstract": "Policy Points                                                                                                                                         The United States faces a high burden of substance use disorders and serious mental illness alongside a continued decrease in the numbers of psychiatric beds and inpatient psychiatric units. In this context, free‐standing psychiatric hospitals (FSPHs) play an important role in the behavioral health care continuum, particularly for individuals requiring inpatient care.                                                                                         The findings of this study suggest that the waiver of the Institution for Mental Diseases exclusion has improved the utilization of Medicaid‐covered inpatient care at certain FSPHs, but these gains have not been evenly distributed. Rather, the increases have been concentrated among for‐profit FSPHs and FSPHs with higher bed capacities.                                                                                         Policy makers and practitioners designing these waivers should reconsider their incentive structure. This could include conditioning federal matching funds on states’ commitment to investing in FSPHs and the populations they serve.                                                                                                                                                                                        Context                     The Institution for Mental Diseases exclusion is a federal mandate that prohibits federal financing for services provided to individuals aged 21 to 64 years in IMDs. In 2015, the Centers for Medicare &amp; Medicaid Services issued guidance allowing states to waive this exclusion for individuals treated for substance use disorders in IMDs, and in 2018, CMS expanded the waiver program to include individuals treated for serious mental illnesses. This study explores the impact of these waivers on the utilization of inpatient care at free‐standing psychiatric hospitals (FSPHs) in the United States.                                                           Methods                     A difference‐in‐differences design was used to estimate changes in inpatient days and inpatient discharges where the expected payer was Medicaid (i.e., Medicaid inpatient days and discharges) and inpatient lengths of stay at FSPHs. Changes were also estimated on the basis of the hospitals’ ownership and bed capacity. The study period spanned the years from 2013 to 2022 and included 4,513 hospital‐year observations and 502 unique FSPHs. Data were extracted from the RAND version of the Healthcare Provider Cost Reporting Information System, the American Hospital Association Survey, and the American Community Survey, as well as from Kaiser Family Foundation's Medicaid waiver tracker.                                                           Findings                                            Analysis of the data revealed increases of 2,563 Medicaid inpatient days (                       P                        &lt; .05) and 268 Medicaid inpatient discharges (                       P                        &lt; .01) among for‐profit FSPHs, representing 43% and 40% relative increases, respectively, from the baseline period. In addition, an increase of 3,025 Medicaid inpatient days (                       P                        &lt; .05) was found among FSPHs with higher bed capacities, representing a 30% relative increase from the baseline period. Changes in Medicaid inpatient days represented 8% and 3.5% of total staffed bed days among for‐profit FSPHs and FSPHs with a higher bed capacities, respectively. The inpatient length of stay increased by 1.1 days (                       P                        &lt; .05) among for‐profit FSPHs, constituting a 10% relative increase from the baseline period.                                                                                Conclusions                     The study findings suggest that IMD exclusion waivers may increase Medicaid‐covered inpatient care only at for‐profit FSPHs and FSPHs with higher bed capacities.",
-        "source": "The Milbank Quarterly",
-        "issn": "0887-378X",
-        "date": "2026-12-03",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "socialSecurity"
-        ],
-        "firstSeen": "2026-12-06",
         "fetched_from": "crossref"
       },
       {
@@ -63819,6 +64104,74 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1016/j.socscimed.2026.120106",
+        "doi": "10.1016/j.socscimed.2026.120106",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120106",
+        "title": "No Negative Reviews? Mechanisms Generating Patients’ Love Affair with Online Medical Platforms in China",
+        "authors": [
+          "Yingzhe Zhu"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120093",
+        "doi": "10.1016/j.socscimed.2026.120093",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120093",
+        "title": "Pathology and Power: Cancer diagnostics amidst scarcity and improvisation in Haiti and Tanzania",
+        "authors": [
+          "Thandeka Cochrane",
+          "Rebecca Henderson"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120142",
+        "doi": "10.1016/j.socscimed.2026.120142",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120142",
+        "title": "Worlds of Healthcare and Long-Term Care. A Typology of OECD Countries",
+        "authors": [
+          "Claus Wendt",
+          "Philipp Linden"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1001/jama.2026.12754",
         "doi": "10.1001/jama.2026.12754",
         "url": "https://doi.org/10.1001/jama.2026.12754",
@@ -66113,74 +66466,6 @@
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1016/j.socscimed.2026.120106",
-        "doi": "10.1016/j.socscimed.2026.120106",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120106",
-        "title": "No Negative Reviews? Mechanisms Generating Patients’ Love Affair with Online Medical Platforms in China",
-        "authors": [
-          "Yingzhe Zhu"
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-06",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/j.socscimed.2026.120093",
-        "doi": "10.1016/j.socscimed.2026.120093",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120093",
-        "title": "Pathology and Power: Cancer diagnostics amidst scarcity and improvisation in Haiti and Tanzania",
-        "authors": [
-          "Thandeka Cochrane",
-          "Rebecca Henderson"
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-06",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/j.socscimed.2026.120142",
-        "doi": "10.1016/j.socscimed.2026.120142",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120142",
-        "title": "Worlds of Healthcare and Long-Term Care. A Typology of OECD Countries",
-        "authors": [
-          "Claus Wendt",
-          "Philipp Linden"
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-06",
-        "fetched_from": "crossref"
-      },
-      {
         "id": "doi:10.1016/j.jval.2026.11.013",
         "doi": "10.1016/j.jval.2026.11.013",
         "url": "https://doi.org/10.1016/j.jval.2026.11.013",
@@ -66206,6 +66491,28 @@
           "healthReform"
         ],
         "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120138",
+        "doi": "10.1016/j.socscimed.2026.120138",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120138",
+        "title": "Between Flesh and Institution: A Topology of Embodied Subjectivity in Childbirth",
+        "authors": [
+          "Orli Dahan"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-07",
         "fetched_from": "crossref"
       },
       {
@@ -111460,6 +111767,57 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1186/s12877-026-08071-9",
+        "doi": "10.1186/s12877-026-08071-9",
+        "url": "https://doi.org/10.1186/s12877-026-08071-9",
+        "title": "Geriatric syndromes, multimorbidity, and life satisfaction among older adults in India: a cross-sectional analysis of the Longitudinal Ageing Study in India (LASI)",
+        "authors": [
+          "Bhrigu Jain",
+          "Akash Jaiswal",
+          "Mujtaba Waris",
+          "Jeetendra Yadav",
+          "Pramod Kumar",
+          "Prasun Chatterjee"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08806-8",
+        "doi": "10.1186/s12877-026-08806-8",
+        "url": "https://doi.org/10.1186/s12877-026-08806-8",
+        "title": "Association of type 2 diabetes management on recurrent urinary tract infection risk and antibiotic resistance in geriatric women",
+        "authors": [
+          "Sreya Gandra",
+          "Sara Papp",
+          "Zoe Bass",
+          "Alana L. Christie",
+          "Sara Begole",
+          "Jessica de Araujo Paula",
+          "Philippe Zimmern"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08688-w",
         "doi": "10.1186/s12877-026-08688-w",
         "url": "https://doi.org/10.1186/s12877-026-08688-w",
@@ -111666,6 +112024,31 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08809-5",
+        "doi": "10.1186/s12877-026-08809-5",
+        "url": "https://doi.org/10.1186/s12877-026-08809-5",
+        "title": "Large language models versus emergency physicians for care-level classification and mortality prediction in older adults with trauma: a blinded comparative evaluation using a prospectively collected cohort",
+        "authors": [
+          "Mehmet Ali Ata",
+          "Ali Aygun",
+          "Ibrahim Caltekin",
+          "Adem Koksal",
+          "Mehmet Seyfettin Sarıbas",
+          "Omer Yusuf Erdurmus"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-06",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-07",
         "fetched_from": "crossref"
       },
       {
@@ -116733,6 +117116,74 @@
           "socialWork"
         ],
         "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120106",
+        "doi": "10.1016/j.socscimed.2026.120106",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120106",
+        "title": "No Negative Reviews? Mechanisms Generating Patients’ Love Affair with Online Medical Platforms in China",
+        "authors": [
+          "Yingzhe Zhu"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120093",
+        "doi": "10.1016/j.socscimed.2026.120093",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120093",
+        "title": "Pathology and Power: Cancer diagnostics amidst scarcity and improvisation in Haiti and Tanzania",
+        "authors": [
+          "Thandeka Cochrane",
+          "Rebecca Henderson"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120142",
+        "doi": "10.1016/j.socscimed.2026.120142",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120142",
+        "title": "Worlds of Healthcare and Long-Term Care. A Typology of OECD Countries",
+        "authors": [
+          "Claus Wendt",
+          "Philipp Linden"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
         "fetched_from": "crossref"
       },
       {
@@ -147033,12 +147484,12 @@
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1016/j.socscimed.2026.120106",
-        "doi": "10.1016/j.socscimed.2026.120106",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120106",
-        "title": "No Negative Reviews? Mechanisms Generating Patients’ Love Affair with Online Medical Platforms in China",
+        "id": "doi:10.1016/j.socscimed.2026.120138",
+        "doi": "10.1016/j.socscimed.2026.120138",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120138",
+        "title": "Between Flesh and Institution: A Topology of Embodied Subjectivity in Childbirth",
         "authors": [
-          "Yingzhe Zhu"
+          "Orli Dahan"
         ],
         "abstract": "",
         "source": "Social Science &amp; Medicine",
@@ -147051,53 +147502,7 @@
           "agingHealth",
           "socialWork"
         ],
-        "firstSeen": "2026-12-06",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/j.socscimed.2026.120093",
-        "doi": "10.1016/j.socscimed.2026.120093",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120093",
-        "title": "Pathology and Power: Cancer diagnostics amidst scarcity and improvisation in Haiti and Tanzania",
-        "authors": [
-          "Thandeka Cochrane",
-          "Rebecca Henderson"
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-06",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1016/j.socscimed.2026.120142",
-        "doi": "10.1016/j.socscimed.2026.120142",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120142",
-        "title": "Worlds of Healthcare and Long-Term Care. A Typology of OECD Countries",
-        "authors": [
-          "Claus Wendt",
-          "Philipp Linden"
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-06",
+        "firstSeen": "2026-12-07",
         "fetched_from": "crossref"
       },
       {
@@ -147637,6 +148042,59 @@
           "healthReform"
         ],
         "firstSeen": "2026-12-02",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/ageing/afag354",
+        "doi": "10.1093/ageing/afag354",
+        "url": "https://doi.org/10.1093/ageing/afag354",
+        "title": "Best practice in preoperative and postoperative delirium assessment in patients with acute hip fracture: position paper from the Fragility Fracture Network",
+        "authors": [
+          "Rose S Penfold",
+          "Niamh A Merriman",
+          "Hui Min Khor",
+          "Karen Hertz",
+          "José L Dinamarca-Montecinos",
+          "Rhona McGlasson",
+          "Jacqueline C T Close",
+          "Cristina Ojeda-Thies",
+          "Alasdair M J MacLullich",
+          "Antony Johansen"
+        ],
+        "abstract": "Abstract                   Delirium is a severe and common neuropsychiatric condition that affects at least 1 in 4 patients with acute hip fracture. Integration of standardised delirium assessment into hip fracture care pathways is essential for early detection and effective management to improve patient outcomes. However, delirium assessment in national guidelines and hip fracture registries is inconsistent. There is a lack of standardisation, with variation in recommended tools, timing and frequency of assessment. Founded in 2011, the Fragility Fracture Network (FFN) is a global multidisciplinary organisation that aims to improve the management and secondary prevention of fragility fractures, while also promoting the wider establishment of hip fracture registries. This position paper from the FFN outlines existing evidence to support delirium assessment as part of routine hip fracture care and provides key recommendations for healthcare providers, policymakers and researchers. These recommendations aim to enhance the quality and consistency of delirium assessment and ultimately improve outcomes globally for patients with hip fracture. To support implementation, this paper distinguishes general perioperative delirium guidance, hip fracture registry/audit data capture and hip fracture-specific clinical standards, and emphasises monitoring of both assessment completion and positive score rates.",
+        "source": "Age and Ageing",
+        "issn": "0002-0729",
+        "date": "2026-11-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/ageing/afag349",
+        "doi": "10.1093/ageing/afag349",
+        "url": "https://doi.org/10.1093/ageing/afag349",
+        "title": "Dose–response relationship between exercise and cognitive function in older people with mild cognitive impairment: a Bayesian network meta-analysis",
+        "authors": [
+          "Linlin Yang",
+          "Xiaoan Chen",
+          "Zhichao Yuan",
+          "Yuwei Shan",
+          "Ming Hu"
+        ],
+        "abstract": "Abstract                                        Background                     Exercise interventions are regarded as an important nonpharmacological approach for improving cognitive function in older people with mild cognitive impairment. However, the relative effects of different exercise modalities and their most favourable dose ranges remain unclear.                                                           Methods                     A systematic review and Bayesian network meta-analysis of randomised controlled trials was conducted to compare the effects of different exercise modalities on cognitive function in older people with mild cognitive impairment. Exercise dose was standardised as metabolic equivalent minutes per week (MET-min/week), and a model-based dose–response network meta-analysis was further performed to examine the association between exercise dose and cognitive improvement.                                                           Results                     A total of 38 studies were included. Multicomponent exercise had the highest ranking probability and showed favourable relative effects, although comparisons with mind–body exercise and resistance training remained uncertain. Dose–response analysis indicated a nonlinear association between exercise dose and cognitive improvement. The posterior median curve peaked at ~906 MET-min/week, corresponding to a predicted effect size of 1.30, while at least 80% of the maximum predicted effect was achieved between 495 and 1200 MET-min/week. Cognitive benefits increased most markedly between 300 and 600 MET-min/week and then gradually plateaued. Peak doses varied across exercise modalities, with multicomponent exercise showing the widest high-benefit dose range.                                                           Conclusions                     Both exercise modality and dose influence cognitive improvement in older people with mild cognitive impairment. Multicomponent exercise may provide greater cognitive benefits, while moderate-to-high doses may be more favourable. These findings provide evidence to inform the selection of exercise modality and dose prescription for older people with mild cognitive impairment.",
+        "source": "Age and Ageing",
+        "issn": "0002-0729",
+        "date": "2026-11-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-07",
         "fetched_from": "crossref"
       },
       {
@@ -189167,6 +189625,26 @@
     ],
     "socialWork": [
       {
+        "id": "doi:10.1007/s10896-026-01201-2",
+        "doi": "10.1007/s10896-026-01201-2",
+        "url": "https://doi.org/10.1007/s10896-026-01201-2",
+        "title": "Why are the Rates of Sexual Violence Static Despite Decades of Prevention? The Failures of Postfeminist Consent and the Endurance of Rape Culture",
+        "authors": [
+          "JJ Wright",
+          "Gillian Robinson"
+        ],
+        "abstract": "Abstract                                        Purpose and Methods                     Despite decades of prevention programming, rates of sexual violence (SV) have not meaningfully declined. This article draws on participatory research with straight and LBTQ+ peer educators in Canada to examine why prevention efforts have not produced meaningful reductions in SV. The concept of unconscious endurance is advanced to describe how cisheteronormativity and postfeminist sensibilities compel women and AFAB non-binary people, including those with feminist commitments and anti-SV training, to remain in unwanted or unequal sexual encounters, recasting self-sacrifice as care, confidence, or empowerment. These dynamics persist even as schools and universities expand prevention curricula, underscoring the structural endurance of rape culture.                                                           Results                     The findings highlight three interrelated themes: (1) heterosexual scripts continue to organize sexual and relational life through endurance, where prioritizing men’s pleasure and ego is normalized as part of intimacy; (2) a strengths-based approach shifts attention from risk-focused prevention to how queer sexual cultures provide counter-scripts grounded in joy, reciprocity, and mutuality, illuminating what is foreclosed when prevention ignores cisheteronormativity as a structuring violence; and (3) prevention efforts confront a pedagogical paradox, as attempts to challenge cis heterosexual men’s entitlement risk reinscribing women and non-binary people with the emotional labour of persuasion.                                                           Conclusions                     Situated in a political moment marked by resurgent misogyny —including the rise of ‘tradfeminist’ ideals that reassert women’s subordination— and anti-queer backlash, this article argues that prevention must move beyond frameworks centered on awareness, consent, or bystander intervention to reimagine sexual ethics. From this analysis, queer sexual joy is taken up not only as an epistemology but also as a pedagogical orientation. It disrupts endurance and reorients sexual ethics toward reciprocity and care, unsettling cisheteronormative defaults and offering new ethical possibilities for all sexual relationships.",
+        "source": "Journal of Family Violence",
+        "issn": "0885-7482",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/bjsw/bcag305",
         "doi": "10.1093/bjsw/bcag305",
         "url": "https://doi.org/10.1093/bjsw/bcag305",
@@ -191593,6 +192071,74 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1016/j.socscimed.2026.120106",
+        "doi": "10.1016/j.socscimed.2026.120106",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120106",
+        "title": "No Negative Reviews? Mechanisms Generating Patients’ Love Affair with Online Medical Platforms in China",
+        "authors": [
+          "Yingzhe Zhu"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120093",
+        "doi": "10.1016/j.socscimed.2026.120093",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120093",
+        "title": "Pathology and Power: Cancer diagnostics amidst scarcity and improvisation in Haiti and Tanzania",
+        "authors": [
+          "Thandeka Cochrane",
+          "Rebecca Henderson"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120142",
+        "doi": "10.1016/j.socscimed.2026.120142",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120142",
+        "title": "Worlds of Healthcare and Long-Term Care. A Typology of OECD Countries",
+        "authors": [
+          "Claus Wendt",
+          "Philipp Linden"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1016/j.childyouth.2026.109255",
         "doi": "10.1016/j.childyouth.2026.109255",
         "url": "https://doi.org/10.1016/j.childyouth.2026.109255",
@@ -192465,12 +193011,12 @@
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1016/j.socscimed.2026.120106",
-        "doi": "10.1016/j.socscimed.2026.120106",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120106",
-        "title": "No Negative Reviews? Mechanisms Generating Patients’ Love Affair with Online Medical Platforms in China",
+        "id": "doi:10.1016/j.socscimed.2026.120138",
+        "doi": "10.1016/j.socscimed.2026.120138",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120138",
+        "title": "Between Flesh and Institution: A Topology of Embodied Subjectivity in Childbirth",
         "authors": [
-          "Yingzhe Zhu"
+          "Orli Dahan"
         ],
         "abstract": "",
         "source": "Social Science &amp; Medicine",
@@ -192483,53 +193029,48 @@
           "agingHealth",
           "socialWork"
         ],
-        "firstSeen": "2026-12-06",
+        "firstSeen": "2026-12-07",
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1016/j.socscimed.2026.120093",
-        "doi": "10.1016/j.socscimed.2026.120093",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120093",
-        "title": "Pathology and Power: Cancer diagnostics amidst scarcity and improvisation in Haiti and Tanzania",
+        "id": "doi:10.1016/j.childyouth.2026.109373",
+        "doi": "10.1016/j.childyouth.2026.109373",
+        "url": "https://doi.org/10.1016/j.childyouth.2026.109373",
+        "title": "Determinants of student well-being at school: a systematic review",
         "authors": [
-          "Thandeka Cochrane",
-          "Rebecca Henderson"
+          "Łukasz Nikel"
         ],
         "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
+        "source": "Children and Youth Services Review",
+        "issn": "0190-7409",
         "date": "2026-12-01",
         "subjects": [],
         "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
           "socialWork"
         ],
-        "firstSeen": "2026-12-06",
+        "firstSeen": "2026-12-07",
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1016/j.socscimed.2026.120142",
-        "doi": "10.1016/j.socscimed.2026.120142",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120142",
-        "title": "Worlds of Healthcare and Long-Term Care. A Typology of OECD Countries",
+        "id": "doi:10.1016/j.childyouth.2026.109372",
+        "doi": "10.1016/j.childyouth.2026.109372",
+        "url": "https://doi.org/10.1016/j.childyouth.2026.109372",
+        "title": "Political priority and capacity for addressing sexual violence against children: The case of Chile",
         "authors": [
-          "Claus Wendt",
-          "Philipp Linden"
+          "Miranda Bain",
+          "M.Belén Ortega-Senet",
+          "Cristián Pinto-Cortez",
+          "Edgardo Toro-Quezada"
         ],
         "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
+        "source": "Children and Youth Services Review",
+        "issn": "0190-7409",
         "date": "2026-12-01",
         "subjects": [],
         "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
           "socialWork"
         ],
-        "firstSeen": "2026-12-06",
+        "firstSeen": "2026-12-07",
         "fetched_from": "crossref"
       },
       {
@@ -205791,11 +206332,11 @@
     ]
   },
   "totals": {
-    "socialSecurity": 1655,
-    "elderCare": 1329,
-    "healthReform": 1935,
-    "agingHealth": 3001,
-    "socialWork": 720
+    "socialSecurity": 1658,
+    "elderCare": 1335,
+    "healthReform": 1939,
+    "agingHealth": 3007,
+    "socialWork": 724
   },
   "feeds_ok": 41
 }
