@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "fetched": "2026-12-07T10:08:36+00:00",
+  "date": "2026-12-08",
+  "fetched": "2026-12-08T12:02:30+00:00",
   "domains": {
     "socialSecurity": [
       {
@@ -26183,6 +26183,77 @@
     ],
     "elderCare": [
       {
+        "id": "doi:10.1186/s12877-026-08813-9",
+        "doi": "10.1186/s12877-026-08813-9",
+        "url": "https://doi.org/10.1186/s12877-026-08813-9",
+        "title": "Domestic abuse of older people with care needs – perspectives from home care staff in Sweden",
+        "authors": [
+          "Ramona Schenell",
+          "Anna Ryan Bengtsson",
+          "Mikael Ludvigsson",
+          "Johanna Simmons"
+        ],
+        "abstract": "Abstract                                        Background                     Abuse of older people is common, particularly among those who depend on others for support with activities of daily living. This study focuses on older adults’ exposure to domestic abuse, including abuse perpetrated by intimate partners and adult children, while excluding abuse by staff in health and social care. Home care staff may be well positioned to identify abusive behaviours in this context, yet their experiences have rarely been investigated. Therefore, the aim of this study was to explore domestic abu​se of older adults with care needs from the perspective of home care staff in Sweden.                                                           Methods                                            Focus group interviews (                       n                        = 11) were conducted with staff working in home care services and home health care (                       n                        = 35) in Sweden. Assistant nurses, registered health care professionals (registered nurses, physiotherapists and occupational therapists) and managers were included. Data were analysed using qualitative content analysis.                                                                                Results                     The analysis revealed one overarching theme: From care to harmful practices: abuse occurring across a spectrum of concerns and self-interest. The theme illustrates that care and domestic abuse are intertwined in many caregiving relationships. At one end of the spectrum, harmful practices are carried out with concern for the older adult but may still result in controlling and abusive behaviours, as well as physical harm. At the other end of the spectrum, harm is intentional, and people exploit care needs for personal gain.                                                           Conclusions                     Domestic abuse of older people may arise from care and concern and from power and control. This underscores the importance of considering both the challenges inherent in caregiving situations, such as caregiver burden, and the factors common to abusive intimate relationships, such as power imbalances. Home care services can play a vital role in identifying and intervening in cases of domestic abuse of older adults with care needs. This study also highlights the importance of reflecting on when safety is prioritised at the expense of autonomy, and on balancing older adults’ needs against the relatives’ wishes. Closer collaboration is needed between care services and domestic abuse services, alongside attention to ageism and policy shifts such as ageing in place.                                                           Trial registration                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-08",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08817-5",
+        "doi": "10.1186/s12877-026-08817-5",
+        "url": "https://doi.org/10.1186/s12877-026-08817-5",
+        "title": "Non-pharmacological interventions for preventing postoperative delirium after hip fracture in older adults: a systematic review and meta-analysis of randomized controlled trials",
+        "authors": [
+          "Qiannan Zhang",
+          "Jingzhuo Ren",
+          "Fei Ren",
+          "Fan Zhang",
+          "Yi Wei",
+          "Zhaoping Xue",
+          "Lixin Liu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-08",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08761-4",
+        "doi": "10.1186/s12877-026-08761-4",
+        "url": "https://doi.org/10.1186/s12877-026-08761-4",
+        "title": "Upper-limb functional disability is associated with slower anticipatory object-grasping judgments in older adults: a case-control study",
+        "authors": [
+          "Guillaume Galliou",
+          "Lucette Toussaint",
+          "Thomas Rulleau"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-08",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08071-9",
         "doi": "10.1186/s12877-026-08071-9",
         "url": "https://doi.org/10.1186/s12877-026-08071-9",
@@ -26231,6 +26302,240 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag270",
+        "doi": "10.1093/gerona/glag270",
+        "url": "https://doi.org/10.1093/gerona/glag270",
+        "title": "Integrating supervised and unsupervised machine learning for behavior segmentation reveals latent frailty signatures and improves aging clocks in isogenic and outbred mice",
+        "authors": [
+          "Gautam S Sabnis",
+          "Dustin M Miao",
+          "Vivek Kumar"
+        ],
+        "abstract": "Abstract                   Manual frailty index (FI) assessment in mice is a strong predictor of morbidity and mortality, and is frequently used in mechanistic and translational geroscience. However, it is labor-intensive, requires expert training, and is vulnerable to scorer variability. We previously developed a visual Frailty Index (vFI) that objectively predicts age and frailty using expert-defined, supervised behavioral features extracted from open-field videos. However, relying solely on human-defined features may miss subtle, latent behavioral signatures of aging. Here, we test whether unsupervised behavioral discovery using Keypoint-MoSeq (KPMS) could uncover these hidden signatures and improve the prediction of aging-related outcomes. Using a large dataset of isogenic C57BL/6J (B6J) and genetically diverse Diversity Outbred (DO) mice, we find that unsupervised features are highly predictive of chronological age, biological frailty, and the proportion of life lived (PLL). Notably, while supervised features outperformed unsupervised features for chronological age and PLL and performed comparably for frailty, combining both feature sets yielded the highest predictive accuracy across all outcomes. Despite these improvements, models trained on either feature set failed to generalize across strains, confirming that behavioral manifestations of aging are strongly population-specific. These findings demonstrate that supervised and unsupervised machine vision provide complementary information, establishing a highly sensitive, scalable, and non-invasive framework for objective geroscience in rodents.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag279",
+        "doi": "10.1093/gerona/glag279",
+        "url": "https://doi.org/10.1093/gerona/glag279",
+        "title": "Interactive Effects of Residential Segregation and APOE-ε4 Status on Cognitive, Plasma Biomarker, and Neuroimaging Markers of Alzheimer’s Disease and Related Dementias Risk",
+        "authors": [
+          "Yemi L Tchala",
+          "Abbey M Hamlin",
+          "Vincent T Holm",
+          "Christian J Jackson",
+          "Chidinma B Ogbu",
+          "Alexandra L Clark"
+        ],
+        "abstract": "Abstract                   Racial residential segregation is a structural determinant of health associated with increased risk for Alzheimer’s disease and related dementias (ADRD). Although segregation has been linked to cognitive decline, it remains unclear whether the effects of segregation on ADRD-related cognitive and biomarker outcomes differ according to genetic susceptibility. The present study examined interactions between segregation and apolipoprotein (APOE) ε4 carrier status on subjective cognition, plasma biomarker, and neuroimaging markers of ADRD risk. Participants were 124 (60.1% Black/Latino) community-dwelling adults aged 50 and older. Residential addresses were geocoded to 2020 U.S. census tracts to calculate racial residential segregation. Outcomes were plasma Aβ42/40, lateralized hippocampal volumes, and subjective cognitive functioning. Generalized estimating equations, adjusted for sociodemographic factors, examined segregation × APOE-ε4 interactions. Significant segregation x APOE-ε4 interactions were observed for plasma Aβ42/40, left hippocampal volume, and subjective cognition. Among APOE-ε4 carriers, higher segregation was associated with worse subjective cognition and lower Aβ42/40 levels. There was no significant association between segregation and subjective cognition or Aβ42/40 outcomes in non-carriers. Results also revealed higher segregation was associated with greater left hippocampal volume among APOE-ε4 non-carriers, but not within carriers. Sensitivity analyses demonstrated that effects remained significant after adjusting for neighborhood socioeconomic status. Findings suggest that associations between residential segregation and ADRD-related outcomes differ according to genetic susceptibility and may contribute to heterogeneity in dementia risk. Results highlight the importance of integrating structural neighborhood conditions into models of dementia risk and prevention.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70885",
+        "doi": "10.1111/jgs.70885",
+        "url": "https://doi.org/10.1111/jgs.70885",
+        "title": "Fraud Prevalence and Prospective Prediction of Fraud Victimization in the Health and Retirement Study",
+        "authors": [
+          "Melanie Leguizamon",
+          "Peter Lichtenburg",
+          "Laura Mosqueda",
+          "Emma Oyen",
+          "Belinda Y. Zhang",
+          "Daisy T. Noriega‐Makarskyy",
+          "Cassidy P. Molinare",
+          "Jordan T. Williams",
+          "Jenna Axelrod",
+          "S. Duke Han"
+        ],
+        "abstract": "ABSTRACT                                        Background                                            Financial exploitation of older adults is an increasingly prevalent public health concern, yet few studies have characterized fraud prevalence longitudinally or evaluated whether perceived financial vulnerability prospectively predicts fraud risk. This study aimed to examine trends in fraud prevalence over time and assess whether the Perceived Financial Vulnerability Scale (                       PFVS                       ) predicts subsequent fraud victimization.                                                                                Methods                                            Using data from the Health and Retirement Study, we examined fraud prevalence across a 14‐year period. Participants were included if they reported fraud status in at least one wave (                       N                        = 31,324; 34% of participants contributed data to more than one wave), and wave‐specific prevalence was defined as the proportion reporting fraud victimization in the past 5 years. To evaluate prospective associations, participants who completed the                       PFVS                       in 2018 and reported fraud status in 2022 were included (                       N                        = 304). Multivariable logistic regression models examined whether                       PFVS                       scores predicted fraud victimization, adjusting for age, sex, race, education, and income.                       PFVS                       scores were categorized into three groups (scores of 6–7, 8–9, and 10–17) to compare fraud prevalence across low, medium, and high perceived financial vulnerability levels.                                                                                Results                                            Fraud prevalence increased steadily from 5.0% in 2008 (347/6920) to 10.2% in 2022 (448/4,380). Higher                       PFVS                       scores in 2018 were associated with increased odds of fraud victimization in 2022 (                       OR                        = 1.62, 95% CI: [1.25–2.15],                       p                        &lt; 0.001). Most individuals who later reported fraud scored in the highest group of                       PFVS                       scores up to 5 years earlier.                                                                                Conclusions                                            In this nationally representative longitudinal study of older adults, fraud prevalence doubled over 14 years. In a smaller subsample, perceived financial vulnerability prospectively predicted future fraud risk, supporting the                       PFVS                       as a brief indicator of susceptibility to financial exploitation in later life.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08716-9",
+        "doi": "10.1186/s12877-026-08716-9",
+        "url": "https://doi.org/10.1186/s12877-026-08716-9",
+        "title": "Impact of Holocaust survivorship on perioperative outcomes following hip and knee arthroplasty: a retrospective cohort study",
+        "authors": [
+          "Omri Ashkenazi",
+          "Tal Frenkel Rutenberg",
+          "Ran Atzmon",
+          "Michael Saring",
+          "Michael Drexler",
+          "Shai Shemesh"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08819-3",
+        "doi": "10.1186/s12877-026-08819-3",
+        "url": "https://doi.org/10.1186/s12877-026-08819-3",
+        "title": "Comparative performance and age-related transportability of bleeding risk scores in direct oral anticoagulant–treated atrial fibrillation: a retrospective cohort study",
+        "authors": [
+          "Aykan Çelik",
+          "Bahadır Akar",
+          "Berkay Palaç",
+          "Yalım Ayberk Çetin",
+          "Tuncay Kırış",
+          "Mustafa Karaca"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08702-1",
+        "doi": "10.1186/s12877-026-08702-1",
+        "url": "https://doi.org/10.1186/s12877-026-08702-1",
+        "title": "Latent Class Analysis of fall risk perception and its associated factors among older stroke patients during rehabilitation: a cross-sectional study",
+        "authors": [
+          "Shiqi Nie",
+          "Hui Ren",
+          "Xin Yin",
+          "Qiuxia Deng",
+          "Ye Sun",
+          "Hongyan Li"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08816-6",
+        "doi": "10.1186/s12877-026-08816-6",
+        "url": "https://doi.org/10.1186/s12877-026-08816-6",
+        "title": "Drug resistance profiles and remaining DST-susceptible medicines in older patients with tuberculosis: A stratified analysis by treatment history",
+        "authors": [
+          "Zhen Gong",
+          "Tian Guo",
+          "Yiheng Shi",
+          "Dahong Su",
+          "Weibing Lin",
+          "Tiantian Miao",
+          "Yi Wang",
+          "Shiqi Jin",
+          "Xuhang Zhu",
+          "Shang Ma",
+          "Guirong Wang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08807-7",
+        "doi": "10.1186/s12877-026-08807-7",
+        "url": "https://doi.org/10.1186/s12877-026-08807-7",
+        "title": "Identification of prognostic factors for in-hospital mortality and overall survival in nursing home residents referred to an emergency department",
+        "authors": [
+          "Sabine Lemoyne",
+          "Lore Sypré",
+          "Siemen Vertommen",
+          "Valerie Sterckx",
+          "Kristien Wouters",
+          "Philip Verdonck",
+          "Nicolas Leonard",
+          "Sylvain Pilate",
+          "Peter Van Bogaert",
+          "Koenraad G. Monsieurs",
+          "Sebastian Schnaubelt"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08822-8",
+        "doi": "10.1186/s12877-026-08822-8",
+        "url": "https://doi.org/10.1186/s12877-026-08822-8",
+        "title": "Preoperative C-reactive protein-to-albumin ratio, cumulative intraoperative hypotension, and postoperative ICU admission among older adults undergoing orthopaedic surgery: an INSPIRE cohort study",
+        "authors": [
+          "Long Xie",
+          "WeiQiang Wei",
+          "Huan Wang",
+          "Xiang Shen"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
         "fetched_from": "crossref"
       },
       {
@@ -30994,6 +31299,225 @@
           "socialWork"
         ],
         "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120144",
+        "doi": "10.1016/j.socscimed.2026.120144",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120144",
+        "title": "Beyond Access: Structural Exclusion and Undocumented Migrant Health in South Korea",
+        "authors": [
+          "Yeon Jung Yu",
+          "Young Su Park",
+          "Eojin Yi",
+          "Jiho Cha"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120111",
+        "doi": "10.1016/j.socscimed.2026.120111",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120111",
+        "title": "Using cost-benefit analysis to estimate the economic value of a complex intervention: expanding provision of primary school meals in England",
+        "authors": [
+          "Bisola Osifowora",
+          "Viktorija Kesaite",
+          "Amy Yau",
+          "Irina Pokhilenko",
+          "Rachel Loopstra",
+          "Steven Cummins",
+          "Martin White",
+          "Emma Frew"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120132",
+        "doi": "10.1016/j.socscimed.2026.120132",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120132",
+        "title": "Mechanisms of Reproductive Oppression: A preliminary framework drawn from family planning experiences",
+        "authors": [
+          "Erin A. Hartman",
+          "Ana Maria Buller",
+          "Jane Namwebya",
+          "Eunice Asala",
+          "Wilkister Ombidi",
+          "Florence Thungu",
+          "Manuela Colombini",
+          "Neha S. Singh",
+          "Cicely Marston"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120143",
+        "doi": "10.1016/j.socscimed.2026.120143",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120143",
+        "title": "Illicit Organ Trade in Africa: Legal Frameworks, Transnational Networks, and Enforcement Challenges",
+        "authors": [
+          "Loveline C. Phillips",
+          "Meng-Hao Li",
+          "Zifu Wang",
+          "Naoru Koizumi"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.jamda.2026.106508",
+        "doi": "10.1016/j.jamda.2026.106508",
+        "url": "https://doi.org/10.1016/j.jamda.2026.106508",
+        "title": "Response to the Letter to the Editor Regarding “What Ward-Based Management Measures: Separating Bedside Guidance From Organizational Time”",
+        "authors": [
+          "Kouhei Yasuda"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Medical Directors Association",
+        "issn": "1525-8610",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/s1525-8610(26)00512-8",
+        "doi": "10.1016/s1525-8610(26)00512-8",
+        "url": "https://doi.org/10.1016/s1525-8610(26)00512-8",
+        "title": "Editorial Board",
+        "authors": [],
+        "abstract": "",
+        "source": "Journal of the American Medical Directors Association",
+        "issn": "1525-8610",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/s1525-8610(26)00513-x",
+        "doi": "10.1016/s1525-8610(26)00513-x",
+        "url": "https://doi.org/10.1016/s1525-8610(26)00513-x",
+        "title": "Table of Contents",
+        "authors": [],
+        "abstract": "",
+        "source": "Journal of the American Medical Directors Association",
+        "issn": "1525-8610",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/s1525-8610(26)00514-1",
+        "doi": "10.1016/s1525-8610(26)00514-1",
+        "url": "https://doi.org/10.1016/s1525-8610(26)00514-1",
+        "title": "General Information",
+        "authors": [],
+        "abstract": "",
+        "source": "Journal of the American Medical Directors Association",
+        "issn": "1525-8610",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/s1525-8610(26)00515-3",
+        "doi": "10.1016/s1525-8610(26)00515-3",
+        "url": "https://doi.org/10.1016/s1525-8610(26)00515-3",
+        "title": "Directions &amp; Connections",
+        "authors": [],
+        "abstract": "",
+        "source": "Journal of the American Medical Directors Association",
+        "issn": "1525-8610",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/s1525-8610(26)00516-5",
+        "doi": "10.1016/s1525-8610(26)00516-5",
+        "url": "https://doi.org/10.1016/s1525-8610(26)00516-5",
+        "title": "PALTmed Events and Product",
+        "authors": [],
+        "abstract": "",
+        "source": "Journal of the American Medical Directors Association",
+        "issn": "1525-8610",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
         "fetched_from": "crossref"
       },
       {
@@ -59934,6 +60458,228 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1093/aje/kwag285",
+        "doi": "10.1093/aje/kwag285",
+        "url": "https://doi.org/10.1093/aje/kwag285",
+        "title": "Contextualizing target trial emulation with food frequency questionnaires in nutritional epidemiology",
+        "authors": [
+          "Ashley I Naimi",
+          "Ya-Hui Yu",
+          "Sara M Parisi",
+          "Lisa M Bodnar"
+        ],
+        "abstract": "Abstract                   Target trial emulation is increasingly being applied in nutritional epidemiology to structure observational data analyses for causal effect estimation. In the article by Chiu and Wen (Am J Epidemiol. 2026;kwag053. doi: 10.1093/aje/kwag053), standard nutritional models are embedded within this framework, making explicit the identification assumptions they require for causal inference. We elaborate on the practical challenges researchers face when applying target trial emulation in nutritional epidemiology. We examine 3 elements of the target trial emulation framework: treatment strategies, assignment procedures, and identification strategies. We show how food frequency questionnaire-based dietary assessment introduces substantial ambiguity for all 3 elements. In particular, the potential for causal interdependence of dietary components complicates the identification burden beyond that of single-exposure settings. The target trial emulation framework can provide researchers with a principled tool for considering causal identification in nutritional research. However, a simple transposition of assumptions invoked in randomized trials to observational data in nutritional research can obfuscate more than it clarifies. Researchers should take advantage of the target trial emulation framework, and carefully and explicitly contextualize identification assumptions in light of the specific features of nutritional observational data.",
+        "source": "American Journal of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-08",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.23249",
+        "doi": "10.1001/jama.2026.23249",
+        "url": "https://doi.org/10.1001/jama.2026.23249",
+        "title": "Guidance for Author Use of AI in Medical Publication",
+        "authors": [
+          "Dhanesh D. Binda",
+          "Rafael Ortega"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.23252",
+        "doi": "10.1001/jama.2026.23252",
+        "url": "https://doi.org/10.1001/jama.2026.23252",
+        "title": "Guidance for Author Use of AI in Medical Publication—Reply",
+        "authors": [
+          "Annette Flanagin",
+          "Roy H. Perlis",
+          "Kirsten Bibbins-Domingo"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.23246",
+        "doi": "10.1001/jama.2026.23246",
+        "url": "https://doi.org/10.1001/jama.2026.23246",
+        "title": "Guidance for Author Use of AI in Medical Publication",
+        "authors": [
+          "Neil B. Mehta",
+          "Seysha Mehta",
+          "Heather MacNeill"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.21381",
+        "doi": "10.1001/jama.2026.21381",
+        "url": "https://doi.org/10.1001/jama.2026.21381",
+        "title": "Attention-Deficit/Hyperactivity Disorder",
+        "authors": [
+          "Stephen V. Faraone",
+          "Isabell Brikell",
+          "Alysa E. Doyle",
+          "Craig B. H. Surman",
+          "Tanya E. Froehlich",
+          "Samuele Cortese"
+        ],
+        "abstract": "Importance                     Attention-deficit/hyperactivity disorder (ADHD) is defined by persistent and impairing inattention and/or hyperactivity-impulsivity. ADHD prevalence worldwide is 7.6% among children aged 3 to 12 years, 5.6% among adolescents aged 12 to 18 years, 5.1% among adults aged 25 to 29 years, and 0.8% by age 60 years.                                                           Observations                     ADHD has 3 presentations: predominantly inattentive, predominantly hyperactive-impulsive, or combined. Diagnosis requires several ADHD symptoms before age 12 years that impair social, academic, and/or occupational activities; are inconsistent with developmental level; and occur in 2 or more settings (eg, home and school). Guidelines require interviewing a caregiver (for children/adolescents) or patient (for adolescents/adults) to assess 18 core symptoms, age at onset, and multisetting impairment. ADHD is often underdiagnosed in females until early adulthood. For children younger than 6 years, parent behavioral management training (PBMT) is first-line treatment. For individuals with ADHD aged 6 years and older, guidelines recommend methylphenidate or amphetamines as first-line treatment, and atomoxetine, guanfacine, and clonidine as additional options; viloxazine and centanafadine were US Food and Drug Administration (FDA) approved for children and adults subsequent to guidelines. Guidelines recommend, when needed, PBMT for children and adolescents and cognitive behavioral therapy (CBT) for adolescents and adults. In an umbrella review (221 meta-analyses of randomized clinical trials with approximately 50 000 participants), among youth (aged 6-18 years), stimulants and nonstimulants had medium (standardized mean difference [SMD], 0.5-0.8) to high (SMD &amp;amp;gt;0.8) efficacy compared with placebo, based on at least moderate-certainty evidence. Among adults, atomoxetine (self-reported SMD, 0.37 [95% CI, 0.26-0.47]), methylphenidate (self-reported SMD, 0.34 [95% CI, 0.26-0.42]; clinician-rated SMD, 0.50 [95% CI, 0.39-0.61]), amphetamines (restricted to high-quality trials: SMD, 0.70 [95% CI, 0.48-0.92]), and CBT (SMD, 0.53 [95% CI, 0.29-0.77]) had medium efficacy. Target trial emulations report that among patients aged 6 to 64 years with ADHD, pharmacotherapy was associated with decreased premature mortality (crude 2-year mortality: 17.3 per 10 000 with pharmacotherapy vs 31.8 per 10 000 without pharmacotherapy), criminality (incidence rate: 65.1 vs 76.1 per 1000 person-years), suicidal behaviors (14.5 vs 16.9 per 1000 person-years), substance use disorder diagnoses (58.7 vs 69.1 per 1000 person-years), and transport collisions (24.0 vs 27.5 per 1000 person-years).                                                           Conclusions and Relevance                     ADHD affects approximately 7.6% of children, 5.6% of adolescents, and 5.1% of young adults in the US. For patients older than 6 years, first-line treatments are amphetamines or methylphenidate; additional FDA-approved options include atomoxetine, centanafadine, viloxazine, and, in children, long-acting formulations of clonidine and guanfacine. PBMT (for children/adolescents) and CBT (for adolescents/adults) are recommended when needed.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.23827",
+        "doi": "10.1001/jama.2026.23827",
+        "url": "https://doi.org/10.1001/jama.2026.23827",
+        "title": "Gender-Affirming Hormone Therapy for Youths After US State Bans and Shield Laws",
+        "authors": [
+          "Christopher L. Cai",
+          "Hannah T. Neprash",
+          "Ole-Petter R. Hamnvik",
+          "Ben C. D. Weideman",
+          "Kathleen K. Miller",
+          "Benjamin N. Rome"
+        ],
+        "abstract": "This study evaluates how gender-affirming hormone therapy prescription rates changed after US states implemented bans and shield policies related to this type of therapy.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24165",
+        "doi": "10.1001/jama.2026.24165",
+        "url": "https://doi.org/10.1001/jama.2026.24165",
+        "title": "What Is Attention-Deficit/Hyperactivity Disorder?",
+        "authors": [
+          "Kristin L. Walter"
+        ],
+        "abstract": "This JAMA Patient Page describes the risk factors, symptoms, diagnosis, and treatment of attention-deficit/hyperactivity disorder.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.27239",
+        "doi": "10.1001/jama.2026.27239",
+        "url": "https://doi.org/10.1001/jama.2026.27239",
+        "title": "More\n                    <i>JAMA</i>\n                    , Less Print",
+        "authors": [
+          "Kirsten Bibbins-Domingo",
+          "Stacy L. Christiansen",
+          "Brian Shields",
+          "Gregory Curfman"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag312",
+        "doi": "10.1093/aje/kwag312",
+        "url": "https://doi.org/10.1093/aje/kwag312",
+        "title": "Estimating Equations Essentials",
+        "authors": [
+          "Paul N Zivich",
+          "Rachael K Ross",
+          "Stephen R Cole",
+          "Ashley I Naimi",
+          "Jessie K Edwards"
+        ],
+        "abstract": "Abstract                   Estimating equations are a powerful statistical tool applicable to many epidemiologic problems. Estimating equations can simplify both point and variance estimation. Despite this potential, their uptake in epidemiology remains low. Here, we review the essential details for applying estimating equations. To motivate our discussion, we consider a simple case of measurement error correction. Using this example, we detail how estimating equations can be used for point and variance estimation. While the described calculations are performed by-hand, we provide accompanying code in SAS, R, and Python to automate these computations.",
+        "source": "American Journal of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag311",
+        "doi": "10.1093/aje/kwag311",
+        "url": "https://doi.org/10.1093/aje/kwag311",
+        "title": "“Release me to the streets but keep whatever’s left of me”: impact of county- and individual-level incarceration on biological aging among mid-to-late life adults",
+        "authors": [
+          "Muriel Taks Calle",
+          "Carla L Foster",
+          "Cailyn Clemons",
+          "Ida Wilson",
+          "Paris B Adkins-Jackson"
+        ],
+        "abstract": "Abstract                   Aging is a multidimensional process involving psychosocial wellbeing, cognitive performance, and biological health that work together through various physiological systems. Stress derived from racist experiences can impact physiological systems through inflammatory responses. Biological aging via epigenetic clocks have demonstrated utility in predicting cognitive decline and dementia. In this cross-sectional study we examined the role of incarceration as a structural determinant of adverse aging. Linear regression models estimated the associations of Black-White and Latine-White jail/prison disparities during 1985-1994 and 1995-2005, as well as self-reported history of incarceration, with accelerated GrimAge scores for 4059 HRS participants racialized as Black, Latine, or White. Participants racialized as Latine living in counties with widening Black-White jail and prison disparities across periods have an accelerated GrimAge score 1-3 months higher than counterparts from the same group not living in such counties. Self-reported incarceration history was associated with accelerated aging across racialized groups in unadjusted models, with associations remaining statistically significant after adjustment only among participants racialized as Latine and White (19 and 20 months of accelerated aging, respectively). These results highlight carceral exposure at both the structural and individual levels as racialized structural determinants of health for mid-to-late life adults.",
+        "source": "American Journal of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1111/1468-0009.70145",
         "doi": "10.1111/1468-0009.70145",
         "url": "https://doi.org/10.1111/1468-0009.70145",
@@ -60909,6 +61655,32 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1097/ede.0000000000002069",
+        "doi": "10.1097/ede.0000000000002069",
+        "url": "https://doi.org/10.1097/ede.0000000000002069",
+        "title": "Elevated long-term mortality following tuberculosis disease: a retrospective cohort study accounting for multiple potential confounders",
+        "authors": [
+          "Yuli Lily Hsieh",
+          "Fang-Wen Lu",
+          "Chieh-Yin Wu",
+          "Sebastien Haneuse",
+          "Ted Cohen",
+          "Nicolas A Menzies",
+          "Hsien-Ho Lin"
+        ],
+        "abstract": "Background:                     Prior studies suggest that tuberculosis (TB) survivors experience elevated mortality compared with individuals without a history of TB. However, these estimates may be affected by confounding biases. We estimated long-term mortality trends among individuals diagnosed with pulmonary TB compared to otherwise similar individuals without TB.                                                           Methods:                     We conducted a retrospective matched cohort study by linking multiple databases in Taiwan. The cohort included 2038 individuals diagnosed with pulmonary TB between 2006 and 2019 and 6114 controls, matched on calendar month, age, sex, body mass index, multiple co-morbidities, smoking history, and education. This cohort was followed from diagnosis date until death or end of follow-up (December 31, 2020). Cox regression was used to estimate hazard ratios of all-cause mortality and the difference in survival probability associated with TB disease.                                                           Results:                     Mortality rates were 55.1 and 24.5 per 1000 person-years in TB and non-TB cohorts, respectively, over a median 7.2 years (interquartile range: 3.3 – 10.7) of follow-up. Compared to matched controls, individuals in the TB cohort experienced 7.8 (95% CI, 6.3 – 9.7) times the hazard of mortality in the first year after diagnosis, and 1.4 (1.1 – 1.6) to 2.1 (1.6 – 2.8) times the hazard between 2-10 years post-diagnosis. This was equivalent to a 17 (15 – 20) percentage point reduction in 10-year survival, 33% (21% – 43%) of which was attributable to elevated mortality after the first year post-diagnosis.                                                           Conclusions:                     Individuals diagnosed with TB experienced substantially higher mortality during and after the TB episode, compared to matched controls.",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-12-03",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1001/jama.2026.23047",
         "doi": "10.1001/jama.2026.23047",
         "url": "https://doi.org/10.1001/jama.2026.23047",
@@ -61290,6 +62062,58 @@
           "healthReform"
         ],
         "firstSeen": "2026-12-05",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1097/ede.0000000000002071",
+        "doi": "10.1097/ede.0000000000002071",
+        "url": "https://doi.org/10.1097/ede.0000000000002071",
+        "title": "Mendelian randomization in a multi-ancestry world: reflections and practical advice",
+        "authors": [
+          "Amy M. Mason",
+          "Verena Zuber",
+          "Gibran Hemani",
+          "Elena Raffetti",
+          "Yu Xu",
+          "Amanda H.W Chong",
+          "Benjamin Woolf",
+          "Elias Allara",
+          "Dipender Gill",
+          "Opeyemi Soremekun",
+          "Stephen Burgess"
+        ],
+        "abstract": "Many Mendelian randomization (MR) papers have been conducted in people of European ancestry only, limiting relevance of results to the global population. Expanding MR to diverse populations is essential to ensure equitable biomedical insights yet presents analytical and conceptual challenges. This review examines the practical challenges of MR analyses beyond the European only context, including use of data from multi-ancestry, mismatched ancestry, and populations including individuals with ancestral components from multiple geographic regions (sometimes called “admixed populations”). We explain how apparent heterogeneity in MR estimates between populations can arise from differences in genetic variant frequencies and correlation patterns, as well as from differences in the distribution of phenotypic variables, complicating the detection of true differences in causal effects.                     We summarize published strategies for selecting genetic instruments and performing analyses when working with limited ancestry-specific data, discussing the assumptions needed in each case for incorporating external data from different ancestry populations. We conclude that differences in MR estimates by ancestry group should be interpreted cautiously, with consideration of how the identified differences may arise due to social and cultural factors. Corroborating evidence of a biological mechanism altering the causal pathway is needed to support a conclusion of differing causal effects between ancestry groups.",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-12-02",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1097/ede.0000000000002067",
+        "doi": "10.1097/ede.0000000000002067",
+        "url": "https://doi.org/10.1097/ede.0000000000002067",
+        "title": "What is Hiding in the Strata? The Role of Unmeasured Determinants in MAIHDA",
+        "authors": [
+          "Nasir Z. Bashir",
+          "Ali Al-kassab-Córdova",
+          "Jay S. Kaufman"
+        ],
+        "abstract": "Background:                     Multilevel Analysis of Individual Heterogeneity and Discriminatory Accuracy (MAIHDA) is widely used in quantitative intersectionality research and often interpreted as quantifying interaction effects through the proportional change in variance PCV and its complement 1-PCV. We evaluated how conditions of unidentifiability affect the ability of MAIHDA to recover estimates of intersectional interaction.                                                           Methods:                                            We conducted Monte Carlo simulations using linear mixed-effects models. Datasets (                       n                       = 20,000) were generated with 16 intersectional strata defined by four binary variables. Outcome variance was partitioned into additive effects, interactions, omitted stratum-level determinants, and individual-level error. We varied the variance partition coefficient (VPC), true proportion of between-stratum variance attributable to interactions versus omitted variables, and prevalence distribution of intersectional strata. Models were estimated using both restricted maximum likelihood (REML) and maximum likelihood (ML).                                                                                Results:                     Estimated complement of the proportional change in variance (1-PCV) typically increased with increased between-stratum variance attributable to both intersectional interactions and omitted variables. This reflects the inability of MAIHDA to distinguish interactions from unmeasured stratum-level determinants. Even without unmeasured determinants, imbalanced stratum sizes and correlated interaction structures generally lead to bias in the 1-PCV estimates. Imbalanced stratum sizes increased estimation variability, particularly when using REML. Using ML generally produced estimates that were less variable, and neither procedure could resolve the attribution problem (i.e., could distinguish whether increased estimates of 1 – PCV were attributable to intersectional interactions or omitted variables).                                                           Conclusion:                     The 1-PCV statistic does not identify intersectional interaction when the residual between-stratum variance reflects both interaction and unmeasured stratum-level determinants. Our findings address the unidentifiability of the interaction decomposition, which complements broader critiques of the MAIHDA framework.",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-12-02",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
         "fetched_from": "crossref"
       },
       {
@@ -64172,6 +64996,28 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1016/j.socscimed.2026.120138",
+        "doi": "10.1016/j.socscimed.2026.120138",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120138",
+        "title": "Between Flesh and Institution: A Topology of Embodied Subjectivity in Childbirth",
+        "authors": [
+          "Orli Dahan"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1001/jama.2026.12754",
         "doi": "10.1001/jama.2026.12754",
         "url": "https://doi.org/10.1001/jama.2026.12754",
@@ -66494,12 +67340,15 @@
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1016/j.socscimed.2026.120138",
-        "doi": "10.1016/j.socscimed.2026.120138",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120138",
-        "title": "Between Flesh and Institution: A Topology of Embodied Subjectivity in Childbirth",
+        "id": "doi:10.1016/j.socscimed.2026.120144",
+        "doi": "10.1016/j.socscimed.2026.120144",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120144",
+        "title": "Beyond Access: Structural Exclusion and Undocumented Migrant Health in South Korea",
         "authors": [
-          "Orli Dahan"
+          "Yeon Jung Yu",
+          "Young Su Park",
+          "Eojin Yi",
+          "Jiho Cha"
         ],
         "abstract": "",
         "source": "Social Science &amp; Medicine",
@@ -66512,7 +67361,527 @@
           "agingHealth",
           "socialWork"
         ],
-        "firstSeen": "2026-12-07",
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120111",
+        "doi": "10.1016/j.socscimed.2026.120111",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120111",
+        "title": "Using cost-benefit analysis to estimate the economic value of a complex intervention: expanding provision of primary school meals in England",
+        "authors": [
+          "Bisola Osifowora",
+          "Viktorija Kesaite",
+          "Amy Yau",
+          "Irina Pokhilenko",
+          "Rachel Loopstra",
+          "Steven Cummins",
+          "Martin White",
+          "Emma Frew"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120132",
+        "doi": "10.1016/j.socscimed.2026.120132",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120132",
+        "title": "Mechanisms of Reproductive Oppression: A preliminary framework drawn from family planning experiences",
+        "authors": [
+          "Erin A. Hartman",
+          "Ana Maria Buller",
+          "Jane Namwebya",
+          "Eunice Asala",
+          "Wilkister Ombidi",
+          "Florence Thungu",
+          "Manuela Colombini",
+          "Neha S. Singh",
+          "Cicely Marston"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120143",
+        "doi": "10.1016/j.socscimed.2026.120143",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120143",
+        "title": "Illicit Organ Trade in Africa: Legal Frameworks, Transnational Networks, and Enforcement Challenges",
+        "authors": [
+          "Loveline C. Phillips",
+          "Meng-Hao Li",
+          "Zifu Wang",
+          "Naoru Koizumi"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/s0140-6736(26)02404-9",
+        "doi": "10.1016/s0140-6736(26)02404-9",
+        "url": "https://doi.org/10.1016/s0140-6736(26)02404-9",
+        "title": "Pathway to harm: health effects of third-country removals",
+        "authors": [
+          "Carrie Lyons",
+          "Michele Heisler",
+          "Payal K Shah",
+          "C Nicholas Cuneo"
+        ],
+        "abstract": "",
+        "source": "The Lancet",
+        "issn": "0140-6736",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.00837",
+        "doi": "10.1377/hlthaff.2026.00837",
+        "url": "https://doi.org/10.1377/hlthaff.2026.00837",
+        "title": "The California Health Care Innovation Ecosystem",
+        "authors": [
+          "James C. Robinson"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.00864",
+        "doi": "10.1377/hlthaff.2026.00864",
+        "url": "https://doi.org/10.1377/hlthaff.2026.00864",
+        "title": "Toward Affordable Health Care In California: Offset Credits To Accelerate Value-Based Care In Integrated Delivery Systems",
+        "authors": [
+          "Stephen M. Shortell",
+          "Richard M. Scheffler",
+          "Becky Staiger"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.00882",
+        "doi": "10.1377/hlthaff.2026.00882",
+        "url": "https://doi.org/10.1377/hlthaff.2026.00882",
+        "title": "Modeling California’s Policy To Double Primary Care Spending And Cap Annual Health Care Spending Growth",
+        "authors": [
+          "Juan Carlos Lozano",
+          "Carissa Longo",
+          "Sameen Ansari",
+          "James G. Kahn",
+          "Kevin Grumbach"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.00918",
+        "doi": "10.1377/hlthaff.2026.00918",
+        "url": "https://doi.org/10.1377/hlthaff.2026.00918",
+        "title": "Navigating Youth Health Insurance Enrollment And Renewal Among Latino Families In California",
+        "authors": [
+          "Clara B. Barajas",
+          "Sarina Rodriguez",
+          "Fabiola M. Perez-Lua",
+          "Maria-Elena Young",
+          "Arturo Vargas Bustamante",
+          "Jim P. Stimpson",
+          "Dylan H. Roby",
+          "D. Imelda Padilla-Frausto",
+          "Ninez A. Ponce",
+          "Alexander N. Ortega"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.00920",
+        "doi": "10.1377/hlthaff.2026.00920",
+        "url": "https://doi.org/10.1377/hlthaff.2026.00920",
+        "title": "California’s Epidemiological Transitions: Aging Baby Boomers And The Younger, Growing Latino Workforce Driving State Growth",
+        "authors": [
+          "David E. Hayes-Bautista",
+          "Dan Hamilton",
+          "Matthew Fienup",
+          "Paul Hsu"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.00939",
+        "doi": "10.1377/hlthaff.2026.00939",
+        "url": "https://doi.org/10.1377/hlthaff.2026.00939",
+        "title": "Implementing California’s Community Health Worker Benefit: Early Experiences And Challenges",
+        "authors": [
+          "Kiran Savage-Sangwan",
+          "Mayra Alvarez",
+          "Natalie Lupin",
+          "Cary Sanders",
+          "Lily Dorn"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.00940",
+        "doi": "10.1377/hlthaff.2026.00940",
+        "url": "https://doi.org/10.1377/hlthaff.2026.00940",
+        "title": "California Marketplace Take-Up Increased After Deductibles Were Removed And Out-Of-Pocket Expenses Were Reduced",
+        "authors": [
+          "Sulochana Paudyal",
+          "Emily Kohn",
+          "Melanie Droboniku",
+          "Emory Wolf",
+          "Katie Ravel"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.00941",
+        "doi": "10.1377/hlthaff.2026.00941",
+        "url": "https://doi.org/10.1377/hlthaff.2026.00941",
+        "title": "Using Medicaid To Address Health-Related Social Needs: Early Lessons Learned From California’s Community Supports",
+        "authors": [
+          "Emmeline Chuang",
+          "Chris Rubeo",
+          "Jeongeun Hwang",
+          "Nereida Heller",
+          "Brenna O’Masta",
+          "Leigh Ann Haley",
+          "Farah Sevareid",
+          "Stephen Ma",
+          "Weihao Zhou",
+          "Katherine Kahn",
+          "David Zingmond",
+          "Nadereh Pourat"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.00945",
+        "doi": "10.1377/hlthaff.2026.00945",
+        "url": "https://doi.org/10.1377/hlthaff.2026.00945",
+        "title": "California’s Medi-Cal Expansion To Undocumented Adults Was Associated With Greater Primary Care Physician Participation",
+        "authors": [
+          "Anwar Assamidanov",
+          "Jordan Herring",
+          "Cesar Daniel Vargas Nunez",
+          "Arturo Vargas Bustamante"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.00948",
+        "doi": "10.1377/hlthaff.2026.00948",
+        "url": "https://doi.org/10.1377/hlthaff.2026.00948",
+        "title": "The Effects Of H.R. 1 And The State Budget On Insurance Coverage And The Remaining Uninsured In California, 2030",
+        "authors": [
+          "Srikanth Kadiyala",
+          "Miranda Dietz",
+          "Sun-Yin Ho",
+          "Laurel Lucia",
+          "Gerald F. Kominski",
+          "Dylan H. Roby"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.00950",
+        "doi": "10.1377/hlthaff.2026.00950",
+        "url": "https://doi.org/10.1377/hlthaff.2026.00950",
+        "title": "Medi-Cal Expansion: Modest Increase In Coverage For Noncitizens, 2017–24",
+        "authors": [
+          "Jenny S. Guadamuz",
+          "Stacy Chen",
+          "Arturo Vargas Bustamante"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.00951",
+        "doi": "10.1377/hlthaff.2026.00951",
+        "url": "https://doi.org/10.1377/hlthaff.2026.00951",
+        "title": "California’s Commitment To Health Equity: Maintaining And Expanding Gender Identity Data Infrastructure In A Hostile Era",
+        "authors": [
+          "Tara Becker",
+          "Riti Shimkhada",
+          "Susan H. Babey",
+          "AJ Scheitler",
+          "Ninez A. Ponce"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.00969",
+        "doi": "10.1377/hlthaff.2026.00969",
+        "url": "https://doi.org/10.1377/hlthaff.2026.00969",
+        "title": "Education To Workforce: Racial, Ethnic Representation Shifts Across California’s Health Workforce, 2013–24",
+        "authors": [
+          "Anushree Vichare",
+          "Desiree Tupas",
+          "Margaret Ziemann",
+          "Toyese Oyeyemi",
+          "Maria Portela Martinez",
+          "Edward Salsberg",
+          "Tamara Ritsema"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.00970",
+        "doi": "10.1377/hlthaff.2026.00970",
+        "url": "https://doi.org/10.1377/hlthaff.2026.00970",
+        "title": "Sustaining California’s Health Policy Achievements While Confronting Its Challenges",
+        "authors": [
+          "Ninez A. Ponce",
+          "Riti Shimkhada",
+          "Nadereh Pourat",
+          "Naomi Zewde",
+          "Susan H. Babey",
+          "Kathryn Kietzman",
+          "Daniel Eisenberg",
+          "AJ Scheitler"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.00974",
+        "doi": "10.1377/hlthaff.2026.00974",
+        "url": "https://doi.org/10.1377/hlthaff.2026.00974",
+        "title": "Housing Disruptions After The 2025 Los Angeles Wildfires And Associated Changes In Population Health Outcomes",
+        "authors": [
+          "Patrick D. Smith",
+          "Kyla Thomas",
+          "Whitney Denary",
+          "Elizabeth Choa",
+          "Evan W. Sandlin",
+          "Katherine L. Chen",
+          "Kathryn M. Leifheit"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.01189",
+        "doi": "10.1377/hlthaff.2026.01189",
+        "url": "https://doi.org/10.1377/hlthaff.2026.01189",
+        "title": "Human Conditions",
+        "authors": [
+          "José Cordón"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.01323",
+        "doi": "10.1377/hlthaff.2026.01323",
+        "url": "https://doi.org/10.1377/hlthaff.2026.01323",
+        "title": "‘You Are Not Alone’: My Immigration Story",
+        "authors": [
+          "M. F."
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.01785",
+        "doi": "10.1377/hlthaff.2026.01785",
+        "url": "https://doi.org/10.1377/hlthaff.2026.01785",
+        "title": "Health And Health Care In California",
+        "authors": [
+          "Donald E. Metz",
+          "The Editorial Staff"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
         "fetched_from": "crossref"
       },
       {
@@ -111767,6 +113136,200 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1186/s12877-026-08813-9",
+        "doi": "10.1186/s12877-026-08813-9",
+        "url": "https://doi.org/10.1186/s12877-026-08813-9",
+        "title": "Domestic abuse of older people with care needs – perspectives from home care staff in Sweden",
+        "authors": [
+          "Ramona Schenell",
+          "Anna Ryan Bengtsson",
+          "Mikael Ludvigsson",
+          "Johanna Simmons"
+        ],
+        "abstract": "Abstract                                        Background                     Abuse of older people is common, particularly among those who depend on others for support with activities of daily living. This study focuses on older adults’ exposure to domestic abuse, including abuse perpetrated by intimate partners and adult children, while excluding abuse by staff in health and social care. Home care staff may be well positioned to identify abusive behaviours in this context, yet their experiences have rarely been investigated. Therefore, the aim of this study was to explore domestic abu​se of older adults with care needs from the perspective of home care staff in Sweden.                                                           Methods                                            Focus group interviews (                       n                        = 11) were conducted with staff working in home care services and home health care (                       n                        = 35) in Sweden. Assistant nurses, registered health care professionals (registered nurses, physiotherapists and occupational therapists) and managers were included. Data were analysed using qualitative content analysis.                                                                                Results                     The analysis revealed one overarching theme: From care to harmful practices: abuse occurring across a spectrum of concerns and self-interest. The theme illustrates that care and domestic abuse are intertwined in many caregiving relationships. At one end of the spectrum, harmful practices are carried out with concern for the older adult but may still result in controlling and abusive behaviours, as well as physical harm. At the other end of the spectrum, harm is intentional, and people exploit care needs for personal gain.                                                           Conclusions                     Domestic abuse of older people may arise from care and concern and from power and control. This underscores the importance of considering both the challenges inherent in caregiving situations, such as caregiver burden, and the factors common to abusive intimate relationships, such as power imbalances. Home care services can play a vital role in identifying and intervening in cases of domestic abuse of older adults with care needs. This study also highlights the importance of reflecting on when safety is prioritised at the expense of autonomy, and on balancing older adults’ needs against the relatives’ wishes. Closer collaboration is needed between care services and domestic abuse services, alongside attention to ageism and policy shifts such as ageing in place.                                                           Trial registration                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-08",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08817-5",
+        "doi": "10.1186/s12877-026-08817-5",
+        "url": "https://doi.org/10.1186/s12877-026-08817-5",
+        "title": "Non-pharmacological interventions for preventing postoperative delirium after hip fracture in older adults: a systematic review and meta-analysis of randomized controlled trials",
+        "authors": [
+          "Qiannan Zhang",
+          "Jingzhuo Ren",
+          "Fei Ren",
+          "Fan Zhang",
+          "Yi Wei",
+          "Zhaoping Xue",
+          "Lixin Liu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-08",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08761-4",
+        "doi": "10.1186/s12877-026-08761-4",
+        "url": "https://doi.org/10.1186/s12877-026-08761-4",
+        "title": "Upper-limb functional disability is associated with slower anticipatory object-grasping judgments in older adults: a case-control study",
+        "authors": [
+          "Guillaume Galliou",
+          "Lucette Toussaint",
+          "Thomas Rulleau"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-08",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag285",
+        "doi": "10.1093/aje/kwag285",
+        "url": "https://doi.org/10.1093/aje/kwag285",
+        "title": "Contextualizing target trial emulation with food frequency questionnaires in nutritional epidemiology",
+        "authors": [
+          "Ashley I Naimi",
+          "Ya-Hui Yu",
+          "Sara M Parisi",
+          "Lisa M Bodnar"
+        ],
+        "abstract": "Abstract                   Target trial emulation is increasingly being applied in nutritional epidemiology to structure observational data analyses for causal effect estimation. In the article by Chiu and Wen (Am J Epidemiol. 2026;kwag053. doi: 10.1093/aje/kwag053), standard nutritional models are embedded within this framework, making explicit the identification assumptions they require for causal inference. We elaborate on the practical challenges researchers face when applying target trial emulation in nutritional epidemiology. We examine 3 elements of the target trial emulation framework: treatment strategies, assignment procedures, and identification strategies. We show how food frequency questionnaire-based dietary assessment introduces substantial ambiguity for all 3 elements. In particular, the potential for causal interdependence of dietary components complicates the identification burden beyond that of single-exposure settings. The target trial emulation framework can provide researchers with a principled tool for considering causal identification in nutritional research. However, a simple transposition of assumptions invoked in randomized trials to observational data in nutritional research can obfuscate more than it clarifies. Researchers should take advantage of the target trial emulation framework, and carefully and explicitly contextualize identification assumptions in light of the specific features of nutritional observational data.",
+        "source": "American Journal of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-08",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261511311",
+        "doi": "10.1177/13872877261511311",
+        "url": "https://doi.org/10.1177/13872877261511311",
+        "title": "Governance for dementia-friendly eye care: uncovering barriers to change",
+        "authors": [
+          "Anne Erren",
+          "Mirjam van Tilborg"
+        ],
+        "abstract": "Background                     The structural embedding of eye care within dementia care pathways in the Netherlands remains significantly underdeveloped, despite the known impact of visual impairment on cognitive decline. Meeting the complex needs of people with dementia poses distinct governance challenges for service providers and policymakers.                                                           Objective                     This article explores the views of Dutch stakeholders from professional organizations, advocacy groups, and academia, to identify the necessary governance structures, barriers, and facilitators for dementia-friendly eye care.                                                           Methods                     Using a mixed-methods Group Concept Mapping approach, experts engage in iterative phases of brainstorming, sorting, and rating.                                                           Results                     The findings highlight six thematic governance clusters, ranging from person-centered care to systemic policy requirements. While stakeholders have a clear vision of facilitators, such as interprofessional collaboration, role clarity, and the involvement of informal caregivers, significant barriers persist at the structural level. These barriers, including fragmented information systems and a lack of sustainable financing, reveal a notable “implementation gap” between clinical importance and practical feasibility.                                                           Conclusions                     These findings extend the literature on integrated dementia care and provide a foundation for establishing a coherent governance framework for dementia-friendly eye care within the Dutch healthcare landscape. Ultimately, this exploratory study serves as an urgent call to action: integrating eye care into dementia pathways is not merely a clinical preference, but a structural necessity, highlighting the systemic challenges policymakers and healthcare leaders must address.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-08",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261507958",
+        "doi": "10.1177/13872877261507958",
+        "url": "https://doi.org/10.1177/13872877261507958",
+        "title": "Personal, professional, and financial burden experienced by informal care partners of patients with mild cognitive impairment or dementia due to Alzheimer's disease: Results from a real-world survey",
+        "authors": [
+          "Riya Arora",
+          "Niels Juul Brogaard",
+          "Sharon Cohen",
+          "Soeren Mattke",
+          "Luis R. Solís Tarazona",
+          "Rebecca Storm",
+          "Sarah Cotton",
+          "Chloe Walker"
+        ],
+        "abstract": "Background                     Care partners of patients with Alzheimer's disease (AD) commonly experience personal, professional, and financial burden, leading to reduced quality of life. There is limited understanding of impact across Mini-Mental State Examination (MMSE) severities.                                                           Objective                     Characterize care partners of patients with mild cognitive impairment (MCI) or dementia due to AD and evaluate burden experienced based on MMSE severity.                                                           Methods                     Data were derived from the Adelphi Real World Dementia Disease Specific Programme™, a cross-sectional survey of physicians, patients with MCI or dementia due to AD and their care partners, in Canada, France, Germany, Italy, Japan, Spain, UK, and US between December-2022 and March-2024. Care partners were stratified by their respective patient's MMSE score into 30–26, 25–21, 20–11, and 10–0. Higher Zarit Burden Interview (ZBI) scores indicate increased care partner burden.                                                           Results                     Overall, 829 physicians provided data on 4202 patients, with 484 care partners completing a survey. Mean (SD) care partner age was 61.6 (14.7) years and 64.8% were female. Overall ZBI score was significantly different between AD severities, ranging from 35.0 (14.7) for MMSE 25–21 to 49.1 (14.2) for MMSE 10–0 (p &lt; 0.0001). There was no significant difference between MMSE groups for whether stress, anxiety, or depression were brought on, or made worse due to care partner role. Professional care partner and supportive service costs were not significantly different between MMSE groups.                                                           Conclusions                     Impact to care partner wellbeing and out-of-pocket costs were reported at similar levels across MMSE groups. However, Zarit Burden Interview scores suggest that care partners of patients with more severe AD experienced greater burden.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-08",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261507316",
+        "doi": "10.1177/13872877261507316",
+        "url": "https://doi.org/10.1177/13872877261507316",
+        "title": "Mild cognitive impairment and Alzheimer's disease: Understanding the patient burden at different stages of severity in the real-world",
+        "authors": [
+          "Riya Arora",
+          "Niels Juul Brogaard",
+          "Kristian Steen Frederiksen",
+          "Nikolaos Scarmeas",
+          "Luis Rafael Solís-Tarazona",
+          "Sarah Cotton",
+          "Rachael Meadows",
+          "Chloe Walker"
+        ],
+        "abstract": "Background                     Cognitive decline in Alzheimer's disease (AD) can lead to difficulties with basic activities of daily living (ADL), reduced patient independence and decreased quality of life (QoL).                                                           Objective                     Characterize patient burden in mild cognitive impairment (MCI) and dementia due to AD and understand key drivers of patient-reported QoL.                                                           Methods                     Data were derived from the Adelphi Real World Dementia Disease Specific Programme™, cross-sectional survey of physicians and patients with MCI or dementia due to AD, in Canada, France, Germany, Italy, Japan, Spain, UK, and US between December-2022 and March-2024. Patients were stratified by Mini-Mental State Examination (MMSE) score: 30–26, 25–21, 20–11, and 10–0. Regression was performed using a linear elastic net model to investigate factors associated with patient-reported Bath Assessment of Subjective Quality of Life in Dementia (BASQID) scores. Higher BASQID scores indicated better QoL.                                                           Results                     Overall, 829 physicians provided data on 4202 patients. Mean (SD) patient age was 75.5 (8.2) years and 49.6% were female. Overall, 69.1% of patients with an MMSE 30–26 required assistance with at least one ADL. Mean (SD) BASQID was 45.1 (16.8), ranging from 50.3 (15.6) for MMSE 25–21 to 38.3 (14.7) for MMSE 20–11 (p &lt; 0.0001). Regression analysis found patient-reported worsening of their condition was a key predictor of reduced QoL.                                                           Conclusions                     Impairment in ADLs and QoL were experienced across disease severities, especially among patients with low MMSE scores, and patient perception of worsening disease appeared to predict decreased QoL. Further research into patient QoL outcomes after early intervention aimed at prolonging independence would be valuable.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-08",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261505483",
+        "doi": "10.1177/13872877261505483",
+        "url": "https://doi.org/10.1177/13872877261505483",
+        "title": "Objectively and subjectively measured physical activity levels of adults with mild cognitive impairment: A systematic review and meta-analysis",
+        "authors": [
+          "Shenjun Li",
+          "Yan Li",
+          "Yunyun Chen",
+          "Yunmeng Niu",
+          "Ting Gao",
+          "Zihan Wang",
+          "Zhixing Cheng",
+          "Yiru Guo",
+          "Xinyi Xu",
+          "Aizong Gao"
+        ],
+        "abstract": "Background                     Physical activity (PA) may help delay progression from mild cognitive impairment (MCI) to dementia, including Alzheimer's disease. However, baseline PA levels and measurement characteristics in individuals with MCI remain unclear.                                                           Objective                     This study systematically reviewed PA measurement methods and descriptively summarized PA levels in this population.                                                           Methods                     PubMed, MEDLINE, Embase, Cochrane Library, Scopus, and CINAHL were searched from inception to May 10, 2025. Data on participant characteristics, PA measurement methods, and PA-related outcomes in adults with MCI were extracted. Descriptive comparisons of PA outcomes from subjective and objective measurements were conducted for reference. A random-effects meta-analysis was performed using restricted maximum likelihood estimation with Knapp–Hartung adjustment.                                                           Results                     29 studies involving 8539 individuals with MCI were included. 19 studies used activity monitors to assess PA. The pooled estimates were 6458 daily steps, 298 min/day of light physical activity, 43 min/day of moderate-to-vigorous physical activity, and 730 min/day of sedentary time. 10 studies used questionnaires, showing 23 min/day of vigorous physical activity, 222 min/day of sedentary time, and a pooled Physical Activity Scale for the Elderly score of 74. Subgroup analyses and meta-regression showed that PA levels were associated with WHO region, device placement, device type, age, sex, and reporting quality.                                                           Conclusions                     This review provides a preliminary description of physical activity among individuals with MCI. Current evidence suggests that individuals with MCI may exhibit relatively lower levels of physical activity and longer sedentary time. These findings are influenced by measurement methods, geographic region, and demographic characteristics.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-08",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08071-9",
         "doi": "10.1186/s12877-026-08071-9",
         "url": "https://doi.org/10.1186/s12877-026-08071-9",
@@ -111815,6 +113378,288 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag270",
+        "doi": "10.1093/gerona/glag270",
+        "url": "https://doi.org/10.1093/gerona/glag270",
+        "title": "Integrating supervised and unsupervised machine learning for behavior segmentation reveals latent frailty signatures and improves aging clocks in isogenic and outbred mice",
+        "authors": [
+          "Gautam S Sabnis",
+          "Dustin M Miao",
+          "Vivek Kumar"
+        ],
+        "abstract": "Abstract                   Manual frailty index (FI) assessment in mice is a strong predictor of morbidity and mortality, and is frequently used in mechanistic and translational geroscience. However, it is labor-intensive, requires expert training, and is vulnerable to scorer variability. We previously developed a visual Frailty Index (vFI) that objectively predicts age and frailty using expert-defined, supervised behavioral features extracted from open-field videos. However, relying solely on human-defined features may miss subtle, latent behavioral signatures of aging. Here, we test whether unsupervised behavioral discovery using Keypoint-MoSeq (KPMS) could uncover these hidden signatures and improve the prediction of aging-related outcomes. Using a large dataset of isogenic C57BL/6J (B6J) and genetically diverse Diversity Outbred (DO) mice, we find that unsupervised features are highly predictive of chronological age, biological frailty, and the proportion of life lived (PLL). Notably, while supervised features outperformed unsupervised features for chronological age and PLL and performed comparably for frailty, combining both feature sets yielded the highest predictive accuracy across all outcomes. Despite these improvements, models trained on either feature set failed to generalize across strains, confirming that behavioral manifestations of aging are strongly population-specific. These findings demonstrate that supervised and unsupervised machine vision provide complementary information, establishing a highly sensitive, scalable, and non-invasive framework for objective geroscience in rodents.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag279",
+        "doi": "10.1093/gerona/glag279",
+        "url": "https://doi.org/10.1093/gerona/glag279",
+        "title": "Interactive Effects of Residential Segregation and APOE-ε4 Status on Cognitive, Plasma Biomarker, and Neuroimaging Markers of Alzheimer’s Disease and Related Dementias Risk",
+        "authors": [
+          "Yemi L Tchala",
+          "Abbey M Hamlin",
+          "Vincent T Holm",
+          "Christian J Jackson",
+          "Chidinma B Ogbu",
+          "Alexandra L Clark"
+        ],
+        "abstract": "Abstract                   Racial residential segregation is a structural determinant of health associated with increased risk for Alzheimer’s disease and related dementias (ADRD). Although segregation has been linked to cognitive decline, it remains unclear whether the effects of segregation on ADRD-related cognitive and biomarker outcomes differ according to genetic susceptibility. The present study examined interactions between segregation and apolipoprotein (APOE) ε4 carrier status on subjective cognition, plasma biomarker, and neuroimaging markers of ADRD risk. Participants were 124 (60.1% Black/Latino) community-dwelling adults aged 50 and older. Residential addresses were geocoded to 2020 U.S. census tracts to calculate racial residential segregation. Outcomes were plasma Aβ42/40, lateralized hippocampal volumes, and subjective cognitive functioning. Generalized estimating equations, adjusted for sociodemographic factors, examined segregation × APOE-ε4 interactions. Significant segregation x APOE-ε4 interactions were observed for plasma Aβ42/40, left hippocampal volume, and subjective cognition. Among APOE-ε4 carriers, higher segregation was associated with worse subjective cognition and lower Aβ42/40 levels. There was no significant association between segregation and subjective cognition or Aβ42/40 outcomes in non-carriers. Results also revealed higher segregation was associated with greater left hippocampal volume among APOE-ε4 non-carriers, but not within carriers. Sensitivity analyses demonstrated that effects remained significant after adjusting for neighborhood socioeconomic status. Findings suggest that associations between residential segregation and ADRD-related outcomes differ according to genetic susceptibility and may contribute to heterogeneity in dementia risk. Results highlight the importance of integrating structural neighborhood conditions into models of dementia risk and prevention.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70885",
+        "doi": "10.1111/jgs.70885",
+        "url": "https://doi.org/10.1111/jgs.70885",
+        "title": "Fraud Prevalence and Prospective Prediction of Fraud Victimization in the Health and Retirement Study",
+        "authors": [
+          "Melanie Leguizamon",
+          "Peter Lichtenburg",
+          "Laura Mosqueda",
+          "Emma Oyen",
+          "Belinda Y. Zhang",
+          "Daisy T. Noriega‐Makarskyy",
+          "Cassidy P. Molinare",
+          "Jordan T. Williams",
+          "Jenna Axelrod",
+          "S. Duke Han"
+        ],
+        "abstract": "ABSTRACT                                        Background                                            Financial exploitation of older adults is an increasingly prevalent public health concern, yet few studies have characterized fraud prevalence longitudinally or evaluated whether perceived financial vulnerability prospectively predicts fraud risk. This study aimed to examine trends in fraud prevalence over time and assess whether the Perceived Financial Vulnerability Scale (                       PFVS                       ) predicts subsequent fraud victimization.                                                                                Methods                                            Using data from the Health and Retirement Study, we examined fraud prevalence across a 14‐year period. Participants were included if they reported fraud status in at least one wave (                       N                        = 31,324; 34% of participants contributed data to more than one wave), and wave‐specific prevalence was defined as the proportion reporting fraud victimization in the past 5 years. To evaluate prospective associations, participants who completed the                       PFVS                       in 2018 and reported fraud status in 2022 were included (                       N                        = 304). Multivariable logistic regression models examined whether                       PFVS                       scores predicted fraud victimization, adjusting for age, sex, race, education, and income.                       PFVS                       scores were categorized into three groups (scores of 6–7, 8–9, and 10–17) to compare fraud prevalence across low, medium, and high perceived financial vulnerability levels.                                                                                Results                                            Fraud prevalence increased steadily from 5.0% in 2008 (347/6920) to 10.2% in 2022 (448/4,380). Higher                       PFVS                       scores in 2018 were associated with increased odds of fraud victimization in 2022 (                       OR                        = 1.62, 95% CI: [1.25–2.15],                       p                        &lt; 0.001). Most individuals who later reported fraud scored in the highest group of                       PFVS                       scores up to 5 years earlier.                                                                                Conclusions                                            In this nationally representative longitudinal study of older adults, fraud prevalence doubled over 14 years. In a smaller subsample, perceived financial vulnerability prospectively predicted future fraud risk, supporting the                       PFVS                       as a brief indicator of susceptibility to financial exploitation in later life.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08716-9",
+        "doi": "10.1186/s12877-026-08716-9",
+        "url": "https://doi.org/10.1186/s12877-026-08716-9",
+        "title": "Impact of Holocaust survivorship on perioperative outcomes following hip and knee arthroplasty: a retrospective cohort study",
+        "authors": [
+          "Omri Ashkenazi",
+          "Tal Frenkel Rutenberg",
+          "Ran Atzmon",
+          "Michael Saring",
+          "Michael Drexler",
+          "Shai Shemesh"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08819-3",
+        "doi": "10.1186/s12877-026-08819-3",
+        "url": "https://doi.org/10.1186/s12877-026-08819-3",
+        "title": "Comparative performance and age-related transportability of bleeding risk scores in direct oral anticoagulant–treated atrial fibrillation: a retrospective cohort study",
+        "authors": [
+          "Aykan Çelik",
+          "Bahadır Akar",
+          "Berkay Palaç",
+          "Yalım Ayberk Çetin",
+          "Tuncay Kırış",
+          "Mustafa Karaca"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08702-1",
+        "doi": "10.1186/s12877-026-08702-1",
+        "url": "https://doi.org/10.1186/s12877-026-08702-1",
+        "title": "Latent Class Analysis of fall risk perception and its associated factors among older stroke patients during rehabilitation: a cross-sectional study",
+        "authors": [
+          "Shiqi Nie",
+          "Hui Ren",
+          "Xin Yin",
+          "Qiuxia Deng",
+          "Ye Sun",
+          "Hongyan Li"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08816-6",
+        "doi": "10.1186/s12877-026-08816-6",
+        "url": "https://doi.org/10.1186/s12877-026-08816-6",
+        "title": "Drug resistance profiles and remaining DST-susceptible medicines in older patients with tuberculosis: A stratified analysis by treatment history",
+        "authors": [
+          "Zhen Gong",
+          "Tian Guo",
+          "Yiheng Shi",
+          "Dahong Su",
+          "Weibing Lin",
+          "Tiantian Miao",
+          "Yi Wang",
+          "Shiqi Jin",
+          "Xuhang Zhu",
+          "Shang Ma",
+          "Guirong Wang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08807-7",
+        "doi": "10.1186/s12877-026-08807-7",
+        "url": "https://doi.org/10.1186/s12877-026-08807-7",
+        "title": "Identification of prognostic factors for in-hospital mortality and overall survival in nursing home residents referred to an emergency department",
+        "authors": [
+          "Sabine Lemoyne",
+          "Lore Sypré",
+          "Siemen Vertommen",
+          "Valerie Sterckx",
+          "Kristien Wouters",
+          "Philip Verdonck",
+          "Nicolas Leonard",
+          "Sylvain Pilate",
+          "Peter Van Bogaert",
+          "Koenraad G. Monsieurs",
+          "Sebastian Schnaubelt"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08822-8",
+        "doi": "10.1186/s12877-026-08822-8",
+        "url": "https://doi.org/10.1186/s12877-026-08822-8",
+        "title": "Preoperative C-reactive protein-to-albumin ratio, cumulative intraoperative hypotension, and postoperative ICU admission among older adults undergoing orthopaedic surgery: an INSPIRE cohort study",
+        "authors": [
+          "Long Xie",
+          "WeiQiang Wei",
+          "Huan Wang",
+          "Xiang Shen"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag312",
+        "doi": "10.1093/aje/kwag312",
+        "url": "https://doi.org/10.1093/aje/kwag312",
+        "title": "Estimating Equations Essentials",
+        "authors": [
+          "Paul N Zivich",
+          "Rachael K Ross",
+          "Stephen R Cole",
+          "Ashley I Naimi",
+          "Jessie K Edwards"
+        ],
+        "abstract": "Abstract                   Estimating equations are a powerful statistical tool applicable to many epidemiologic problems. Estimating equations can simplify both point and variance estimation. Despite this potential, their uptake in epidemiology remains low. Here, we review the essential details for applying estimating equations. To motivate our discussion, we consider a simple case of measurement error correction. Using this example, we detail how estimating equations can be used for point and variance estimation. While the described calculations are performed by-hand, we provide accompanying code in SAS, R, and Python to automate these computations.",
+        "source": "American Journal of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag311",
+        "doi": "10.1093/aje/kwag311",
+        "url": "https://doi.org/10.1093/aje/kwag311",
+        "title": "“Release me to the streets but keep whatever’s left of me”: impact of county- and individual-level incarceration on biological aging among mid-to-late life adults",
+        "authors": [
+          "Muriel Taks Calle",
+          "Carla L Foster",
+          "Cailyn Clemons",
+          "Ida Wilson",
+          "Paris B Adkins-Jackson"
+        ],
+        "abstract": "Abstract                   Aging is a multidimensional process involving psychosocial wellbeing, cognitive performance, and biological health that work together through various physiological systems. Stress derived from racist experiences can impact physiological systems through inflammatory responses. Biological aging via epigenetic clocks have demonstrated utility in predicting cognitive decline and dementia. In this cross-sectional study we examined the role of incarceration as a structural determinant of adverse aging. Linear regression models estimated the associations of Black-White and Latine-White jail/prison disparities during 1985-1994 and 1995-2005, as well as self-reported history of incarceration, with accelerated GrimAge scores for 4059 HRS participants racialized as Black, Latine, or White. Participants racialized as Latine living in counties with widening Black-White jail and prison disparities across periods have an accelerated GrimAge score 1-3 months higher than counterparts from the same group not living in such counties. Self-reported incarceration history was associated with accelerated aging across racialized groups in unadjusted models, with associations remaining statistically significant after adjustment only among participants racialized as Latine and White (19 and 20 months of accelerated aging, respectively). These results highlight carceral exposure at both the structural and individual levels as racialized structural determinants of health for mid-to-late life adults.",
+        "source": "American Journal of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
         "fetched_from": "crossref"
       },
       {
@@ -113091,6 +114936,32 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1097/ede.0000000000002069",
+        "doi": "10.1097/ede.0000000000002069",
+        "url": "https://doi.org/10.1097/ede.0000000000002069",
+        "title": "Elevated long-term mortality following tuberculosis disease: a retrospective cohort study accounting for multiple potential confounders",
+        "authors": [
+          "Yuli Lily Hsieh",
+          "Fang-Wen Lu",
+          "Chieh-Yin Wu",
+          "Sebastien Haneuse",
+          "Ted Cohen",
+          "Nicolas A Menzies",
+          "Hsien-Ho Lin"
+        ],
+        "abstract": "Background:                     Prior studies suggest that tuberculosis (TB) survivors experience elevated mortality compared with individuals without a history of TB. However, these estimates may be affected by confounding biases. We estimated long-term mortality trends among individuals diagnosed with pulmonary TB compared to otherwise similar individuals without TB.                                                           Methods:                     We conducted a retrospective matched cohort study by linking multiple databases in Taiwan. The cohort included 2038 individuals diagnosed with pulmonary TB between 2006 and 2019 and 6114 controls, matched on calendar month, age, sex, body mass index, multiple co-morbidities, smoking history, and education. This cohort was followed from diagnosis date until death or end of follow-up (December 31, 2020). Cox regression was used to estimate hazard ratios of all-cause mortality and the difference in survival probability associated with TB disease.                                                           Results:                     Mortality rates were 55.1 and 24.5 per 1000 person-years in TB and non-TB cohorts, respectively, over a median 7.2 years (interquartile range: 3.3 – 10.7) of follow-up. Compared to matched controls, individuals in the TB cohort experienced 7.8 (95% CI, 6.3 – 9.7) times the hazard of mortality in the first year after diagnosis, and 1.4 (1.1 – 1.6) to 2.1 (1.6 – 2.8) times the hazard between 2-10 years post-diagnosis. This was equivalent to a 17 (15 – 20) percentage point reduction in 10-year survival, 33% (21% – 43%) of which was attributable to elevated mortality after the first year post-diagnosis.                                                           Conclusions:                     Individuals diagnosed with TB experienced substantially higher mortality during and after the TB episode, compared to matched controls.",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-12-03",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/gerona/glag274",
         "doi": "10.1093/gerona/glag274",
         "url": "https://doi.org/10.1093/gerona/glag274",
@@ -113461,6 +115332,58 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-02",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1097/ede.0000000000002071",
+        "doi": "10.1097/ede.0000000000002071",
+        "url": "https://doi.org/10.1097/ede.0000000000002071",
+        "title": "Mendelian randomization in a multi-ancestry world: reflections and practical advice",
+        "authors": [
+          "Amy M. Mason",
+          "Verena Zuber",
+          "Gibran Hemani",
+          "Elena Raffetti",
+          "Yu Xu",
+          "Amanda H.W Chong",
+          "Benjamin Woolf",
+          "Elias Allara",
+          "Dipender Gill",
+          "Opeyemi Soremekun",
+          "Stephen Burgess"
+        ],
+        "abstract": "Many Mendelian randomization (MR) papers have been conducted in people of European ancestry only, limiting relevance of results to the global population. Expanding MR to diverse populations is essential to ensure equitable biomedical insights yet presents analytical and conceptual challenges. This review examines the practical challenges of MR analyses beyond the European only context, including use of data from multi-ancestry, mismatched ancestry, and populations including individuals with ancestral components from multiple geographic regions (sometimes called “admixed populations”). We explain how apparent heterogeneity in MR estimates between populations can arise from differences in genetic variant frequencies and correlation patterns, as well as from differences in the distribution of phenotypic variables, complicating the detection of true differences in causal effects.                     We summarize published strategies for selecting genetic instruments and performing analyses when working with limited ancestry-specific data, discussing the assumptions needed in each case for incorporating external data from different ancestry populations. We conclude that differences in MR estimates by ancestry group should be interpreted cautiously, with consideration of how the identified differences may arise due to social and cultural factors. Corroborating evidence of a biological mechanism altering the causal pathway is needed to support a conclusion of differing causal effects between ancestry groups.",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-12-02",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1097/ede.0000000000002067",
+        "doi": "10.1097/ede.0000000000002067",
+        "url": "https://doi.org/10.1097/ede.0000000000002067",
+        "title": "What is Hiding in the Strata? The Role of Unmeasured Determinants in MAIHDA",
+        "authors": [
+          "Nasir Z. Bashir",
+          "Ali Al-kassab-Córdova",
+          "Jay S. Kaufman"
+        ],
+        "abstract": "Background:                     Multilevel Analysis of Individual Heterogeneity and Discriminatory Accuracy (MAIHDA) is widely used in quantitative intersectionality research and often interpreted as quantifying interaction effects through the proportional change in variance PCV and its complement 1-PCV. We evaluated how conditions of unidentifiability affect the ability of MAIHDA to recover estimates of intersectional interaction.                                                           Methods:                                            We conducted Monte Carlo simulations using linear mixed-effects models. Datasets (                       n                       = 20,000) were generated with 16 intersectional strata defined by four binary variables. Outcome variance was partitioned into additive effects, interactions, omitted stratum-level determinants, and individual-level error. We varied the variance partition coefficient (VPC), true proportion of between-stratum variance attributable to interactions versus omitted variables, and prevalence distribution of intersectional strata. Models were estimated using both restricted maximum likelihood (REML) and maximum likelihood (ML).                                                                                Results:                     Estimated complement of the proportional change in variance (1-PCV) typically increased with increased between-stratum variance attributable to both intersectional interactions and omitted variables. This reflects the inability of MAIHDA to distinguish interactions from unmeasured stratum-level determinants. Even without unmeasured determinants, imbalanced stratum sizes and correlated interaction structures generally lead to bias in the 1-PCV estimates. Imbalanced stratum sizes increased estimation variability, particularly when using REML. Using ML generally produced estimates that were less variable, and neither procedure could resolve the attribution problem (i.e., could distinguish whether increased estimates of 1 – PCV were attributable to intersectional interactions or omitted variables).                                                           Conclusion:                     The 1-PCV statistic does not identify intersectional interaction when the residual between-stratum variance reflects both interaction and unmeasured stratum-level determinants. Our findings address the unidentifiability of the interaction decomposition, which complements broader critiques of the MAIHDA framework.",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-12-02",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-08",
         "fetched_from": "crossref"
       },
       {
@@ -117184,6 +119107,28 @@
           "socialWork"
         ],
         "firstSeen": "2026-12-06",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120138",
+        "doi": "10.1016/j.socscimed.2026.120138",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120138",
+        "title": "Between Flesh and Institution: A Topology of Embodied Subjectivity in Childbirth",
+        "authors": [
+          "Orli Dahan"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-07",
         "fetched_from": "crossref"
       },
       {
@@ -147484,12 +149429,15 @@
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1016/j.socscimed.2026.120138",
-        "doi": "10.1016/j.socscimed.2026.120138",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120138",
-        "title": "Between Flesh and Institution: A Topology of Embodied Subjectivity in Childbirth",
+        "id": "doi:10.1016/j.socscimed.2026.120144",
+        "doi": "10.1016/j.socscimed.2026.120144",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120144",
+        "title": "Beyond Access: Structural Exclusion and Undocumented Migrant Health in South Korea",
         "authors": [
-          "Orli Dahan"
+          "Yeon Jung Yu",
+          "Young Su Park",
+          "Eojin Yi",
+          "Jiho Cha"
         ],
         "abstract": "",
         "source": "Social Science &amp; Medicine",
@@ -147502,7 +149450,339 @@
           "agingHealth",
           "socialWork"
         ],
-        "firstSeen": "2026-12-07",
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120111",
+        "doi": "10.1016/j.socscimed.2026.120111",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120111",
+        "title": "Using cost-benefit analysis to estimate the economic value of a complex intervention: expanding provision of primary school meals in England",
+        "authors": [
+          "Bisola Osifowora",
+          "Viktorija Kesaite",
+          "Amy Yau",
+          "Irina Pokhilenko",
+          "Rachel Loopstra",
+          "Steven Cummins",
+          "Martin White",
+          "Emma Frew"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120132",
+        "doi": "10.1016/j.socscimed.2026.120132",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120132",
+        "title": "Mechanisms of Reproductive Oppression: A preliminary framework drawn from family planning experiences",
+        "authors": [
+          "Erin A. Hartman",
+          "Ana Maria Buller",
+          "Jane Namwebya",
+          "Eunice Asala",
+          "Wilkister Ombidi",
+          "Florence Thungu",
+          "Manuela Colombini",
+          "Neha S. Singh",
+          "Cicely Marston"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120143",
+        "doi": "10.1016/j.socscimed.2026.120143",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120143",
+        "title": "Illicit Organ Trade in Africa: Legal Frameworks, Transnational Networks, and Enforcement Challenges",
+        "authors": [
+          "Loveline C. Phillips",
+          "Meng-Hao Li",
+          "Zifu Wang",
+          "Naoru Koizumi"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.jamda.2026.106508",
+        "doi": "10.1016/j.jamda.2026.106508",
+        "url": "https://doi.org/10.1016/j.jamda.2026.106508",
+        "title": "Response to the Letter to the Editor Regarding “What Ward-Based Management Measures: Separating Bedside Guidance From Organizational Time”",
+        "authors": [
+          "Kouhei Yasuda"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Medical Directors Association",
+        "issn": "1525-8610",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/s1525-8610(26)00512-8",
+        "doi": "10.1016/s1525-8610(26)00512-8",
+        "url": "https://doi.org/10.1016/s1525-8610(26)00512-8",
+        "title": "Editorial Board",
+        "authors": [],
+        "abstract": "",
+        "source": "Journal of the American Medical Directors Association",
+        "issn": "1525-8610",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/s1525-8610(26)00513-x",
+        "doi": "10.1016/s1525-8610(26)00513-x",
+        "url": "https://doi.org/10.1016/s1525-8610(26)00513-x",
+        "title": "Table of Contents",
+        "authors": [],
+        "abstract": "",
+        "source": "Journal of the American Medical Directors Association",
+        "issn": "1525-8610",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/s1525-8610(26)00514-1",
+        "doi": "10.1016/s1525-8610(26)00514-1",
+        "url": "https://doi.org/10.1016/s1525-8610(26)00514-1",
+        "title": "General Information",
+        "authors": [],
+        "abstract": "",
+        "source": "Journal of the American Medical Directors Association",
+        "issn": "1525-8610",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/s1525-8610(26)00515-3",
+        "doi": "10.1016/s1525-8610(26)00515-3",
+        "url": "https://doi.org/10.1016/s1525-8610(26)00515-3",
+        "title": "Directions &amp; Connections",
+        "authors": [],
+        "abstract": "",
+        "source": "Journal of the American Medical Directors Association",
+        "issn": "1525-8610",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/s1525-8610(26)00516-5",
+        "doi": "10.1016/s1525-8610(26)00516-5",
+        "url": "https://doi.org/10.1016/s1525-8610(26)00516-5",
+        "title": "PALTmed Events and Product",
+        "authors": [],
+        "abstract": "",
+        "source": "Journal of the American Medical Directors Association",
+        "issn": "1525-8610",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/s0140-6736(26)02404-9",
+        "doi": "10.1016/s0140-6736(26)02404-9",
+        "url": "https://doi.org/10.1016/s0140-6736(26)02404-9",
+        "title": "Pathway to harm: health effects of third-country removals",
+        "authors": [
+          "Carrie Lyons",
+          "Michele Heisler",
+          "Payal K Shah",
+          "C Nicholas Cuneo"
+        ],
+        "abstract": "",
+        "source": "The Lancet",
+        "issn": "0140-6736",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1002/alz.72066",
+        "doi": "10.1002/alz.72066",
+        "url": "https://doi.org/10.1002/alz.72066",
+        "title": "Donanemab exposure–response including TRAILBLAZER‐ALZ 6 and long‐term off‐treatment data from TRAILBLAZER‐ALZ 2",
+        "authors": [
+          "Ivelina Gueorguieva",
+          "Kay Chow",
+          "Laiyi Chua",
+          "Marwa Elhefnawy",
+          "Sergey Shcherbinin",
+          "Jennifer A. Zimmer",
+          "Cynthia D. Evans",
+          "Hong Wang",
+          "Emel Serap Monkul Nery",
+          "Dawn A. Brooks",
+          "John R. Sims"
+        ],
+        "abstract": "Abstract                                        INTRODUCTION                     Donanemab pharmacokinetic/pharmacodynamic (PK/PD) analyses using multi‐year population datasets are used to identify factors impacting donanemab pharmacokinetics, amyloid plaque reduction, estimates of off‐treatment amyloid plaque reaccumulation, and clinical efficacy in early symptomatic Alzheimer's disease.                                                           METHODS                     Analyses included participants from five donanemab trials (NCT02624778; NCT03367403; NCT04640077; NCT04437511, and NCT05738486). Indirect response PK/PD and disease progression models described amyloid plaque lowering and clinical effects, respectively.                                                           RESULTS                     Following dose cessation after meeting treatment completion criteria, plaque reaccumulation rate (median, 95% confidence interval) was 2.4 (2.2, 2.6) Centiloids/year. For participants meeting treatment completion criteria at week 52, the median percentage (90% prediction intervals) remaining stable on amyloid plaque (&lt; 24.1 Centiloids) was 89% (85–94) to week 154. In simulations extrapolating with the model to approximately 260 weeks, 67% (63–71) of these participants remain stable. The donanemab disease progression model showed a clear treatment effect.                                                           DISCUSSION                     The updated models estimate a slow median post‐treatment amyloid plaque reaccumulation with 89% of participants who completed treatment at week 52 remaining stable to week 154.",
+        "source": "Alzheimer's &amp; Dementia",
+        "issn": "1552-5260",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1002/alz.72067",
+        "doi": "10.1002/alz.72067",
+        "url": "https://doi.org/10.1002/alz.72067",
+        "title": "Menopausal hormone therapy at age 45 to 60 years old, future dementia or cognitive decline: Systematic review and meta‐analysis",
+        "authors": [
+          "Sum Yuet Rainbow Law",
+          "Naaheed Mukadam",
+          "Nelsan Pourhadi",
+          "Amirah Chaudry",
+          "Anastasia Shiakalli",
+          "Umraj Rai",
+          "Gill Livingston"
+        ],
+        "abstract": "Abstract                                        The effect of menopausal hormone therapy (MHT) initiated around menopause on future dementia or cognitive decline risk is unclear. We aimed to examine and synthesize this evidence. We searched electronic databases from inception to 08/09/2026. Included studies measured dementia or cognitive decline at follow‐up in women initiating systemic MHT between ages 45 and 60 or within 5 years of menopause, versus placebo or no MHT. We assessed bias using Risk of Bias 2 (RoB‐2) and Risk Of Bias In Non‐randomized Studies‐of Interventions, Version 2 (ROBINS I‐V2) and measured certainty of results using GRADE. 13/6,539 papers fulfilled inclusion criteria, totaling 353,711 participants (298,611 in women with a uterus). Women with a uterus initiating MHT around the age of menopause versus placebo or no MHT had a pooled hazard ratio (HR) = 1.04 (95% confidence interval [CI] 0.87, 1.23;                     N                      = 187,396; I                     2                      = 95.7%) for all‐cause dementia, and 1.08 (0.97, 1.21;                     N                      = 250,870; I                     2                      = 84.5%) for Alzheimer's disease (AD). Results were similar when including women without a uterus. Results for cognitive decline were variable. Studies of cognitive decline followed up in person, rather than using health records, had lower follow‐up rates, possibly attenuating MHT and control groups differences, particularly when rates varied between groups. Moderate‐certainty evidence suggests no clear association between initiating MHT around menopause and dementia or AD risk. We had greater analytic power than other studies as authors sent unpublished data from six studies retrieved in our search. There is no evidence that MHT initiated around menopause prevents dementia and it should not be prescribed for this. There are few high‐quality studies, so further research would inform recommendations.",
+        "source": "Alzheimer's &amp; Dementia",
+        "issn": "1552-5260",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1002/alz.72060",
+        "doi": "10.1002/alz.72060",
+        "url": "https://doi.org/10.1002/alz.72060",
+        "title": "The potential for dementia prevention in Africa: Population attributable fraction of 14 modifiable risk factors for dementia in 16 sub‐Saharan African countries and the estimated effect of risk reduction",
+        "authors": [
+          "Muluken A. Yenesew",
+          "Mawuli Lawson",
+          "James G. Kahn",
+          "Janina Krell‐Roesch",
+          "Yonas E. Geda",
+          "Gill Livingston",
+          "Regina Silva Paradela",
+          "Ismael Calandri",
+          "Elena Tsoy",
+          "Kristine Yaffe",
+          "Bruce Miller",
+          "Victor Valcour"
+        ],
+        "abstract": "Abstract                                        INTRODUCTION                     Fourteen modifiable risk factors account for ≈ 45% of worldwide dementias, but evidence from sub‐Saharan Africa (SSA) is scarce. We estimated population attributable fractions (PAFs) for modifiable risk factors across 16 SSA countries and projected preventable dementia cases under risk reduction scenarios.                                                           METHODS                     Using World Health Organization STEPwise Approach to Surveillance survey data from 16 SSA countries and meta‐analytic risk estimates, we calculated communality‐weighted PAFs. National populations size were used to generate pooled SSA estimates.                                                           RESULTS                     The pooled weighted PAF was 67.5% (95% confidence interval 66.5%–69.8%), ranging from 59.0% to 76.7%. Leading contributors were low education (15.8%), hearing loss (9.7%), high low‐density lipoprotein cholesterol (7.1%), social isolation (5.9%), and depression (5.5%). By 2050, 5% to 15% risk reductions could prevent 105,961 to 305,487 of 2.54 million projected dementia cases.                                                           CONCLUSION                     Nearly two thirds of SSA dementias cases may be preventable. Interventions targeting education, sensory and cardiovascular health, and social integration could reduce dementia burden and cost.",
+        "source": "Alzheimer's &amp; Dementia",
+        "issn": "1552-5260",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1002/alz.72053",
+        "doi": "10.1002/alz.72053",
+        "url": "https://doi.org/10.1002/alz.72053",
+        "title": "Uncovering onset‐associated early plasma proteomic changes in Alzheimer's disease through onset‐anchored changepoint mixed‐effects model",
+        "authors": [
+          "Xiaoqing Huang",
+          "Aatman P. Vasoya",
+          "Jeffrey L. Dage",
+          "Kelly N. Nudelman",
+          "Jared R. Brosch",
+          "Liana G. Apostolova",
+          "Donna M. Wilcock",
+          "Kwangsik Nho",
+          "Andrew J. Saykin",
+          "Jie Zhang",
+          "Kun Huang",
+          "Yijie Wang",
+          "Sujuan Gao"
+        ],
+        "abstract": "Abstract                                        INTRODUCTION                     Longitudinal plasma proteomics may capture molecular changes associated with clinical transitions in Alzheimer's disease (AD), but onset‐anchored molecular inflections related to the first clinically adjudicated cognitive decline remained underutilized.                                                           METHODS                     We proposed changepoint mixed‐effects models (CPMMs) to capture onset‐anchored plasma proteomic changes in AD converters, using data from the IADRC and GNPC Contributors B and P. CPMMs were fit within each cohort and pooled via random‐effects meta‐analysis. Subsequently, pathway, network, survival, and biomarker‐correlation analyses were performed.                                                           RESULTS                     Meta‐analysis identified 29 significant proteins. Enriched pathways implicated extracellular matrix, signaling, developmental, and inflammatory processes. Survival analyses demonstrated that ASPN, KIR2DL5A, SLPI, and WFIKKN2 were significantly associated with conversion to first clinically adjudicated cognitive decline, and these associations persisted after advancing the onset by a 1‐year window.                                                           DISCUSSION                     Onset‐anchored CPMMs applied to longitudinal plasma proteomics revealed robust, reproducible proteins associated with AD conversion, pinpointing critical markers for potential early intervention.",
+        "source": "Alzheimer's &amp; Dementia",
+        "issn": "1552-5260",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-08",
         "fetched_from": "crossref"
       },
       {
@@ -148027,24 +150307,6 @@
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1097/ede.0000000000002064",
-        "doi": "10.1097/ede.0000000000002064",
-        "url": "https://doi.org/10.1097/ede.0000000000002064",
-        "title": "Response to comments on Wiliamson et al. (OpenSAFELY): Retraction",
-        "authors": [],
-        "abstract": "",
-        "source": "Epidemiology",
-        "issn": "1044-3983",
-        "date": "2026-11-30",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "healthReform"
-        ],
-        "firstSeen": "2026-12-02",
-        "fetched_from": "crossref"
-      },
-      {
         "id": "doi:10.1093/ageing/afag354",
         "doi": "10.1093/ageing/afag354",
         "url": "https://doi.org/10.1093/ageing/afag354",
@@ -148095,6 +150357,24 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1097/ede.0000000000002064",
+        "doi": "10.1097/ede.0000000000002064",
+        "url": "https://doi.org/10.1097/ede.0000000000002064",
+        "title": "Response to comments on Wiliamson et al. (OpenSAFELY): Retraction",
+        "authors": [],
+        "abstract": "",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-11-30",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-02",
         "fetched_from": "crossref"
       },
       {
@@ -189645,6 +191925,26 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1093/bjsw/bcag311",
+        "doi": "10.1093/bjsw/bcag311",
+        "url": "https://doi.org/10.1093/bjsw/bcag311",
+        "title": "Culturally mediated knowledge transformation: An action research study of field-based teaching in Chinese social work education",
+        "authors": [
+          "Meng Cui",
+          "Quancai Li"
+        ],
+        "abstract": "Abstract                   Social work education faces knowledge colonization challenges, with Global South countries struggling to adapt Western theories to local contexts. This action research employed three progressive cycles to explore how cultural differences facilitate indigenous knowledge production through field-based teaching across three Chinese sites. The research revealed a coherent culturally mediated knowledge transformation mechanism: first, cultural difference intensity and immersion time constitute key transformation conditions, whereby culture transforms from a background factor into innovation catalyst when critical thresholds are reached; secondly, student reflection demonstrates epistemological development, progressing from technical reflection (application) through critical reflection (questioning) to generative reflection (innovation)—characterized by collective features requiring systematic support involving teacher guidance and indigenous knowledge holder participation; finally, the functions of field-based teaching are reconstructed, shifting from ‘theory application sites’ to ‘apparatus for experiencing cultural difference’, providing transformation vehicles through systematic cultural gradient and participation depth design. The study proposes a ‘culturally mediated knowledge transformation model’ providing Global South countries a third path beyond accepting or rejecting Western theories. Findings inform educators to promote indigenous knowledge production through progressive cultural experience design, systematic reflective support mechanisms, and adequate field immersion time, driving the paradigmatic shift of social work education from ‘knowledge transfer’ to ‘knowledge co-creation’.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-07",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/bjsw/bcag305",
         "doi": "10.1093/bjsw/bcag305",
         "url": "https://doi.org/10.1093/bjsw/bcag305",
@@ -192139,6 +194439,28 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1016/j.socscimed.2026.120138",
+        "doi": "10.1016/j.socscimed.2026.120138",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120138",
+        "title": "Between Flesh and Institution: A Topology of Embodied Subjectivity in Childbirth",
+        "authors": [
+          "Orli Dahan"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1016/j.childyouth.2026.109255",
         "doi": "10.1016/j.childyouth.2026.109255",
         "url": "https://doi.org/10.1016/j.childyouth.2026.109255",
@@ -193011,28 +195333,6 @@
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1016/j.socscimed.2026.120138",
-        "doi": "10.1016/j.socscimed.2026.120138",
-        "url": "https://doi.org/10.1016/j.socscimed.2026.120138",
-        "title": "Between Flesh and Institution: A Topology of Embodied Subjectivity in Childbirth",
-        "authors": [
-          "Orli Dahan"
-        ],
-        "abstract": "",
-        "source": "Social Science &amp; Medicine",
-        "issn": "0277-9536",
-        "date": "2026-12-01",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "elderCare",
-          "agingHealth",
-          "socialWork"
-        ],
-        "firstSeen": "2026-12-07",
-        "fetched_from": "crossref"
-      },
-      {
         "id": "doi:10.1016/j.childyouth.2026.109373",
         "doi": "10.1016/j.childyouth.2026.109373",
         "url": "https://doi.org/10.1016/j.childyouth.2026.109373",
@@ -193071,6 +195371,115 @@
           "socialWork"
         ],
         "firstSeen": "2026-12-07",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120144",
+        "doi": "10.1016/j.socscimed.2026.120144",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120144",
+        "title": "Beyond Access: Structural Exclusion and Undocumented Migrant Health in South Korea",
+        "authors": [
+          "Yeon Jung Yu",
+          "Young Su Park",
+          "Eojin Yi",
+          "Jiho Cha"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120111",
+        "doi": "10.1016/j.socscimed.2026.120111",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120111",
+        "title": "Using cost-benefit analysis to estimate the economic value of a complex intervention: expanding provision of primary school meals in England",
+        "authors": [
+          "Bisola Osifowora",
+          "Viktorija Kesaite",
+          "Amy Yau",
+          "Irina Pokhilenko",
+          "Rachel Loopstra",
+          "Steven Cummins",
+          "Martin White",
+          "Emma Frew"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120132",
+        "doi": "10.1016/j.socscimed.2026.120132",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120132",
+        "title": "Mechanisms of Reproductive Oppression: A preliminary framework drawn from family planning experiences",
+        "authors": [
+          "Erin A. Hartman",
+          "Ana Maria Buller",
+          "Jane Namwebya",
+          "Eunice Asala",
+          "Wilkister Ombidi",
+          "Florence Thungu",
+          "Manuela Colombini",
+          "Neha S. Singh",
+          "Cicely Marston"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-08",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1016/j.socscimed.2026.120143",
+        "doi": "10.1016/j.socscimed.2026.120143",
+        "url": "https://doi.org/10.1016/j.socscimed.2026.120143",
+        "title": "Illicit Organ Trade in Africa: Legal Frameworks, Transnational Networks, and Enforcement Challenges",
+        "authors": [
+          "Loveline C. Phillips",
+          "Meng-Hao Li",
+          "Zifu Wang",
+          "Naoru Koizumi"
+        ],
+        "abstract": "",
+        "source": "Social Science &amp; Medicine",
+        "issn": "0277-9536",
+        "date": "2026-12-01",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "elderCare",
+          "agingHealth",
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-08",
         "fetched_from": "crossref"
       },
       {
@@ -206333,10 +208742,10 @@
   },
   "totals": {
     "socialSecurity": 1658,
-    "elderCare": 1335,
-    "healthReform": 1939,
-    "agingHealth": 3007,
-    "socialWork": 724
+    "elderCare": 1357,
+    "healthReform": 1975,
+    "agingHealth": 3044,
+    "socialWork": 729
   },
   "feeds_ok": 41
 }
