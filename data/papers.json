@@ -1,8 +1,28 @@
 {
-  "date": "2026-12-10",
-  "fetched": "2026-12-10T15:36:39+00:00",
+  "date": "2026-12-11",
+  "fetched": "2026-12-11T16:44:51+00:00",
   "domains": {
     "socialSecurity": [
+      {
+        "id": "doi:10.1111/1468-0009.70148",
+        "doi": "10.1111/1468-0009.70148",
+        "url": "https://doi.org/10.1111/1468-0009.70148",
+        "title": "Supporting the Workforce to Address Population Health",
+        "authors": [
+          "BIANCA K. FROGNER"
+        ],
+        "abstract": "Policy Points                                                                                                                                         The population health workforce needs ongoing attention to define, track, and assess their effectiveness.                                                                                         Recent threats and actual cuts to state and federal programs along with changes in social policies may negatively impact the supply of the population health workforce.                                                                                                                                                                                        Context                     Improving population health requires a broad workforce able to address the social, economic, environmental, and policy factors that shape health.                                                           Methods                     Synthesis of existing research, workforce data, policy initiatives, and recent federal and state actions to describe the population health workforce, its support needs, and emerging challenges.                                                           Findings                     The population health workforce when broadly defined includes public health and health care professionals, community health workers, doulas, social workers, and workers in sectors such as housing, transportation, and child care. Evidence about workforce size, roles, and effectiveness remains fragmented, and links between workforce characteristics and health outcomes are limited. These workforces lack clarity in roles and career pathways, and face similar challenges such as low pay and lack of incentives to work across sectors. Policy initiatives and investments have expanded some roles and training opportunities, while funding reductions, educational costs, and immigration‐related barriers are threats to the population health workforce capacity.                                                           Conclusions                     Supporting the workforce to address population health requires better data, clarity in roles and career advancement opportunities, and sustained support for cross‐sector collaboration and community engagement. Policies that stabilize funding and address workers’ financial and social needs are also important to maintaining a capable workforce to improve population health.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1111/1468-0009.70145",
         "doi": "10.1111/1468-0009.70145",
@@ -26183,6 +26203,152 @@
     ],
     "elderCare": [
       {
+        "id": "doi:10.1186/s12877-026-08781-0",
+        "doi": "10.1186/s12877-026-08781-0",
+        "url": "https://doi.org/10.1186/s12877-026-08781-0",
+        "title": "Cross-country conceptualizations of care farming for dementia: a scoping review",
+        "authors": [
+          "Yewon Ellie Cho",
+          "Hilde Verbeek",
+          "Simone de Bruin"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08827-3",
+        "doi": "10.1186/s12877-026-08827-3",
+        "url": "https://doi.org/10.1186/s12877-026-08827-3",
+        "title": "Information-oriented and audiovisual internet use and later cognitive function among older Chinese adults: a longitudinal cohort study",
+        "authors": [
+          "Wenxing Zeng",
+          "Haoyu Zhang",
+          "Xuanyu Xie",
+          "Yang Yang",
+          "Chao Li",
+          "Xian Zhang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08828-2",
+        "doi": "10.1186/s12877-026-08828-2",
+        "url": "https://doi.org/10.1186/s12877-026-08828-2",
+        "title": "Longitudinal associations of platelet CD41/CD62 phenotypes with frailty and physical performance in older adults living at high southern latitudes",
+        "authors": [
+          "Atenea Uribe-Ojeda",
+          "Matías Castillo-Aguilar",
+          "Ruby Méndez Muñoz",
+          "Diego Mabe-Castro",
+          "Antonia Cornejo Soto",
+          "Pedro Delgado-Floody",
+          "Pablo Valdés-Badilla",
+          "Jordan Hernandez-Martinez",
+          "Cristian Núñez-Espinosa"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08774-z",
+        "doi": "10.1186/s12877-026-08774-z",
+        "url": "https://doi.org/10.1186/s12877-026-08774-z",
+        "title": "Sex-specific associations between dietary intake and hydration status in older adults: a cross-sectional analysis",
+        "authors": [
+          "Beyzanur Çamlıbel",
+          "Sude Melis Şahi̇n",
+          "Merve Kızıl",
+          "Elif Öztürk",
+          "Gamze Akbulut"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08765-0",
+        "doi": "10.1186/s12877-026-08765-0",
+        "url": "https://doi.org/10.1186/s12877-026-08765-0",
+        "title": "Evaluation methods of internet of things in nursing care interventions for older adults: a scoping review",
+        "authors": [
+          "Yingjie Cai",
+          "Li Yao",
+          "Kumiko Kuroda",
+          "Harue Masaki"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08839-z",
+        "doi": "10.1186/s12877-026-08839-z",
+        "url": "https://doi.org/10.1186/s12877-026-08839-z",
+        "title": "Frailty recovery after major abdominal surgery following perioperative multimodal rehabilitation: a secondary analysis of a randomized controlled trial",
+        "authors": [
+          "Yonghao Li",
+          "Yilin Li",
+          "Xiaoyi Luan",
+          "Liru Chen",
+          "Mingwei Zhu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08826-4",
         "doi": "10.1186/s12877-026-08826-4",
         "url": "https://doi.org/10.1186/s12877-026-08826-4",
@@ -26328,6 +26494,50 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-10",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08834-4",
+        "doi": "10.1186/s12877-026-08834-4",
+        "url": "https://doi.org/10.1186/s12877-026-08834-4",
+        "title": "Understanding of sustainable food choices in older adults in Ireland",
+        "authors": [
+          "Ailish Hanrahan",
+          "Emma Fitzpatrick",
+          "Sarah Jane Conlon",
+          "Ellie Kennedy",
+          "Miriam E Clegg"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08836-2",
+        "doi": "10.1186/s12877-026-08836-2",
+        "url": "https://doi.org/10.1186/s12877-026-08836-2",
+        "title": "The association of perceptual bias with the utilization of home- and community-based services among older adults in China",
+        "authors": [
+          "Hengyuan Zhang"
+        ],
+        "abstract": "Abstract                                        Background                     Aging in place is the dominant mode of care for older adults in China, and extensive national efforts have expanded home- and community-based services (HCBS). However, rapid growth in supply has not translated into effective utilization, leaving many needs unmet and resources underused. Existing research often overlooks older adults’ awareness of whether a service is available, which may introduce selection bias and contribute to inconsistent findings. This study introduces the concept of perceptual bias, develops a framework linking information source, transmission channel and receiver, and examines how perceptual bias relates to HCBS utilization. The data are cross-sectional, so the study identifies associations rather than causal effects.                                                           Methods                     An analytical framework grounded in perceptual bias theory was developed and applied to survey data from 28 communities and 943 older adults in Shaanxi, Hubei and Zhejiang provinces. Binary logistic regression was used to test the association between perceptual bias and the utilization of four HCBS types: healthcare, family-substitute, disability care and personal assistance services. A two-stage Heckman model estimated the determinants of perceptual bias across information sources, transmission and acquisition, and then the associations of health status, family caregiving capacity and socioeconomic resources with utilization among older adults who perceived the service correctly. Perceptual bias was defined only within communities that supplied the relevant service, and all utilization models were estimated on those communities. Disability care was supplied in only six communities and used by 23 older adults; that service is therefore reported descriptively, and its second-stage selection model is not estimable. Standard errors were clustered at the community level for the three services with 24 or more clusters, and estimates are reported with 95% confidence intervals. Supply was redefined in two further ways, education was harmonised from the two provincial instruments and added, and recognition was graded where the item lists allowed, as robustness checks.                                                           Results                     Among older adults living in communities that supplied the service, perceptual bias was present in 32.0% for healthcare, 53.6% for family-substitute, 86.2% for disability care and 29.8% for personal assistance services. In logistic models, perceptual bias was associated with lower utilization of healthcare, family-substitute and personal assistance services, with odds ratios of 0.016 (95% CI 0.007–0.036), 0.005 (0.001–0.026) and 0.007 (0.003–0.016) respectively; the estimates were essentially unchanged when supply was defined more strictly or when four communities with inconsistent supply records were reclassified (0.017 and 0.019 for healthcare). The association was asymmetric: 97.3%, 98.9% and 98.4% of users of the three services were aware that the service existed, whereas only 72.3%, 41.6% and 72.4% of aware older adults used it. Disability care was recorded as supplied in six communities, in one of which all 21 residents were aware and all 21 had used it, against four aware residents and two users among the 160 residents of the remaining five communities. The formation of perceptual bias was associated with province, community type, familiarity with the community, distance to facilities, household income and pre-retirement occupation.                                                           Conclusions                     Non-recognition of a supplied service was common and was strongly associated with lower uptake of healthcare, family-substitute and personal assistance services in this cross-sectional sample. Because awareness and prior use were measured at the same time, and because almost all users were aware of the service they used, the direction of the association cannot be established, and the findings should not be read as evidence that raising awareness alone would raise utilization. Non-recognition was concentrated in particular communities rather than distributed evenly across individuals, which points to the visibility and reach of provision as well as to individual access to information. Longitudinal and intervention studies are needed to establish whether these associations are causal.                                                           Clinical trial number                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
         "fetched_from": "crossref"
       },
       {
@@ -61041,6 +61251,281 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1001/jama.2026.28066",
+        "doi": "10.1001/jama.2026.28066",
+        "url": "https://doi.org/10.1001/jama.2026.28066",
+        "title": "Error in Table 5",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24388",
+        "doi": "10.1001/jama.2026.24388",
+        "url": "https://doi.org/10.1001/jama.2026.24388",
+        "title": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.23967",
+        "doi": "10.1001/jama.2026.23967",
+        "url": "https://doi.org/10.1001/jama.2026.23967",
+        "title": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke",
+        "authors": [
+          "Ruiwen Che",
+          "Huaizhang Shi",
+          "Raul G. Nogueira",
+          "Di Li",
+          "Zidong Li",
+          "Yu Feng",
+          "Jianwen Jia",
+          "Fanfan Su",
+          "Lan Liu",
+          "Guang Zhang",
+          "Zhongjun Chen",
+          "Yanbo Cheng",
+          "Jun Lu",
+          "Tie-ping Fan",
+          "Shuai Zhu",
+          "Zhenchang Zhang",
+          "Haoyue Wang",
+          "Yunjian Yin",
+          "Qing Zhang",
+          "Yaoming Xu",
+          "Changyu Lu",
+          "Guangchao Shi",
+          "Wenting Guo",
+          "Zongjie Shi",
+          "Bin Zhao",
+          "Rong Yin",
+          "Di Wu",
+          "Chuanjie Wu",
+          "Zhichao Tang",
+          "Yang Wang",
+          "Tao Tang",
+          "Craig S. Anderson",
+          "Jian-xin Zhou",
+          "Jeffrey L. Saver",
+          "Xunming Ji",
+          "Shen Li",
+          "Johannes Boltze",
+          "Anxin Wang",
+          "Feng Qiu",
+          "Jingyu Zhang",
+          "Wenhong Liu",
+          "Rui Fu",
+          "Haiyan Li",
+          "Jian Dong",
+          "Yang Dong",
+          "Bin Li",
+          "Yingxuan Guo",
+          "Xusheng Zhao",
+          "Teng Hu",
+          "Chao Wu",
+          "Lili Liu",
+          "Jianhui Zhang",
+          "Chunjiang Dong",
+          "Yanyan Hu",
+          "Xin Wang",
+          "Huadi Zhou",
+          "Mengmeng Xiao",
+          "Yukun Zhang",
+          "Weitao Jin",
+          "Bin Luo",
+          "Yuanli Zhao",
+          "Ran Duan",
+          "Yuehui Liu",
+          "Xingyu Bai",
+          "Bing Gao",
+          "Dongwei Zhang",
+          "Aibin Guo",
+          "Yingjie Zhang",
+          "Wenming Lv",
+          "Chengcheng Shi",
+          "Jifei Liu",
+          "Xiangjia Qi",
+          "Jie Pan",
+          "Peng Jiang"
+        ],
+        "abstract": "Importance                     Achieving functional independence after successful endovascular thrombectomy for acute ischemic stroke remains challenging for many patients, necessitating the testing of novel adjunctive strategies.                                                           Objective                     To determine the efficacy of adjunctive selective intra-arterial cold saline infusion (cooling therapy) during thrombectomy for anterior-circulation large vessel occlusion stroke.                                                           Design, Setting, and Participants                     A multicenter, randomized, controlled, assessor-blinded trial enrolled 258 patients across 12 comprehensive stroke centers in China (July 3, 2024, through November 7, 2025; 90-day follow-up ended February 8, 2026). Eligible participants were aged 18 to 80 years with occlusion of the intracranial internal carotid artery or M1 segment of the middle cerebral artery, baseline National Institutes of Health Stroke Scale (NIHSS) score 6 to 25 (range, 0-42; higher scores indicate greater neurologic impairment), and thrombectomy initiated within 24 hours of last known well.                                                           Intervention                     Patients were randomized to receive intra-arterial cooling therapy (490 mL saline at 4 °C in 3 phases during thrombectomy [n = 130]) or thrombectomy alone (n = 128); both received usual medical management.                                                           Main Outcomes and Measures                     The primary outcome was 90-day modified Rankin Scale (mRS) score distribution (range, 0 [no symptoms] to 6 [death]; higher scores indicate greater disability). Safety outcomes included symptomatic intracranial hemorrhage (intracranial hemorrhage associated with an NIHSS score increase ≥4 or death), any intracranial hemorrhage, and procedure-related complications.                                                           Results                                            All 258 patients (median age, 65 years [IQR, 58-72]; 34.1% female) completed the trial. Median 90-day mRS scores were 2 (IQR, 1-4) in the cooling group vs 3 (IQR, 1-4) in the control group (adjusted common odds ratio, 1.16 [95% CI, 0.75-1.79];                       P                        = .51). Symptomatic intracranial hemorrhage occurred in 4 of 130 patients (3.1%) in the cooling group vs 8 of 128 (6.2%) in the thrombectomy-alone control group. Any intracranial hemorrhage occurred in 35 (26.9%) vs 58 (45.3%) patients, respectively. Procedure-related complications occurred in 11 (8.5%) vs 6 (4.7%) patients, respectively.                                                                                Conclusions and Relevance                     In patients with large vessel occlusion stroke, adjunctive selective intra-arterial cold saline infusion during thrombectomy did not significantly improve functional outcome compared with thrombectomy alone.                                                           Trial Registration                                            ClinicalTrials.gov Identifier:                       NCT06485427",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.23982",
+        "doi": "10.1001/jama.2026.23982",
+        "url": "https://doi.org/10.1001/jama.2026.23982",
+        "title": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke",
+        "authors": [
+          "Zhi-Xin Huang",
+          "Xuelin Zhang",
+          "Raul G. Nogueira",
+          "Guoqiang Xu",
+          "Quanlong Hong",
+          "Xianjun Huang",
+          "Ping Chen",
+          "Wei Li",
+          "Lei Yang",
+          "Yuanyuan Zhu",
+          "Xinan Ma",
+          "Zongyi Wu",
+          "Huanhuan Luan",
+          "Chuyuan Ni",
+          "Chaolai Liu",
+          "Ying Bao",
+          "Xuefeng Hu",
+          "Yong Yang",
+          "Yongkun Li",
+          "Jilong Yi",
+          "Yajun Li",
+          "Kai Fan",
+          "Min Li",
+          "Weiliang Shi",
+          "Genpei Luo",
+          "Jiang Xu",
+          "Yongtao Yu",
+          "Rui Liu",
+          "Wei Hu",
+          "Dandang Ouyang",
+          "Miaomiao Hu",
+          "Yingjie Xu",
+          "Xuying He",
+          "Zelin Yan",
+          "Lizhi Zhou",
+          "Craig S. Anderson",
+          "Jeffrey L. Saver",
+          "Xinfeng Liu",
+          "Wen Sun",
+          "Zhaozhao Cheng",
+          "Ruidong Ye",
+          "Zhongmin Qiu",
+          "Peng Wang",
+          "Jianrui Li",
+          "Jin Fang"
+        ],
+        "abstract": "Importance                     Endovascular thrombectomy (EVT) is standard treatment for eligible patients with large vessel occlusion stroke, but nearly half remain functionally dependent, and no adjunctive neuroprotective therapy is proven. Selective intra-arterial cooling may confer focal neuroprotection without systemic hypothermia.                                                           Objective                     To determine whether intra-arterial cooled saline during EVT improves 90-day functional outcomes in anterior circulation large vessel occlusion stroke.                                                           Design, Setting, and Participants                     Multicenter, randomized, open-label trial with blinded outcome assessment at 26 stroke centers in China. Adults aged 18 to 85 years with internal carotid artery or M1 middle cerebral artery occlusion within 24 hours of onset and a National Institutes of Health Stroke Scale score of 6 or higher were eligible. Of 310 patients screened, 262 were randomized between January 23 and June 11, 2025, with follow-up through September 9, 2025.                                                           Interventions                     Intra-arterial 4 °C saline (350 mL; 50 mL before and 300 mL after EVT; n = 129) vs room-temperature (22 °C-25 °C; n = 133) saline administered identically.                                                           Main Outcomes and Measures                     Primary outcome was 90-day functional independence (modified Rankin Scale score 0-2) in the intention-to-treat population. Safety outcomes included symptomatic intracranial hemorrhage at 72 hours, pneumonia, cerebral herniation, and all-cause mortality at 90 days.                                                           Results                     Among 262 patients (median age, 70 years; 112 [42.7%] female; mean National Institutes of Health Stroke Scale score, 15), 261 (99.6%) completed the trial. Functional independence occurred in 70 of 128 patients (54.7%) in the cooled saline group vs 53 of 133 patients (39.8%) in the room-temperature saline group (difference, 14.8 percentage points [95% CI, 2.7-26.4]; adjusted risk ratio, 1.36 [95% CI, 1.05-1.76]). An excellent functional outcome (modified Rankin Scale score 0-1) occurred in 49 of 128 patients (38.3%) in the cooled saline group and 35 of 133 patients (26.3%) in the room-temperature saline group. Symptomatic intracranial hemorrhage occurred in 9 (7.0%) vs 12 (9.0%), pneumonia in 55 (42.6%) vs 50 (37.6%), cerebral herniation in 16 (12.4%) vs 17 (12.8%), and death in 17 (13.3%) vs 24 (18.0%) patients in the cooled and room-temperature saline groups, respectively.                                                           Conclusions and Relevance                     In anterior circulation large vessel occlusion stroke, adjunctive intra-arterial cooled saline during EVT was associated with a higher rate of 90-day functional independence than room-temperature saline. Independent confirmation is required before clinical adoption.                                                           Trial Registration                                            ClinicalTrials.gov Identifier:                       NCT06758609",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24093",
+        "doi": "10.1001/jama.2026.24093",
+        "url": "https://doi.org/10.1001/jama.2026.24093",
+        "title": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24585",
+        "doi": "10.1001/jama.2026.24585",
+        "url": "https://doi.org/10.1001/jama.2026.24585",
+        "title": "Beyond Reperfusion—The Next Frontiers in Targeted Hypothermia After Thrombectomy",
+        "authors": [
+          "Eva A. Mistry"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag319",
+        "doi": "10.1093/aje/kwag319",
+        "url": "https://doi.org/10.1093/aje/kwag319",
+        "title": "Chronic Loneliness from Adolescence to Young Adulthood and Prescriptions for Physical Health-Related Medications: A Population-Based Cohort Study",
+        "authors": [
+          "Libor Potočár",
+          "Hedvig Nordeng",
+          "Tomáš Formánek",
+          "Tilmann von Soest"
+        ],
+        "abstract": "Abstract                   Most evidence linking loneliness to poor physical health relies on single assessments of loneliness in older adults. Using linked Norwegian population-based cohort and national prescription registry data (n = 2,602), we applied marginal structural modelling to examine the effects of chronic loneliness on prescriptions for physical health-related medications. Chronic loneliness was defined as one standard deviation above the mean across three occasions from adolescence to young adulthood. Outcomes included use of antibiotics and analgesics, as well as medications for chronic conditions, comprising metabolic, cardiovascular, gastrointestinal, and autoimmune conditions, and migraine, recorded over a 10-year follow-up. We found no effects of chronic loneliness on antibiotic or analgesic use (mean differences ranging from -5.59, 95% confidence interval -20.19–9.00 to 1.32, -6.24–8.88) or on prescriptions for chronic health conditions (hazard ratios ranging from 0.80, 0.37–1.73 to 1.54, 0.78–3.06). In contrast, a positive control analysis revealed a detrimental effect on antidepressant use (1.81, 1.28–2.56), supporting the robustness of our analytical approach. Overall, we found no evidence that chronic loneliness causally increases prescriptions for physical health conditions in young adulthood. Loneliness may thus serve as a correlate rather than a driver of physical health during this early life stage.",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag321",
+        "doi": "10.1093/aje/kwag321",
+        "url": "https://doi.org/10.1093/aje/kwag321",
+        "title": "Machine Learning–Based Discovery of Clinical Heterogeneity in Polygenic Risk for Coronary Artery Disease",
+        "authors": [
+          "Yi-Pin Lai",
+          "Giorgio E M Melloni",
+          "Sabina A Murphy",
+          "Marc S Sabatine",
+          "Benjamin M Scirica",
+          "Christian T Ruff",
+          "Nicholas A Marston",
+          "Andrea Bellavia"
+        ],
+        "abstract": "Abstract                   Polygenic risk scores (PRS) may improve risk stratification by identifying clinical contexts in which genetic susceptibility has greater impact on disease risk. However, conventional interaction analyses are constrained by model assumptions, pre-specification requirements, and multiple-testing burden in high-dimensional settings. We developed a two-stage framework integrating machine learning (ML)-based interaction screening, interpretable ML, and regression-based testing to identify clinically relevant PRS interactions in large-scale population datasets. Using the UK Biobank, we studied interactions between a coronary artery disease (CAD) PRS and conventional risk factors for incident myocardial infarction (MI: n=4,598) among 323,267 individuals of European ancestry free of atherosclerotic cardiovascular disease at baseline (median follow-up, 12.1 years). Candidate interactions were prioritized using XGBoost, Friedman's H-statistics and SHAP values, then evaluated using Cox models adjusting for multiplicity using False Discovery Rate. Regression analyses supported interactions between CAD PRS and age, estimated glomerular filtration rate (eGFR-CysC), and systolic blood pressure (SBP) (q-values &amp;lt;0.001, 0.0073, and 0.0077, respectively), with stronger relative associations observed among younger individuals, those with higher eGFR-CysC, and lower SBP. These findings support the concept that polygenic risk is context-dependent and illustrate how ML and epidemiologic validation can be integrated to identify clinically relevant effect modification in large-scale population studies.",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1056/nejmoa2606924",
         "doi": "10.1056/nejmoa2606924",
         "url": "https://doi.org/10.1056/nejmoa2606924",
@@ -61373,6 +61858,246 @@
           "healthReform"
         ],
         "firstSeen": "2026-12-10",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.25057",
+        "doi": "10.1001/jama.2026.25057",
+        "url": "https://doi.org/10.1001/jama.2026.25057",
+        "title": "Breast Masses in Adult Men",
+        "authors": [
+          "Emily Palmquist",
+          "Brian N. Dontchos",
+          "Rachel L. Yung"
+        ],
+        "abstract": "This JAMA Insights discusses breast masses in adult men, often caused by gynecomastia, including benign and malignant masses, screening recommendations, and treatment.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24987",
+        "doi": "10.1001/jama.2026.24987",
+        "url": "https://doi.org/10.1001/jama.2026.24987",
+        "title": "Loberamisal and Functional Outcomes After Acute Ischemic Stroke",
+        "authors": [
+          "Hansong Sheng",
+          "Fang Shen",
+          "Jinyu Lin"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.25236",
+        "doi": "10.1001/jama.2026.25236",
+        "url": "https://doi.org/10.1001/jama.2026.25236",
+        "title": "You Are My Sunshine",
+        "authors": [
+          "Keara Graham"
+        ],
+        "abstract": "In this narrative medicine essay, a hospice nurse discusses the importance of the things not taught during formal training, including noticing what brings someone comfort, connects them to something familiar, and helps them feel less alone.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24990",
+        "doi": "10.1001/jama.2026.24990",
+        "url": "https://doi.org/10.1001/jama.2026.24990",
+        "title": "Loberamisal and Functional Outcomes After Acute Ischemic Stroke—Reply",
+        "authors": [
+          "Shuya Li",
+          "Yongjun Wang"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.23996",
+        "doi": "10.1001/jama.2026.23996",
+        "url": "https://doi.org/10.1001/jama.2026.23996",
+        "title": "Psilocybin and the Gastrointestinal Tract—Reply",
+        "authors": [
+          "M. Ishrat Husain",
+          "Joshua D. Rosenblat"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.20871",
+        "doi": "10.1001/jama.2026.20871",
+        "url": "https://doi.org/10.1001/jama.2026.20871",
+        "title": "The Hospital Dietary",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24103",
+        "doi": "10.1001/jama.2026.24103",
+        "url": "https://doi.org/10.1001/jama.2026.24103",
+        "title": "Retail Prescription Drug Spending Concentration Among US Patients",
+        "authors": [
+          "Maitreyi Sahu",
+          "Haley K. Lescinsky",
+          "William B. Feldman",
+          "Kelly E. Anderson",
+          "Joseph L. Dieleman",
+          "Aaron S. Kesselheim"
+        ],
+        "abstract": "This Research Letter estimates trends in the share of gross, net, and out-of-pocket retail prescription drug spending borne by the highest-spending US patients.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.23993",
+        "doi": "10.1001/jama.2026.23993",
+        "url": "https://doi.org/10.1001/jama.2026.23993",
+        "title": "Psilocybin and the Gastrointestinal Tract",
+        "authors": [
+          "Alexis Demas"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.25533",
+        "doi": "10.1001/jama.2026.25533",
+        "url": "https://doi.org/10.1001/jama.2026.25533",
+        "title": "A Tobacco Regulatory Science Framework for Cannabis Research",
+        "authors": [
+          "Alayna P. Tackett",
+          "Ahmad El-Hellani",
+          "Patricia J. Zettler",
+          "Micah Berman"
+        ],
+        "abstract": "This Viewpoint discusses the need to develop a regulatory science framework to support evidence-based cannabis product regulation to protect public health.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.27277",
+        "doi": "10.1001/jama.2026.27277",
+        "url": "https://doi.org/10.1001/jama.2026.27277",
+        "title": "The World Medical Association Declaration of Rotterdam",
+        "authors": [
+          "Jack S. Resneck",
+          "Ramin W. Parsa-Parsi"
+        ],
+        "abstract": "The World Medical Association Declaration of Rotterdam condemns attacks on health care during armed conflicts and violence, calling on warring parties, states, the United Nations, clinicians, and medical associations to uphold medical neutrality, comply with international humanitarian law, and prosecute violations.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26172",
+        "doi": "10.1001/jama.2026.26172",
+        "url": "https://doi.org/10.1001/jama.2026.26172",
+        "title": "Errors in Date Ranges",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70148",
+        "doi": "10.1111/1468-0009.70148",
+        "url": "https://doi.org/10.1111/1468-0009.70148",
+        "title": "Supporting the Workforce to Address Population Health",
+        "authors": [
+          "BIANCA K. FROGNER"
+        ],
+        "abstract": "Policy Points                                                                                                                                         The population health workforce needs ongoing attention to define, track, and assess their effectiveness.                                                                                         Recent threats and actual cuts to state and federal programs along with changes in social policies may negatively impact the supply of the population health workforce.                                                                                                                                                                                        Context                     Improving population health requires a broad workforce able to address the social, economic, environmental, and policy factors that shape health.                                                           Methods                     Synthesis of existing research, workforce data, policy initiatives, and recent federal and state actions to describe the population health workforce, its support needs, and emerging challenges.                                                           Findings                     The population health workforce when broadly defined includes public health and health care professionals, community health workers, doulas, social workers, and workers in sectors such as housing, transportation, and child care. Evidence about workforce size, roles, and effectiveness remains fragmented, and links between workforce characteristics and health outcomes are limited. These workforces lack clarity in roles and career pathways, and face similar challenges such as low pay and lack of incentives to work across sectors. Policy initiatives and investments have expanded some roles and training opportunities, while funding reductions, educational costs, and immigration‐related barriers are threats to the population health workforce capacity.                                                           Conclusions                     Supporting the workforce to address population health requires better data, clarity in roles and career advancement opportunities, and sustained support for cross‐sector collaboration and community engagement. Policies that stabilize funding and address workers’ financial and social needs are also important to maintaining a capable workforce to improve population health.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-11",
         "fetched_from": "crossref"
       },
       {
@@ -114879,6 +115604,202 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1186/s12877-026-08781-0",
+        "doi": "10.1186/s12877-026-08781-0",
+        "url": "https://doi.org/10.1186/s12877-026-08781-0",
+        "title": "Cross-country conceptualizations of care farming for dementia: a scoping review",
+        "authors": [
+          "Yewon Ellie Cho",
+          "Hilde Verbeek",
+          "Simone de Bruin"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08827-3",
+        "doi": "10.1186/s12877-026-08827-3",
+        "url": "https://doi.org/10.1186/s12877-026-08827-3",
+        "title": "Information-oriented and audiovisual internet use and later cognitive function among older Chinese adults: a longitudinal cohort study",
+        "authors": [
+          "Wenxing Zeng",
+          "Haoyu Zhang",
+          "Xuanyu Xie",
+          "Yang Yang",
+          "Chao Li",
+          "Xian Zhang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08828-2",
+        "doi": "10.1186/s12877-026-08828-2",
+        "url": "https://doi.org/10.1186/s12877-026-08828-2",
+        "title": "Longitudinal associations of platelet CD41/CD62 phenotypes with frailty and physical performance in older adults living at high southern latitudes",
+        "authors": [
+          "Atenea Uribe-Ojeda",
+          "Matías Castillo-Aguilar",
+          "Ruby Méndez Muñoz",
+          "Diego Mabe-Castro",
+          "Antonia Cornejo Soto",
+          "Pedro Delgado-Floody",
+          "Pablo Valdés-Badilla",
+          "Jordan Hernandez-Martinez",
+          "Cristian Núñez-Espinosa"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08774-z",
+        "doi": "10.1186/s12877-026-08774-z",
+        "url": "https://doi.org/10.1186/s12877-026-08774-z",
+        "title": "Sex-specific associations between dietary intake and hydration status in older adults: a cross-sectional analysis",
+        "authors": [
+          "Beyzanur Çamlıbel",
+          "Sude Melis Şahi̇n",
+          "Merve Kızıl",
+          "Elif Öztürk",
+          "Gamze Akbulut"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08765-0",
+        "doi": "10.1186/s12877-026-08765-0",
+        "url": "https://doi.org/10.1186/s12877-026-08765-0",
+        "title": "Evaluation methods of internet of things in nursing care interventions for older adults: a scoping review",
+        "authors": [
+          "Yingjie Cai",
+          "Li Yao",
+          "Kumiko Kuroda",
+          "Harue Masaki"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08839-z",
+        "doi": "10.1186/s12877-026-08839-z",
+        "url": "https://doi.org/10.1186/s12877-026-08839-z",
+        "title": "Frailty recovery after major abdominal surgery following perioperative multimodal rehabilitation: a secondary analysis of a randomized controlled trial",
+        "authors": [
+          "Yonghao Li",
+          "Yilin Li",
+          "Xiaoyi Luan",
+          "Liru Chen",
+          "Mingwei Zhu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag319",
+        "doi": "10.1093/aje/kwag319",
+        "url": "https://doi.org/10.1093/aje/kwag319",
+        "title": "Chronic Loneliness from Adolescence to Young Adulthood and Prescriptions for Physical Health-Related Medications: A Population-Based Cohort Study",
+        "authors": [
+          "Libor Potočár",
+          "Hedvig Nordeng",
+          "Tomáš Formánek",
+          "Tilmann von Soest"
+        ],
+        "abstract": "Abstract                   Most evidence linking loneliness to poor physical health relies on single assessments of loneliness in older adults. Using linked Norwegian population-based cohort and national prescription registry data (n = 2,602), we applied marginal structural modelling to examine the effects of chronic loneliness on prescriptions for physical health-related medications. Chronic loneliness was defined as one standard deviation above the mean across three occasions from adolescence to young adulthood. Outcomes included use of antibiotics and analgesics, as well as medications for chronic conditions, comprising metabolic, cardiovascular, gastrointestinal, and autoimmune conditions, and migraine, recorded over a 10-year follow-up. We found no effects of chronic loneliness on antibiotic or analgesic use (mean differences ranging from -5.59, 95% confidence interval -20.19–9.00 to 1.32, -6.24–8.88) or on prescriptions for chronic health conditions (hazard ratios ranging from 0.80, 0.37–1.73 to 1.54, 0.78–3.06). In contrast, a positive control analysis revealed a detrimental effect on antidepressant use (1.81, 1.28–2.56), supporting the robustness of our analytical approach. Overall, we found no evidence that chronic loneliness causally increases prescriptions for physical health conditions in young adulthood. Loneliness may thus serve as a correlate rather than a driver of physical health during this early life stage.",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag321",
+        "doi": "10.1093/aje/kwag321",
+        "url": "https://doi.org/10.1093/aje/kwag321",
+        "title": "Machine Learning–Based Discovery of Clinical Heterogeneity in Polygenic Risk for Coronary Artery Disease",
+        "authors": [
+          "Yi-Pin Lai",
+          "Giorgio E M Melloni",
+          "Sabina A Murphy",
+          "Marc S Sabatine",
+          "Benjamin M Scirica",
+          "Christian T Ruff",
+          "Nicholas A Marston",
+          "Andrea Bellavia"
+        ],
+        "abstract": "Abstract                   Polygenic risk scores (PRS) may improve risk stratification by identifying clinical contexts in which genetic susceptibility has greater impact on disease risk. However, conventional interaction analyses are constrained by model assumptions, pre-specification requirements, and multiple-testing burden in high-dimensional settings. We developed a two-stage framework integrating machine learning (ML)-based interaction screening, interpretable ML, and regression-based testing to identify clinically relevant PRS interactions in large-scale population datasets. Using the UK Biobank, we studied interactions between a coronary artery disease (CAD) PRS and conventional risk factors for incident myocardial infarction (MI: n=4,598) among 323,267 individuals of European ancestry free of atherosclerotic cardiovascular disease at baseline (median follow-up, 12.1 years). Candidate interactions were prioritized using XGBoost, Friedman's H-statistics and SHAP values, then evaluated using Cox models adjusting for multiplicity using False Discovery Rate. Regression analyses supported interactions between CAD PRS and age, estimated glomerular filtration rate (eGFR-CysC), and systolic blood pressure (SBP) (q-values &amp;lt;0.001, 0.0073, and 0.0077, respectively), with stronger relative associations observed among younger individuals, those with higher eGFR-CysC, and lower SBP. These findings support the concept that polygenic risk is context-dependent and illustrate how ML and epidemiologic validation can be integrated to identify clinically relevant effect modification in large-scale population studies.",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08826-4",
         "doi": "10.1186/s12877-026-08826-4",
         "url": "https://doi.org/10.1186/s12877-026-08826-4",
@@ -115027,6 +115948,50 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1186/s12877-026-08834-4",
+        "doi": "10.1186/s12877-026-08834-4",
+        "url": "https://doi.org/10.1186/s12877-026-08834-4",
+        "title": "Understanding of sustainable food choices in older adults in Ireland",
+        "authors": [
+          "Ailish Hanrahan",
+          "Emma Fitzpatrick",
+          "Sarah Jane Conlon",
+          "Ellie Kennedy",
+          "Miriam E Clegg"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08836-2",
+        "doi": "10.1186/s12877-026-08836-2",
+        "url": "https://doi.org/10.1186/s12877-026-08836-2",
+        "title": "The association of perceptual bias with the utilization of home- and community-based services among older adults in China",
+        "authors": [
+          "Hengyuan Zhang"
+        ],
+        "abstract": "Abstract                                        Background                     Aging in place is the dominant mode of care for older adults in China, and extensive national efforts have expanded home- and community-based services (HCBS). However, rapid growth in supply has not translated into effective utilization, leaving many needs unmet and resources underused. Existing research often overlooks older adults’ awareness of whether a service is available, which may introduce selection bias and contribute to inconsistent findings. This study introduces the concept of perceptual bias, develops a framework linking information source, transmission channel and receiver, and examines how perceptual bias relates to HCBS utilization. The data are cross-sectional, so the study identifies associations rather than causal effects.                                                           Methods                     An analytical framework grounded in perceptual bias theory was developed and applied to survey data from 28 communities and 943 older adults in Shaanxi, Hubei and Zhejiang provinces. Binary logistic regression was used to test the association between perceptual bias and the utilization of four HCBS types: healthcare, family-substitute, disability care and personal assistance services. A two-stage Heckman model estimated the determinants of perceptual bias across information sources, transmission and acquisition, and then the associations of health status, family caregiving capacity and socioeconomic resources with utilization among older adults who perceived the service correctly. Perceptual bias was defined only within communities that supplied the relevant service, and all utilization models were estimated on those communities. Disability care was supplied in only six communities and used by 23 older adults; that service is therefore reported descriptively, and its second-stage selection model is not estimable. Standard errors were clustered at the community level for the three services with 24 or more clusters, and estimates are reported with 95% confidence intervals. Supply was redefined in two further ways, education was harmonised from the two provincial instruments and added, and recognition was graded where the item lists allowed, as robustness checks.                                                           Results                     Among older adults living in communities that supplied the service, perceptual bias was present in 32.0% for healthcare, 53.6% for family-substitute, 86.2% for disability care and 29.8% for personal assistance services. In logistic models, perceptual bias was associated with lower utilization of healthcare, family-substitute and personal assistance services, with odds ratios of 0.016 (95% CI 0.007–0.036), 0.005 (0.001–0.026) and 0.007 (0.003–0.016) respectively; the estimates were essentially unchanged when supply was defined more strictly or when four communities with inconsistent supply records were reclassified (0.017 and 0.019 for healthcare). The association was asymmetric: 97.3%, 98.9% and 98.4% of users of the three services were aware that the service existed, whereas only 72.3%, 41.6% and 72.4% of aware older adults used it. Disability care was recorded as supplied in six communities, in one of which all 21 residents were aware and all 21 had used it, against four aware residents and two users among the 160 residents of the remaining five communities. The formation of perceptual bias was associated with province, community type, familiarity with the community, distance to facilities, household income and pre-retirement occupation.                                                           Conclusions                     Non-recognition of a supplied service was common and was strongly associated with lower uptake of healthcare, family-substitute and personal assistance services in this cross-sectional sample. Because awareness and prior use were measured at the same time, and because almost all users were aware of the service they used, the direction of the association cannot be established, and the findings should not be read as evidence that raising awareness alone would raise utilization. Non-recognition was concentrated in particular communities rather than distributed evenly across individuals, which points to the visibility and reach of provision as well as to individual access to information. Longitudinal and intervention studies are needed to establish whether these associations are causal.                                                           Clinical trial number                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08772-1",
         "doi": "10.1186/s12877-026-08772-1",
         "url": "https://doi.org/10.1186/s12877-026-08772-1",
@@ -115168,6 +116133,243 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-09",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag276",
+        "doi": "10.1093/gerona/glag276",
+        "url": "https://doi.org/10.1093/gerona/glag276",
+        "title": "The effects of outdoor versus indoor aerobic exercise on executive functions in older adults with mild cognitive impairment: A proof-of-concept randomized controlled trial",
+        "authors": [
+          "Matt Noseworthy",
+          "Nathan Wei",
+          "Sofia Grant",
+          "Ryan S Falck",
+          "Jammy Zou",
+          "Ryan Stein",
+          "Eli Puterman",
+          "Todd C Handy",
+          "Jennifer C Davis",
+          "Teresa Liu-Ambrose"
+        ],
+        "abstract": "Abstract                                        BACKGROUND                     It is unknown whether the physical environment moderates the cognitive benefits of aerobic exercise. We compared the effect of aerobic exercise performed outdoors in nature (i.e., green exercise) versus indoors on executive functions among older adults with mild cognitive impairment (MCI).                                                           METHODS                     This was a two-arm, parallel, single-blinded, 12-week proof-of-concept randomized controlled trial. Seventy-two community-dwelling adults aged 65–80 years with MCI were randomized to either group-based outdoor forest walking (n = 35) or group-based indoor treadmill walking and stationary cycling (n = 37). The primary outcome was working memory. Secondary outcomes were set shifting, response inhibition, functional capacity, self-reported physical activity, and exercise enjoyment.                                                           RESULTS                     At 12 weeks, compared with the indoor group, the outdoor group did not improve working memory, but improved both set shifting (estimated mean difference in T-scores: 7.06; 95% CI: [1.77, 12.3]; p = 0.01) and response inhibition (estimated mean difference in T-scores: 4.25; 95% CI: [0.58, 7.93]; p = 0.02). Compared with the indoor group, participants of the outdoor program also increased self-reported physical activity (estimated mean difference: 30.3; 95% CI: [9.94, 50.7], p = 0.004) and reported higher exercise enjoyment (estimated mean difference: 1.30; 95% CI: [0.89, 1.72]; p &amp;lt; 0.001). Changes in functional capacity did not differ between groups (estimated mean difference: 18.8 m; 95% CI: -8.41, 46.0], p = 0.17).                                                           CONCLUSION                     Aerobic exercise performed outdoors in nature, compared with indoor aerobic exercise, may benefit specific executive functions among older adults with MCI. More research is needed to verify and extend these findings.                                                           CLINICAL TRIAL REGISTRATION                     The trial was registered with ClinicalTrials.gov (NCT05036304) on September 1, 2021.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-09",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-10",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag280",
+        "doi": "10.1093/gerona/glag280",
+        "url": "https://doi.org/10.1093/gerona/glag280",
+        "title": "Oral selfcare, oral hygiene, and treatment history in relation to cognitive decline and incident dementia risk: a 15-year longitudinal cohort study",
+        "authors": [
+          "Sam Asher",
+          "Alina Solomon",
+          "Ruth Stephen",
+          "Tiia Ngandu",
+          "Anna Liisa Suominen"
+        ],
+        "abstract": "Abstract                                        BACKGROUND                     Sub-optimal oral (self)care is linked to ageing-related outcomes but have not been investigated as potential indicators of dementia risk.                                                           METHODS                     Data from Finnish Health 2000 and Health 2011 surveys were used to assess oral health in relation to 11-year cognitive change (N = 2595-2976), and 15-year incident dementia risk (N = 3729-4440). Oral selfcare measures included use of a toothbrush, interdental-brush/floss, toothpicks, and fluoride-toothpaste. Last received oral health treatments included dental filling, root canal treatment (RCT), tooth extraction, tartar removal, and brushing instructions. Baseline and 11-year cognitive assessment included cognitive test battery, supplemented with incident dementia diagnosis until 2015 from national health registers. Analysis included linear and Cox proportional regression; accounted for relevant covariates, reverse causality bias, and competing risk.                                                           RESULTS                     Longitudinally, receiving-root canal treatment (β=-0.008:-0.016,-0.001) increased 11-year cognitive decline risk. Incident dementia risk was higher with dental plaque (HR-range=1.32-1.71) and infrequent fluoride-toothpaste-use (HR = 1.56:1.00-2.43), and lower with receiving-RCT (HR = 0.48:0.24-0.95). Competing risk adjustment attenuated associations for plaque and RCT, with lower dementia risk for never-using toothpick (HR = 0.51:0.28-0.92).                                                           CONCLUSIONS                     Oral health-related behaviors, either independently or as markers of underlying systemic health, behavioral or socioeconomic characteristics, may serve as potential indicators of incident dementia risk. Investigations into implications of oral health-related patterns e.g., in providing complementary information for cognitive impairment risk stratification, and into impact of oral health interventions in dementia risk reduction are warranted.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-09",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-10",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70882",
+        "doi": "10.1111/jgs.70882",
+        "url": "https://doi.org/10.1111/jgs.70882",
+        "title": "Opioid‐ and Stimulant‐Involved Overdose Mortality Among\n                    <scp>US</scp>\n                    Adults Aged 65 Years or Older, 2013–2024",
+        "authors": [
+          "Haris Hamsakutty",
+          "Muhammad Ali Tariq",
+          "Tayyaba Syed"
+        ],
+        "abstract": "ABSTRACT                                        Introduction                     Overdose mortality among older adults has increased in the United States, but opioid‐only surveillance may no longer capture the contemporary burden as stimulants and opioid–stimulant co‐involvement become increasingly prominent. We examined national trends and race‐sex disparities in opioid‐ and stimulant‐involved overdose mortality among US adults aged 65 years or older.                                                           Methods                     We conducted a population‐based study using CDC WONDER mortality data (2013–2024). Drug overdose deaths among adults aged ≥ 65 years were identified using ICD‐10 drug poisoning and multiple‐cause opioid and stimulant codes. Outcomes included annual deaths and age‐adjusted mortality rates per 100,000 for opioid‐, stimulant‐, opioid–stimulant co‐involved, and opioid‐ or stimulant‐involved deaths. Trends were estimated using Joinpoint regression; race‐sex analyses were restricted to 2018–2023.                                                           Results                                            From 2013 to 2024, 43,391 opioid‐ or stimulant‐involved overdose deaths occurred. Annual deaths rose from 1059 in 2013 to 7290 in 2023, then declined to 6829 in 2024; age‐adjusted mortality rates were 2.27, 11.29, and 10.32 per 100,000. Stimulant involvement increased from 20.7% to 62.7% of deaths, and opioid–stimulant co‐involvement from 5.2% to 26.4%. Adults aged 65–74 years accounted for most deaths. From 2018 to 2023, non‐Hispanic Black men had the largest absolute annual increase in opioid‐ or stimulant‐involved mortality (9.41 per 100,000 per year), exceeding non‐Hispanic White men by 7.84 per 100,000 per year (                       p                        &lt; 0.001), with similarly steeper increases in stimulant‐ and co‐involved mortality. Despite the 2024 decline, non‐Hispanic Black men remained the highest‐mortality subgroup across all categories.                                                                                Conclusion                     Overdose mortality among US adults aged 65 years or older shifted increasingly toward stimulant and opioid–stimulant involvement, despite attenuation in 2024. Findings support expanding overdose surveillance and prevention beyond opioid‐only frameworks, particularly for non‐Hispanic Black men.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-09",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-10",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70884",
+        "doi": "10.1111/jgs.70884",
+        "url": "https://doi.org/10.1111/jgs.70884",
+        "title": "The Chicken or the Egg: Untangling Bidirectionality in Polypharmacy and Frailty Studies to Inform Clinical Practice",
+        "authors": [
+          "Sirui Zhang",
+          "Michelle J. Berning",
+          "Kaleen N. Hayes"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-09",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-10",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70875",
+        "doi": "10.1111/jgs.70875",
+        "url": "https://doi.org/10.1111/jgs.70875",
+        "title": "Healthcare Utilization by Medicare Advantage Clients Following Participation in an Intergenerational Linkage Program",
+        "authors": [
+          "Summer Chavez",
+          "Tonghui Xu",
+          "Lulu Xu",
+          "LeChauncy Woodard",
+          "Winston Liaw",
+          "Omolola E. Adepoju"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-09",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-10",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70867",
+        "doi": "10.1111/jgs.70867",
+        "url": "https://doi.org/10.1111/jgs.70867",
+        "title": "Initial Experience of a Hospital‐Based Multidisciplinary Elder Abuse Consultation Service",
+        "authors": [
+          "Elizabeth M. Bloemen",
+          "Sarah Tietz",
+          "Sarah Cox",
+          "Joshua Bollan",
+          "Mahfuza Haque Mahi",
+          "Jason Hayes",
+          "Hillary D. Lum",
+          "Anthony E. Rosen",
+          "Daniel M. Lindberg"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Elder abuse is a common, but underdiagnosed geriatric syndrome impacting an estimated 10% of older adults each year. Hospital‐based clinicians can play a critical role in identifying abuse during an acute hospitalization, but few programs exist to help them do so.                                                           Methods                     The Vulnerable Elder Services, Protection, and Advocacy (VESPA) team is a hospital‐based elder abuse consultation team, modeled after the success of child protection teams. This team consists of a specialized geriatric social worker and geriatricians with additional training in elder abuse. The VESPA team is consulted by inpatient clinicians when there is concern for abuse, neglect, or exploitation. The core functions of VESPA include a comprehensive medical, psychosocial, and risk assessment to determine the level of concern for abuse and liaising with local law enforcement and adult protective services (APS) to coordinate care and services prior to hospital discharge. VESPA works with local adult protection and law enforcement to help coordinate care and services when the patient leaves the hospital.                                                           Results                     From January 2021–July 2025, VESPA was consulted 531 times. Patients were primarily female (65%), white (61%) with English as their primary language (90%). Over half (56%) had cognitive impairment either from a neurodegenerative process, a traumatic brain injury, or from an intellectual or developmental disability. The team had moderate or high concern for abuse in 67% of cases. The most common types of abuse seen were physical abuse and caregiver neglect. The team conducted over 100 multi‐disciplinary meetings with local APS and law enforcement agencies to coordinate response to abuse.                                                           Conclusions                     Hospital‐based elder abuse teams are a promising step forward for the field of elder abuse geriatrics. These teams increase the recognition of patients and families experiencing abuse and work to improve the healthcare response to this complex problem.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-09",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-10",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70879",
+        "doi": "10.1111/jgs.70879",
+        "url": "https://doi.org/10.1111/jgs.70879",
+        "title": "Hearing Loss Belongs in Multidomain Dementia Prevention Trials",
+        "authors": [
+          "Fereshteh Mehrabi",
+          "Natalie A. Phillips",
+          "M. Kathleen Pichora‐Fuller",
+          "Sofia Marinou",
+          "Alberto Osa Garcia",
+          "Paul Mick"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-09",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-10",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70886",
+        "doi": "10.1111/jgs.70886",
+        "url": "https://doi.org/10.1111/jgs.70886",
+        "title": "Comparisons of Three Methods of Measuring Dementia Care Quality: Findings From the D‐\n                    <scp>CARE</scp>\n                    Study",
+        "authors": [
+          "David B. Reuben",
+          "Erich J. Greene",
+          "David R. Lee",
+          "Jeff D. Williamson",
+          "Alan B. Stevens",
+          "Elena Volpi",
+          "Maya L. Lichtenstein",
+          "David Bass",
+          "Jenny Summapund",
+          "Thomas M. Gill",
+          "Katy Araujo",
+          "Peter Peduzzi",
+          "Rebecca Galloway",
+          "Yunshan Xu",
+          "Lee A. Jennings"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-09",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-10",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08792-x",
+        "doi": "10.1186/s12877-026-08792-x",
+        "url": "https://doi.org/10.1186/s12877-026-08792-x",
+        "title": "“I never thought I’d have to stand there and make that decision.” Integrating graphic medicine and qualitative research to identify decision-making areas for caregivers of people living with dementia",
+        "authors": [
+          "Seema King",
+          "Sam Hester",
+          "Gwenn Boryski",
+          "Daniel Gaetano",
+          "Maria J. Santana",
+          "Lorraine Venturato",
+          "Jasneet Parmar",
+          "Jayna Holroyd-Leduc",
+          "Jessica Simon"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-09",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-10",
         "fetched_from": "crossref"
       },
       {
@@ -115431,243 +116633,6 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-09",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1093/gerona/glag276",
-        "doi": "10.1093/gerona/glag276",
-        "url": "https://doi.org/10.1093/gerona/glag276",
-        "title": "The effects of outdoor versus indoor aerobic exercise on executive functions in older adults with mild cognitive impairment: A proof-of-concept randomized controlled trial",
-        "authors": [
-          "Matt Noseworthy",
-          "Nathan Wei",
-          "Sofia Grant",
-          "Ryan S Falck",
-          "Jammy Zou",
-          "Ryan Stein",
-          "Eli Puterman",
-          "Todd C Handy",
-          "Jennifer C Davis",
-          "Teresa Liu-Ambrose"
-        ],
-        "abstract": "Abstract                                        BACKGROUND                     It is unknown whether the physical environment moderates the cognitive benefits of aerobic exercise. We compared the effect of aerobic exercise performed outdoors in nature (i.e., green exercise) versus indoors on executive functions among older adults with mild cognitive impairment (MCI).                                                           METHODS                     This was a two-arm, parallel, single-blinded, 12-week proof-of-concept randomized controlled trial. Seventy-two community-dwelling adults aged 65–80 years with MCI were randomized to either group-based outdoor forest walking (n = 35) or group-based indoor treadmill walking and stationary cycling (n = 37). The primary outcome was working memory. Secondary outcomes were set shifting, response inhibition, functional capacity, self-reported physical activity, and exercise enjoyment.                                                           RESULTS                     At 12 weeks, compared with the indoor group, the outdoor group did not improve working memory, but improved both set shifting (estimated mean difference in T-scores: 7.06; 95% CI: [1.77, 12.3]; p = 0.01) and response inhibition (estimated mean difference in T-scores: 4.25; 95% CI: [0.58, 7.93]; p = 0.02). Compared with the indoor group, participants of the outdoor program also increased self-reported physical activity (estimated mean difference: 30.3; 95% CI: [9.94, 50.7], p = 0.004) and reported higher exercise enjoyment (estimated mean difference: 1.30; 95% CI: [0.89, 1.72]; p &amp;lt; 0.001). Changes in functional capacity did not differ between groups (estimated mean difference: 18.8 m; 95% CI: -8.41, 46.0], p = 0.17).                                                           CONCLUSION                     Aerobic exercise performed outdoors in nature, compared with indoor aerobic exercise, may benefit specific executive functions among older adults with MCI. More research is needed to verify and extend these findings.                                                           CLINICAL TRIAL REGISTRATION                     The trial was registered with ClinicalTrials.gov (NCT05036304) on September 1, 2021.",
-        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
-        "issn": "1079-5006",
-        "date": "2026-12-09",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "elderCare"
-        ],
-        "firstSeen": "2026-12-10",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1093/gerona/glag280",
-        "doi": "10.1093/gerona/glag280",
-        "url": "https://doi.org/10.1093/gerona/glag280",
-        "title": "Oral selfcare, oral hygiene, and treatment history in relation to cognitive decline and incident dementia risk: a 15-year longitudinal cohort study",
-        "authors": [
-          "Sam Asher",
-          "Alina Solomon",
-          "Ruth Stephen",
-          "Tiia Ngandu",
-          "Anna Liisa Suominen"
-        ],
-        "abstract": "Abstract                                        BACKGROUND                     Sub-optimal oral (self)care is linked to ageing-related outcomes but have not been investigated as potential indicators of dementia risk.                                                           METHODS                     Data from Finnish Health 2000 and Health 2011 surveys were used to assess oral health in relation to 11-year cognitive change (N = 2595-2976), and 15-year incident dementia risk (N = 3729-4440). Oral selfcare measures included use of a toothbrush, interdental-brush/floss, toothpicks, and fluoride-toothpaste. Last received oral health treatments included dental filling, root canal treatment (RCT), tooth extraction, tartar removal, and brushing instructions. Baseline and 11-year cognitive assessment included cognitive test battery, supplemented with incident dementia diagnosis until 2015 from national health registers. Analysis included linear and Cox proportional regression; accounted for relevant covariates, reverse causality bias, and competing risk.                                                           RESULTS                     Longitudinally, receiving-root canal treatment (β=-0.008:-0.016,-0.001) increased 11-year cognitive decline risk. Incident dementia risk was higher with dental plaque (HR-range=1.32-1.71) and infrequent fluoride-toothpaste-use (HR = 1.56:1.00-2.43), and lower with receiving-RCT (HR = 0.48:0.24-0.95). Competing risk adjustment attenuated associations for plaque and RCT, with lower dementia risk for never-using toothpick (HR = 0.51:0.28-0.92).                                                           CONCLUSIONS                     Oral health-related behaviors, either independently or as markers of underlying systemic health, behavioral or socioeconomic characteristics, may serve as potential indicators of incident dementia risk. Investigations into implications of oral health-related patterns e.g., in providing complementary information for cognitive impairment risk stratification, and into impact of oral health interventions in dementia risk reduction are warranted.",
-        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
-        "issn": "1079-5006",
-        "date": "2026-12-09",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "elderCare"
-        ],
-        "firstSeen": "2026-12-10",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1111/jgs.70882",
-        "doi": "10.1111/jgs.70882",
-        "url": "https://doi.org/10.1111/jgs.70882",
-        "title": "Opioid‐ and Stimulant‐Involved Overdose Mortality Among\n                    <scp>US</scp>\n                    Adults Aged 65 Years or Older, 2013–2024",
-        "authors": [
-          "Haris Hamsakutty",
-          "Muhammad Ali Tariq",
-          "Tayyaba Syed"
-        ],
-        "abstract": "ABSTRACT                                        Introduction                     Overdose mortality among older adults has increased in the United States, but opioid‐only surveillance may no longer capture the contemporary burden as stimulants and opioid–stimulant co‐involvement become increasingly prominent. We examined national trends and race‐sex disparities in opioid‐ and stimulant‐involved overdose mortality among US adults aged 65 years or older.                                                           Methods                     We conducted a population‐based study using CDC WONDER mortality data (2013–2024). Drug overdose deaths among adults aged ≥ 65 years were identified using ICD‐10 drug poisoning and multiple‐cause opioid and stimulant codes. Outcomes included annual deaths and age‐adjusted mortality rates per 100,000 for opioid‐, stimulant‐, opioid–stimulant co‐involved, and opioid‐ or stimulant‐involved deaths. Trends were estimated using Joinpoint regression; race‐sex analyses were restricted to 2018–2023.                                                           Results                                            From 2013 to 2024, 43,391 opioid‐ or stimulant‐involved overdose deaths occurred. Annual deaths rose from 1059 in 2013 to 7290 in 2023, then declined to 6829 in 2024; age‐adjusted mortality rates were 2.27, 11.29, and 10.32 per 100,000. Stimulant involvement increased from 20.7% to 62.7% of deaths, and opioid–stimulant co‐involvement from 5.2% to 26.4%. Adults aged 65–74 years accounted for most deaths. From 2018 to 2023, non‐Hispanic Black men had the largest absolute annual increase in opioid‐ or stimulant‐involved mortality (9.41 per 100,000 per year), exceeding non‐Hispanic White men by 7.84 per 100,000 per year (                       p                        &lt; 0.001), with similarly steeper increases in stimulant‐ and co‐involved mortality. Despite the 2024 decline, non‐Hispanic Black men remained the highest‐mortality subgroup across all categories.                                                                                Conclusion                     Overdose mortality among US adults aged 65 years or older shifted increasingly toward stimulant and opioid–stimulant involvement, despite attenuation in 2024. Findings support expanding overdose surveillance and prevention beyond opioid‐only frameworks, particularly for non‐Hispanic Black men.",
-        "source": "Journal of the American Geriatrics Society",
-        "issn": "0002-8614",
-        "date": "2026-12-09",
-        "subjects": [],
-        "domains": [
-          "elderCare",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-10",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1111/jgs.70884",
-        "doi": "10.1111/jgs.70884",
-        "url": "https://doi.org/10.1111/jgs.70884",
-        "title": "The Chicken or the Egg: Untangling Bidirectionality in Polypharmacy and Frailty Studies to Inform Clinical Practice",
-        "authors": [
-          "Sirui Zhang",
-          "Michelle J. Berning",
-          "Kaleen N. Hayes"
-        ],
-        "abstract": "",
-        "source": "Journal of the American Geriatrics Society",
-        "issn": "0002-8614",
-        "date": "2026-12-09",
-        "subjects": [],
-        "domains": [
-          "elderCare",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-10",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1111/jgs.70875",
-        "doi": "10.1111/jgs.70875",
-        "url": "https://doi.org/10.1111/jgs.70875",
-        "title": "Healthcare Utilization by Medicare Advantage Clients Following Participation in an Intergenerational Linkage Program",
-        "authors": [
-          "Summer Chavez",
-          "Tonghui Xu",
-          "Lulu Xu",
-          "LeChauncy Woodard",
-          "Winston Liaw",
-          "Omolola E. Adepoju"
-        ],
-        "abstract": "",
-        "source": "Journal of the American Geriatrics Society",
-        "issn": "0002-8614",
-        "date": "2026-12-09",
-        "subjects": [],
-        "domains": [
-          "elderCare",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-10",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1111/jgs.70867",
-        "doi": "10.1111/jgs.70867",
-        "url": "https://doi.org/10.1111/jgs.70867",
-        "title": "Initial Experience of a Hospital‐Based Multidisciplinary Elder Abuse Consultation Service",
-        "authors": [
-          "Elizabeth M. Bloemen",
-          "Sarah Tietz",
-          "Sarah Cox",
-          "Joshua Bollan",
-          "Mahfuza Haque Mahi",
-          "Jason Hayes",
-          "Hillary D. Lum",
-          "Anthony E. Rosen",
-          "Daniel M. Lindberg"
-        ],
-        "abstract": "ABSTRACT                                        Background                     Elder abuse is a common, but underdiagnosed geriatric syndrome impacting an estimated 10% of older adults each year. Hospital‐based clinicians can play a critical role in identifying abuse during an acute hospitalization, but few programs exist to help them do so.                                                           Methods                     The Vulnerable Elder Services, Protection, and Advocacy (VESPA) team is a hospital‐based elder abuse consultation team, modeled after the success of child protection teams. This team consists of a specialized geriatric social worker and geriatricians with additional training in elder abuse. The VESPA team is consulted by inpatient clinicians when there is concern for abuse, neglect, or exploitation. The core functions of VESPA include a comprehensive medical, psychosocial, and risk assessment to determine the level of concern for abuse and liaising with local law enforcement and adult protective services (APS) to coordinate care and services prior to hospital discharge. VESPA works with local adult protection and law enforcement to help coordinate care and services when the patient leaves the hospital.                                                           Results                     From January 2021–July 2025, VESPA was consulted 531 times. Patients were primarily female (65%), white (61%) with English as their primary language (90%). Over half (56%) had cognitive impairment either from a neurodegenerative process, a traumatic brain injury, or from an intellectual or developmental disability. The team had moderate or high concern for abuse in 67% of cases. The most common types of abuse seen were physical abuse and caregiver neglect. The team conducted over 100 multi‐disciplinary meetings with local APS and law enforcement agencies to coordinate response to abuse.                                                           Conclusions                     Hospital‐based elder abuse teams are a promising step forward for the field of elder abuse geriatrics. These teams increase the recognition of patients and families experiencing abuse and work to improve the healthcare response to this complex problem.",
-        "source": "Journal of the American Geriatrics Society",
-        "issn": "0002-8614",
-        "date": "2026-12-09",
-        "subjects": [],
-        "domains": [
-          "elderCare",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-10",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1111/jgs.70879",
-        "doi": "10.1111/jgs.70879",
-        "url": "https://doi.org/10.1111/jgs.70879",
-        "title": "Hearing Loss Belongs in Multidomain Dementia Prevention Trials",
-        "authors": [
-          "Fereshteh Mehrabi",
-          "Natalie A. Phillips",
-          "M. Kathleen Pichora‐Fuller",
-          "Sofia Marinou",
-          "Alberto Osa Garcia",
-          "Paul Mick"
-        ],
-        "abstract": "",
-        "source": "Journal of the American Geriatrics Society",
-        "issn": "0002-8614",
-        "date": "2026-12-09",
-        "subjects": [],
-        "domains": [
-          "elderCare",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-10",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1111/jgs.70886",
-        "doi": "10.1111/jgs.70886",
-        "url": "https://doi.org/10.1111/jgs.70886",
-        "title": "Comparisons of Three Methods of Measuring Dementia Care Quality: Findings From the D‐\n                    <scp>CARE</scp>\n                    Study",
-        "authors": [
-          "David B. Reuben",
-          "Erich J. Greene",
-          "David R. Lee",
-          "Jeff D. Williamson",
-          "Alan B. Stevens",
-          "Elena Volpi",
-          "Maya L. Lichtenstein",
-          "David Bass",
-          "Jenny Summapund",
-          "Thomas M. Gill",
-          "Katy Araujo",
-          "Peter Peduzzi",
-          "Rebecca Galloway",
-          "Yunshan Xu",
-          "Lee A. Jennings"
-        ],
-        "abstract": "",
-        "source": "Journal of the American Geriatrics Society",
-        "issn": "0002-8614",
-        "date": "2026-12-09",
-        "subjects": [],
-        "domains": [
-          "elderCare",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-10",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1186/s12877-026-08792-x",
-        "doi": "10.1186/s12877-026-08792-x",
-        "url": "https://doi.org/10.1186/s12877-026-08792-x",
-        "title": "“I never thought I’d have to stand there and make that decision.” Integrating graphic medicine and qualitative research to identify decision-making areas for caregivers of people living with dementia",
-        "authors": [
-          "Seema King",
-          "Sam Hester",
-          "Gwenn Boryski",
-          "Daniel Gaetano",
-          "Maria J. Santana",
-          "Lorraine Venturato",
-          "Jasneet Parmar",
-          "Jayna Holroyd-Leduc",
-          "Jessica Simon"
-        ],
-        "abstract": "",
-        "source": "BMC Geriatrics",
-        "issn": "1471-2318",
-        "date": "2026-12-09",
-        "subjects": [],
-        "domains": [
-          "elderCare",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-10",
         "fetched_from": "crossref"
       },
       {
@@ -211398,10 +212363,10 @@
     ]
   },
   "totals": {
-    "socialSecurity": 1658,
-    "elderCare": 1380,
-    "healthReform": 2014,
-    "agingHealth": 3079,
+    "socialSecurity": 1659,
+    "elderCare": 1388,
+    "healthReform": 2034,
+    "agingHealth": 3089,
     "socialWork": 729
   },
   "feeds_ok": 41
