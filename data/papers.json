@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "fetched": "2026-12-11T16:44:51+00:00",
+  "date": "2026-12-12",
+  "fetched": "2026-12-12T15:46:44+00:00",
   "domains": {
     "socialSecurity": [
       {
@@ -26203,6 +26203,52 @@
     ],
     "elderCare": [
       {
+        "id": "doi:10.1186/s12877-026-08848-y",
+        "doi": "10.1186/s12877-026-08848-y",
+        "url": "https://doi.org/10.1186/s12877-026-08848-y",
+        "title": "Profiles and associated factors of health-related quality of life in Chinese rural older adults : a latent profile analysis",
+        "authors": [
+          "Qing Wu",
+          "Lie Wang",
+          "Yaocheng Yuan",
+          "Bingnan Du",
+          "Xiaoxi Wang",
+          "Li Liu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08842-4",
+        "doi": "10.1186/s12877-026-08842-4",
+        "url": "https://doi.org/10.1186/s12877-026-08842-4",
+        "title": "Comparison of alternative EWGSOP2-based diagnostic algorithms for sarcopenia in hospitalized older adults: effects on prevalence, diagnostic agreement, patient classification, and clinical performance",
+        "authors": [
+          "Justyna Rentflejsz",
+          "Zyta Beata Wojszel"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08781-0",
         "doi": "10.1186/s12877-026-08781-0",
         "url": "https://doi.org/10.1186/s12877-026-08781-0",
@@ -26346,6 +26392,236 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/geront/gnag274",
+        "doi": "10.1093/geront/gnag274",
+        "url": "https://doi.org/10.1093/geront/gnag274",
+        "title": "Navigating the NIA LINKAGE enclave: lessons learned from accessing linked Medicare and cohort study data for aging research",
+        "authors": [
+          "Marcela D Blinka",
+          "Xiaowen Chen",
+          "Adam P Spira",
+          "Jennifer S Albrecht",
+          "Halima Amjad",
+          "Alden L Gross",
+          "Emerson M Wickwire",
+          "Atul Malhotra",
+          "Vishaldeep Kaur Sekhon",
+          "Chien-Yu Tseng",
+          "Chunyu Liu",
+          "Kening Jiang",
+          "Marc Kaizi-Lutu",
+          "Ginger Chang",
+          "Christopher N Kaufmann"
+        ],
+        "abstract": "Abstract                   In 2021, NIA launched the LINKAGE Enclave to provide researchers with secure, no-cost access to CMS claims linked to NIA-funded cohort studies, replacing a system that required institution-specific data storage and security infrastructure. Although LINKAGE removes prior infrastructure barriers, the institutional, regulatory, and procedural requirements for access remain undocumented. This paper describes the LINKAGE access process and identifies generalizable strategies for multi-institutional teams seeking to obtain and sustain access. The sequential steps required for LINKAGE access are outlined, including institutional IRB approval, parent-study data use agreements, and the NIA data use agreement, drawing on our experience obtaining access across three institutions for an R01-funded study linking HRS and NHATS data with CMS claims to examine obstructive sleep apnea and cognitive decline. From this experience, seven transferable strategies for navigating multi-institutional data access were identified: (1) engage stakeholders early, beginning at the grant-writing stage; (2) designate a single point person to coordinate applications and communications; (3) build substantial time buffers into timelines; (4) map institution-specific regulatory requirements before beginning; (5) treat annual renewal as an ongoing requirement, not a one-time milestone; (6) establish structured, multi-level communication among team members and institutional stakeholders; and (7) build flexibility into plans to accommodate evolving procedures. These strategies offer a transferable framework for teams planning to use LINKAGE or similar federally managed data access systems and may help shorten approval timelines that delayed our project by nearly 18 months.",
+        "source": "The Gerontologist",
+        "issn": "0016-9013",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/geront/gnag272",
+        "doi": "10.1093/geront/gnag272",
+        "url": "https://doi.org/10.1093/geront/gnag272",
+        "title": "Negotiating the Third Age: Family as Constraint or Cornerstone in China",
+        "authors": [
+          "Liu Xin",
+          "Chris Gilleard",
+          "Paul Higgs"
+        ],
+        "abstract": "Abstract                   This paper examines how family relations influence the realization of the third age in contemporary China. Established accounts associate third-age autonomy with withdrawal from paid work, reduced family responsibilities and greater opportunities for consumption and self-realization. Drawing on the third age as a cultural field, the paper argues that autonomy in China is relational, negotiated within continuing family obligations and intergenerational support. On the one hand, grandchild care and financial support for adult children may limit the time and resources available for personal pursuits. Beyond these constraints, the recognition older adults gain through continuing roles as parents, grandparents and family contributors may sustain their identity, belonging and ontological security amid rapid social change. On the other hand, family relations provide emotional, digital, material and practical support for participation in third-age lifestyles. The scope and outcomes of these negotiations vary by gender, socioeconomic position, urban–rural location and the intensity of family responsibilities. Third-age autonomy can therefore be realized within interdependent family relations that both constrain personal pursuits and support their realization. This perspective offers insights into other societies where family relations still play a central role in organizing later life.",
+        "source": "The Gerontologist",
+        "issn": "0016-9013",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/geront/gnag273",
+        "doi": "10.1093/geront/gnag273",
+        "url": "https://doi.org/10.1093/geront/gnag273",
+        "title": "Community Context Shapes Implementation and Sustainment of Dementia Care Coordination: A Framework Analysis",
+        "authors": [
+          "Michael J Lepore",
+          "Katherine Gordon",
+          "Yoon Chung Kim",
+          "Lirisha Tuladhar",
+          "Heather L Menne"
+        ],
+        "abstract": "Abstract                                        Background and Objectives                     People living alone with dementia are numerous, heterogeneous, and often underserved. Care coordination programs can address their clinical and social needs, but such programs are often dependent on temporary grant funding. Guided by the Consolidated Framework for Implementation Research (CFIR), this study examined how the community context (i.e., outer setting) influences the delivery of care coordination services for people living alone with dementia and service sustainment after grant funding ends.                                                           Research Design and Methods                     Document review of 73 federal grant reports was conducted to select grants that delivered care coordination services for people with dementia who live alone, and semi-structured interviews were conducted with leaders from 13 grants. Framework analysis of the interviews was guided by CFIR. After open coding, interview content coded as outer setting was examined in depth, and themes were generated describing the outer setting’s relevance to providing and sustaining care coordination services for people living alone with dementia.                                                           Results                     Grantee partnerships with other organizations in the community played several key functions. A variety of community characteristics shaped care coordination approaches. Grantees described navigating a variety of barriers to delivering and sustaining care coordination for people with dementia who live alone, often adapting implementation approaches to community-specific needs. Policy and financing environments shaped delivery and sustainment of care coordination for people living alone with dementia.                                                           Discussion and Implications                     Sustainment of care coordination for people living alone with dementia depends on community context factors, including partnerships, outreach capacity, culturally responsive engagement, and alignment with financing.",
+        "source": "The Gerontologist",
+        "issn": "0016-9013",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag281",
+        "doi": "10.1093/gerona/glag281",
+        "url": "https://doi.org/10.1093/gerona/glag281",
+        "title": "Physical function and all-cause and cause-specific mortality among middle-aged and older adults: A Longitudinal Study of an INDEPTH Community in Rural South Africa (HAALSI)",
+        "authors": [
+          "Belinda J Njiro",
+          "Daniel Ohene-Kwofie",
+          "Tobias Chirwa",
+          "Carren Ginsburg",
+          "Kathleen Kahn",
+          "Lisa Berkman",
+          "Thomas Gaziano",
+          "Stephen Tollman",
+          "Francesc Xavier Gómez-Olivé",
+          "Chodziwadziwa Whiteson Kabudula"
+        ],
+        "abstract": "Abstract                                        Background                     Physical function (PF) indicators, including physical activity (PA), walk-pace, and grip strength, are widely used to assess healthy aging and predict mortality in high-income countries. However, little is known about their utility in low and middle-income country settings. We examined the associations between PF indicators and all-cause and cause-specific mortality among adults in rural South Africa.                                                           Methods                     We analysed data from 5059 adults aged ≥40 years enrolled in the HAALSI cohort and followed from 2014/2015 to 2021. Self-reported PA was assessed using the Global Physical Activity Questionnaire and classified into WHO-recommended metabolic equivalent (MET) categories. Walking pace and grip strength were measured using standard digital tools. Associations between PF indicators and mortality were estimated using Cox-Proportional Hazards and Fine and Gray competing-risk models.                                                           Results                     Participants had a mean age of 61.7 years, and 53.6% were female. At baseline, 26% were physically inactive; the median walk-pace and grip strength were 0.63 m/s and 26.40 Kg, respectively. During follow-up, 22.1% (n = 1116) died. Moderate (HR:0.72; 95%CI:0.58-0.89) and vigorous (HR:0.63; 95%CI:0.55-0.72) PA, strongest grip strength (HR:0.56; 95%CI:0.46-0.68), and brisk walking pace (HR:0.66; 95%CI:0.54-0.80) were associated with lower all-cause mortality. These indicators were also associated with lower mortality from cardiovascular diseases, cancers, HIV/TB, other infectious diseases, metabolic conditions, and other non-communicable diseases.                                                           Conclusions                     Poor PF was common and strongly associated with mortality. PF assessment may provide a simple, low-cost approach for identifying high-risk individuals, supporting the need for integrating PF assessment and PA promotion in routine care for aging populations in rural African settings.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag282",
+        "doi": "10.1093/gerona/glag282",
+        "url": "https://doi.org/10.1093/gerona/glag282",
+        "title": "Room-Specific Indoor Heat Exposure and Heat-Health Outcomes in Older Adults: A Within-Person Analysis",
+        "authors": [
+          "Eric T C Lai",
+          "Wui Ling Chu",
+          "Pinjing Su",
+          "Regina Lo",
+          "Michelle Kwan",
+          "Jean Woo"
+        ],
+        "abstract": "Abstract                                        Background                     Older adults spend substantial time at home, yet heat exposure is often inferred from outdoor weather data. We examined whether room-specific indoor temperature was associated with heat-health outcomes in older adults and whether these associations differed across subjective and physiological outcomes.                                                           Methods                     We analyzed repeated home-visit data from 1,122 community-dwelling older adults in a cohort nested within an RCT. Indoor temperature was measured in the living area and sleeping area. Primary outcomes were symptom count and poor self-rated health (SRH); secondary outcomes were systolic blood pressure (SBP), diastolic blood pressure (DBP), pulse, and log-transformed rate pressure product (RPP). Hybrid repeated-measures models separated within-person temperature deviations from between-person average exposure. Sensitivity analyses used fixed-effects models and humidity-sensitive metrics.                                                           Results                     Hotter-than-usual living-area temperature was associated with lower SBP (estimate = -0.635, 95% CI -1.088 to -0.182) and lower DBP (estimate = -0.324, 95% CI -0.592 to -0.056). Hotter-than-usual sleeping-area temperature was associated with poor SRH (estimate = 0.113, 95% CI 0.007 to 0.220) and lower SBP (estimate = -0.539, 95% CI -0.942 to -0.136), and showed the strongest symptom-related signal (estimate = 0.037, 95% CI -0.005 to 0.078). We found no robust overall evidence of effect modification by frailty, living alone, or housing vulnerability. Physiological findings were broadly supported in sensitivity analyses.                                                           Conclusions                     Indoor heat in later life appears room-specific and outcome-specific. These findings support targeted home-based heat adaptation and indoor monitoring for older adults.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag283",
+        "doi": "10.1093/gerona/glag283",
+        "url": "https://doi.org/10.1093/gerona/glag283",
+        "title": "Polygenic Risk, Multidomain Aging Trajectories, and Longevity among U.S. Older Adults",
+        "authors": [
+          "Siting Chen",
+          "Alicia Feryn",
+          "Jack Wiedrick",
+          "Adam Burns",
+          "Jessica Faul",
+          "Jodi Lapidus",
+          "Ana R Quiñones"
+        ],
+        "abstract": "Abstract                                        Background                     How multidomain aging trajectories and longevity potential are shaped by polygenic risk remains poorly understood. Our study characterized genetic risks associated with multidomain aging trajectories and their relationships with achieving longevity.                                                           Methods                     Using data from 10925 adults aged 65 and older in the Health and Retirement Study (1998–2022), we applied group-based trajectory modeling to identify joint trajectories of multiple domains of aging: somatic multimorbidity burden, functional status, cognitive performance, and depressive symptoms. We examined associations of polygenic longevity score (PLS) and polygenic scores (PGSs) for various phenotypes with trajectory group membership and longevity (defined as survival to age 90 years or older). We also estimated direct and indirect associations between PLS and longevity in relation to multidomain aging trajectory groups.                                                           Results                     Four multidomain aging trajectories were characterized: Minimal Impairment with Low Multimorbidity, Minimal Impairment with High Multimorbidity, Multidomain Impairment with Intermediate Multimorbidity, and Multidomain Impairment with High Multimorbidity. Higher PLS was associated with greater likelihood of belonging to the Minimal Impairment with Low Multimorbidity trajectory group and with longevity. Polygenic risk scores for multiple phenotypes were also associated with trajectory group membership and longevity. The majority of the PLS–longevity association was represented by the direct association.                                                           Conclusions                     Genetic propensity for longevity was associated with more favorable multidomain aging trajectories and longevity. These findings highlight genetic contributions and multidomain aging patterns as important correlates of longevity and warrant further investigation of the mechanisms underlying healthy aging.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08845-1",
+        "doi": "10.1186/s12877-026-08845-1",
+        "url": "https://doi.org/10.1186/s12877-026-08845-1",
+        "title": "Informal learning about chronic diseases among older adults: a qualitative study of symptom recognition, disease causation, and self-management",
+        "authors": [
+          "Selma Coban"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08846-0",
+        "doi": "10.1186/s12877-026-08846-0",
+        "url": "https://doi.org/10.1186/s12877-026-08846-0",
+        "title": "Digital competency, technology attitudes, and technology-use experiences among older adults: an explanatory sequential mixed-methods study in a clinical sample in Türkiye",
+        "authors": [
+          "Betülay Kiliç",
+          "Tuğba Yardimci Gürel",
+          "İlknur Palaz",
+          "Gizem Erdoğan",
+          "Fatma İlknur Çinar"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08815-7",
+        "doi": "10.1186/s12877-026-08815-7",
+        "url": "https://doi.org/10.1186/s12877-026-08815-7",
+        "title": "Inflammatory and physiological reserve-related markers are associated with mortality in older adults with central pulmonary embolism: a multidomain analysis",
+        "authors": [
+          "Caner Çınar",
+          "Zeynep Mercancı",
+          "Nazlı Sıla Susmaz",
+          "Derya Kocakaya",
+          "Şehnaz Olgun Yıldızeli",
+          "Cansu Yıldız",
+          "Sait Karakurt"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
         "fetched_from": "crossref"
       },
       {
@@ -61251,6 +61527,263 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1056/nejmicm2607939",
+        "doi": "10.1056/nejmicm2607939",
+        "url": "https://doi.org/10.1056/nejmicm2607939",
+        "title": "Metoclopramide-Induced Parkinsonism",
+        "authors": [
+          "Anthony Khoo"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmp2607683",
+        "doi": "10.1056/nejmp2607683",
+        "url": "https://doi.org/10.1056/nejmp2607683",
+        "title": "What Attention Denies",
+        "authors": [
+          "Mark Earnest"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmp2608888",
+        "doi": "10.1056/nejmp2608888",
+        "url": "https://doi.org/10.1056/nejmp2608888",
+        "title": "Accelerating Early-Phase Clinical Trials — Lessons from Australia for U.S. Regulatory Reform",
+        "authors": [
+          "Edward R. Scheffer Cliff",
+          "Michael J. Dickinson",
+          "Luciana L. Borio",
+          "Aaron S. Kesselheim"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmp2612437",
+        "doi": "10.1056/nejmp2612437",
+        "url": "https://doi.org/10.1056/nejmp2612437",
+        "title": "MASLD at a Crossroads — Rethinking the Boundaries of Specialty Care",
+        "authors": [
+          "Gyorgy Baffy",
+          "Jonathan A. Dranoff"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmp2613982",
+        "doi": "10.1056/nejmp2613982",
+        "url": "https://doi.org/10.1056/nejmp2613982",
+        "title": "Medicaid Work Requirements — A Catch-22 for Patients with Cancer",
+        "authors": [
+          "Patricia Mae G. Santos",
+          "Benjamin D. Sommers"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmoa2610754",
+        "doi": "10.1056/nejmoa2610754",
+        "url": "https://doi.org/10.1056/nejmoa2610754",
+        "title": "Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma",
+        "authors": [
+          "Stephen D. Smith",
+          "Constantine S. Tam",
+          "Huiqiang Huang",
+          "Preetesh Jain",
+          "Steven Le Gouill",
+          "Marco Ladetto",
+          "Tycel Phillips",
+          "Stephen Opat",
+          "Carlo Visco",
+          "Michal Taszner",
+          "Koji Izutsu",
+          "Ron D. Jachimowicz",
+          "Maria Gomes da Silva",
+          "Juan-Manuel Sancho",
+          "Wojciech Jurczak",
+          "Keshu Zhou",
+          "Tadeusz Robak",
+          "Eva Gonzalez-Barca",
+          "Pier Luigi Zinzani",
+          "Fontanet Bijou",
+          "Pil Kim",
+          "Alan Wu",
+          "Roman P. Korolkiewicz",
+          "Christina To",
+          "Jamie Hirata",
+          "Martin Dreyling",
+          "Michael Wang"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1007/s40273-026-01694-1",
+        "doi": "10.1007/s40273-026-01694-1",
+        "url": "https://doi.org/10.1007/s40273-026-01694-1",
+        "title": "Incorporating Productivity into Burden of Disease Measures: A Methods Paper",
+        "authors": [
+          "Yeji Baek",
+          "Melanie Lloyd",
+          "Zanfina Ademi"
+        ],
+        "abstract": "",
+        "source": "PharmacoEconomics",
+        "issn": "1170-7690",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1007/s40273-026-01693-2",
+        "doi": "10.1007/s40273-026-01693-2",
+        "url": "https://doi.org/10.1007/s40273-026-01693-2",
+        "title": "An Economic Evaluation Alongside a Randomised Trial Evaluating Nasal Sprays and Behavioural Intervention Approaches to Reduce Respiratory Infections in Primary Care",
+        "authors": [
+          "Marcia Takahashi",
+          "Tracey H. Sach",
+          "James Raftery",
+          "Jane Vennik",
+          "Kate Rumsby",
+          "Beth Stuart",
+          "Taeko Becque",
+          "Michael Moore",
+          "Nick Francis",
+          "Alastair D. Hay",
+          "Theo Verheij",
+          "Katherine Bradbury",
+          "Kate Greenwell",
+          "Laura Dennison",
+          "Sian Holt",
+          "James Denison-Day",
+          "Ben Ainsworth",
+          "Tammy Thomas",
+          "Christopher Butler",
+          "Samantha Richards-Hall",
+          "Deb Smith",
+          "Hazel Patel",
+          "Samantha Williams",
+          "Jane Barnett",
+          "Karen Middleton",
+          "Sascha Miller",
+          "Sophie Johnson",
+          "Jacqui Nuttall",
+          "Fran Webley",
+          "Lucy Yardley",
+          "Adam W. A. Geraghty",
+          "Paul Little"
+        ],
+        "abstract": "",
+        "source": "PharmacoEconomics",
+        "issn": "1170-7690",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1007/s40273-026-01701-5",
+        "doi": "10.1007/s40273-026-01701-5",
+        "url": "https://doi.org/10.1007/s40273-026-01701-5",
+        "title": "Comment on: Caring for and Caring about in Economic Evaluation: Modelling the Family and Caregiving Effects",
+        "authors": [
+          "George Bungey",
+          "Walter Morris"
+        ],
+        "abstract": "",
+        "source": "PharmacoEconomics",
+        "issn": "1170-7690",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1007/s40273-026-01700-6",
+        "doi": "10.1007/s40273-026-01700-6",
+        "url": "https://doi.org/10.1007/s40273-026-01700-6",
+        "title": "Reply to: Comment on: Caring for and Caring About in Economic Evaluation: Modelling the Family and Caregiving Effects",
+        "authors": [
+          "Becky Pennington",
+          "Sarah Davis",
+          "Holly Cranmer"
+        ],
+        "abstract": "",
+        "source": "PharmacoEconomics",
+        "issn": "1170-7690",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1001/jama.2026.28066",
         "doi": "10.1001/jama.2026.28066",
         "url": "https://doi.org/10.1001/jama.2026.28066",
@@ -61521,6 +62054,179 @@
         "domains": [
           "agingHealth",
           "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24065",
+        "doi": "10.1001/jama.2026.24065",
+        "url": "https://doi.org/10.1001/jama.2026.24065",
+        "title": "P-tau217 May Predict Future Cognitive Decline Risk",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24063",
+        "doi": "10.1001/jama.2026.24063",
+        "url": "https://doi.org/10.1001/jama.2026.24063",
+        "title": "Chronic Hand Eczema Affects Nearly 1 in 10 US Adults",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24067",
+        "doi": "10.1001/jama.2026.24067",
+        "url": "https://doi.org/10.1001/jama.2026.24067",
+        "title": "Surveillance Mammography May Not Reduce Advanced Second Cancers in Older Women",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.22545",
+        "doi": "10.1001/jama.2026.22545",
+        "url": "https://doi.org/10.1001/jama.2026.22545",
+        "title": "Research of the Year 2026",
+        "authors": [
+          "Jennifer Abbasi",
+          "Samantha Anderer",
+          "Rita Rubin",
+          "Kate Schweitzer"
+        ],
+        "abstract": "This Medical News article is an editor’s choice selection of the most noteworthy research articles published in                     JAMA                     over the past year.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24064",
+        "doi": "10.1001/jama.2026.24064",
+        "url": "https://doi.org/10.1001/jama.2026.24064",
+        "title": "WHO Issues First Guidelines for Type 1 Diabetes in Adults",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24066",
+        "doi": "10.1001/jama.2026.24066",
+        "url": "https://doi.org/10.1001/jama.2026.24066",
+        "title": "Sodium Intake Declined in US Children and Adults",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24062",
+        "doi": "10.1001/jama.2026.24062",
+        "url": "https://doi.org/10.1001/jama.2026.24062",
+        "title": "FDA Grants Accelerated Approval to Squamous Cell Carcinoma Treatment",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.20878",
+        "doi": "10.1001/jama.2026.20878",
+        "url": "https://doi.org/10.1001/jama.2026.20878",
+        "title": "JAMA Editors' Summary Podcast",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70148",
+        "doi": "10.1111/1468-0009.70148",
+        "url": "https://doi.org/10.1111/1468-0009.70148",
+        "title": "Supporting the Workforce to Address Population Health",
+        "authors": [
+          "BIANCA K. FROGNER"
+        ],
+        "abstract": "Policy Points                                                                                                                                         The population health workforce needs ongoing attention to define, track, and assess their effectiveness.                                                                                         Recent threats and actual cuts to state and federal programs along with changes in social policies may negatively impact the supply of the population health workforce.                                                                                                                                                                                        Context                     Improving population health requires a broad workforce able to address the social, economic, environmental, and policy factors that shape health.                                                           Methods                     Synthesis of existing research, workforce data, policy initiatives, and recent federal and state actions to describe the population health workforce, its support needs, and emerging challenges.                                                           Findings                     The population health workforce when broadly defined includes public health and health care professionals, community health workers, doulas, social workers, and workers in sectors such as housing, transportation, and child care. Evidence about workforce size, roles, and effectiveness remains fragmented, and links between workforce characteristics and health outcomes are limited. These workforces lack clarity in roles and career pathways, and face similar challenges such as low pay and lack of incentives to work across sectors. Policy initiatives and investments have expanded some roles and training opportunities, while funding reductions, educational costs, and immigration‐related barriers are threats to the population health workforce capacity.                                                           Conclusions                     Supporting the workforce to address population health requires better data, clarity in roles and career advancement opportunities, and sustained support for cross‐sector collaboration and community engagement. Policies that stabilize funding and address workers’ financial and social needs are also important to maintaining a capable workforce to improve population health.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-10",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
         ],
         "firstSeen": "2026-12-11",
         "fetched_from": "crossref"
@@ -62076,26 +62782,6 @@
         "subjects": [],
         "domains": [
           "healthReform"
-        ],
-        "firstSeen": "2026-12-11",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1111/1468-0009.70148",
-        "doi": "10.1111/1468-0009.70148",
-        "url": "https://doi.org/10.1111/1468-0009.70148",
-        "title": "Supporting the Workforce to Address Population Health",
-        "authors": [
-          "BIANCA K. FROGNER"
-        ],
-        "abstract": "Policy Points                                                                                                                                         The population health workforce needs ongoing attention to define, track, and assess their effectiveness.                                                                                         Recent threats and actual cuts to state and federal programs along with changes in social policies may negatively impact the supply of the population health workforce.                                                                                                                                                                                        Context                     Improving population health requires a broad workforce able to address the social, economic, environmental, and policy factors that shape health.                                                           Methods                     Synthesis of existing research, workforce data, policy initiatives, and recent federal and state actions to describe the population health workforce, its support needs, and emerging challenges.                                                           Findings                     The population health workforce when broadly defined includes public health and health care professionals, community health workers, doulas, social workers, and workers in sectors such as housing, transportation, and child care. Evidence about workforce size, roles, and effectiveness remains fragmented, and links between workforce characteristics and health outcomes are limited. These workforces lack clarity in roles and career pathways, and face similar challenges such as low pay and lack of incentives to work across sectors. Policy initiatives and investments have expanded some roles and training opportunities, while funding reductions, educational costs, and immigration‐related barriers are threats to the population health workforce capacity.                                                           Conclusions                     Supporting the workforce to address population health requires better data, clarity in roles and career advancement opportunities, and sustained support for cross‐sector collaboration and community engagement. Policies that stabilize funding and address workers’ financial and social needs are also important to maintaining a capable workforce to improve population health.",
-        "source": "The Milbank Quarterly",
-        "issn": "0887-378X",
-        "date": "2026-12-10",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "socialSecurity"
         ],
         "firstSeen": "2026-12-11",
         "fetched_from": "crossref"
@@ -115604,6 +116290,52 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1186/s12877-026-08848-y",
+        "doi": "10.1186/s12877-026-08848-y",
+        "url": "https://doi.org/10.1186/s12877-026-08848-y",
+        "title": "Profiles and associated factors of health-related quality of life in Chinese rural older adults : a latent profile analysis",
+        "authors": [
+          "Qing Wu",
+          "Lie Wang",
+          "Yaocheng Yuan",
+          "Bingnan Du",
+          "Xiaoxi Wang",
+          "Li Liu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08842-4",
+        "doi": "10.1186/s12877-026-08842-4",
+        "url": "https://doi.org/10.1186/s12877-026-08842-4",
+        "title": "Comparison of alternative EWGSOP2-based diagnostic algorithms for sarcopenia in hospitalized older adults: effects on prevalence, diagnostic agreement, patient classification, and clinical performance",
+        "authors": [
+          "Justyna Rentflejsz",
+          "Zyta Beata Wojszel"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08781-0",
         "doi": "10.1186/s12877-026-08781-0",
         "url": "https://doi.org/10.1186/s12877-026-08781-0",
@@ -115797,6 +116529,236 @@
           "healthReform"
         ],
         "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/geront/gnag274",
+        "doi": "10.1093/geront/gnag274",
+        "url": "https://doi.org/10.1093/geront/gnag274",
+        "title": "Navigating the NIA LINKAGE enclave: lessons learned from accessing linked Medicare and cohort study data for aging research",
+        "authors": [
+          "Marcela D Blinka",
+          "Xiaowen Chen",
+          "Adam P Spira",
+          "Jennifer S Albrecht",
+          "Halima Amjad",
+          "Alden L Gross",
+          "Emerson M Wickwire",
+          "Atul Malhotra",
+          "Vishaldeep Kaur Sekhon",
+          "Chien-Yu Tseng",
+          "Chunyu Liu",
+          "Kening Jiang",
+          "Marc Kaizi-Lutu",
+          "Ginger Chang",
+          "Christopher N Kaufmann"
+        ],
+        "abstract": "Abstract                   In 2021, NIA launched the LINKAGE Enclave to provide researchers with secure, no-cost access to CMS claims linked to NIA-funded cohort studies, replacing a system that required institution-specific data storage and security infrastructure. Although LINKAGE removes prior infrastructure barriers, the institutional, regulatory, and procedural requirements for access remain undocumented. This paper describes the LINKAGE access process and identifies generalizable strategies for multi-institutional teams seeking to obtain and sustain access. The sequential steps required for LINKAGE access are outlined, including institutional IRB approval, parent-study data use agreements, and the NIA data use agreement, drawing on our experience obtaining access across three institutions for an R01-funded study linking HRS and NHATS data with CMS claims to examine obstructive sleep apnea and cognitive decline. From this experience, seven transferable strategies for navigating multi-institutional data access were identified: (1) engage stakeholders early, beginning at the grant-writing stage; (2) designate a single point person to coordinate applications and communications; (3) build substantial time buffers into timelines; (4) map institution-specific regulatory requirements before beginning; (5) treat annual renewal as an ongoing requirement, not a one-time milestone; (6) establish structured, multi-level communication among team members and institutional stakeholders; and (7) build flexibility into plans to accommodate evolving procedures. These strategies offer a transferable framework for teams planning to use LINKAGE or similar federally managed data access systems and may help shorten approval timelines that delayed our project by nearly 18 months.",
+        "source": "The Gerontologist",
+        "issn": "0016-9013",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/geront/gnag272",
+        "doi": "10.1093/geront/gnag272",
+        "url": "https://doi.org/10.1093/geront/gnag272",
+        "title": "Negotiating the Third Age: Family as Constraint or Cornerstone in China",
+        "authors": [
+          "Liu Xin",
+          "Chris Gilleard",
+          "Paul Higgs"
+        ],
+        "abstract": "Abstract                   This paper examines how family relations influence the realization of the third age in contemporary China. Established accounts associate third-age autonomy with withdrawal from paid work, reduced family responsibilities and greater opportunities for consumption and self-realization. Drawing on the third age as a cultural field, the paper argues that autonomy in China is relational, negotiated within continuing family obligations and intergenerational support. On the one hand, grandchild care and financial support for adult children may limit the time and resources available for personal pursuits. Beyond these constraints, the recognition older adults gain through continuing roles as parents, grandparents and family contributors may sustain their identity, belonging and ontological security amid rapid social change. On the other hand, family relations provide emotional, digital, material and practical support for participation in third-age lifestyles. The scope and outcomes of these negotiations vary by gender, socioeconomic position, urban–rural location and the intensity of family responsibilities. Third-age autonomy can therefore be realized within interdependent family relations that both constrain personal pursuits and support their realization. This perspective offers insights into other societies where family relations still play a central role in organizing later life.",
+        "source": "The Gerontologist",
+        "issn": "0016-9013",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/geront/gnag273",
+        "doi": "10.1093/geront/gnag273",
+        "url": "https://doi.org/10.1093/geront/gnag273",
+        "title": "Community Context Shapes Implementation and Sustainment of Dementia Care Coordination: A Framework Analysis",
+        "authors": [
+          "Michael J Lepore",
+          "Katherine Gordon",
+          "Yoon Chung Kim",
+          "Lirisha Tuladhar",
+          "Heather L Menne"
+        ],
+        "abstract": "Abstract                                        Background and Objectives                     People living alone with dementia are numerous, heterogeneous, and often underserved. Care coordination programs can address their clinical and social needs, but such programs are often dependent on temporary grant funding. Guided by the Consolidated Framework for Implementation Research (CFIR), this study examined how the community context (i.e., outer setting) influences the delivery of care coordination services for people living alone with dementia and service sustainment after grant funding ends.                                                           Research Design and Methods                     Document review of 73 federal grant reports was conducted to select grants that delivered care coordination services for people with dementia who live alone, and semi-structured interviews were conducted with leaders from 13 grants. Framework analysis of the interviews was guided by CFIR. After open coding, interview content coded as outer setting was examined in depth, and themes were generated describing the outer setting’s relevance to providing and sustaining care coordination services for people living alone with dementia.                                                           Results                     Grantee partnerships with other organizations in the community played several key functions. A variety of community characteristics shaped care coordination approaches. Grantees described navigating a variety of barriers to delivering and sustaining care coordination for people with dementia who live alone, often adapting implementation approaches to community-specific needs. Policy and financing environments shaped delivery and sustainment of care coordination for people living alone with dementia.                                                           Discussion and Implications                     Sustainment of care coordination for people living alone with dementia depends on community context factors, including partnerships, outreach capacity, culturally responsive engagement, and alignment with financing.",
+        "source": "The Gerontologist",
+        "issn": "0016-9013",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag281",
+        "doi": "10.1093/gerona/glag281",
+        "url": "https://doi.org/10.1093/gerona/glag281",
+        "title": "Physical function and all-cause and cause-specific mortality among middle-aged and older adults: A Longitudinal Study of an INDEPTH Community in Rural South Africa (HAALSI)",
+        "authors": [
+          "Belinda J Njiro",
+          "Daniel Ohene-Kwofie",
+          "Tobias Chirwa",
+          "Carren Ginsburg",
+          "Kathleen Kahn",
+          "Lisa Berkman",
+          "Thomas Gaziano",
+          "Stephen Tollman",
+          "Francesc Xavier Gómez-Olivé",
+          "Chodziwadziwa Whiteson Kabudula"
+        ],
+        "abstract": "Abstract                                        Background                     Physical function (PF) indicators, including physical activity (PA), walk-pace, and grip strength, are widely used to assess healthy aging and predict mortality in high-income countries. However, little is known about their utility in low and middle-income country settings. We examined the associations between PF indicators and all-cause and cause-specific mortality among adults in rural South Africa.                                                           Methods                     We analysed data from 5059 adults aged ≥40 years enrolled in the HAALSI cohort and followed from 2014/2015 to 2021. Self-reported PA was assessed using the Global Physical Activity Questionnaire and classified into WHO-recommended metabolic equivalent (MET) categories. Walking pace and grip strength were measured using standard digital tools. Associations between PF indicators and mortality were estimated using Cox-Proportional Hazards and Fine and Gray competing-risk models.                                                           Results                     Participants had a mean age of 61.7 years, and 53.6% were female. At baseline, 26% were physically inactive; the median walk-pace and grip strength were 0.63 m/s and 26.40 Kg, respectively. During follow-up, 22.1% (n = 1116) died. Moderate (HR:0.72; 95%CI:0.58-0.89) and vigorous (HR:0.63; 95%CI:0.55-0.72) PA, strongest grip strength (HR:0.56; 95%CI:0.46-0.68), and brisk walking pace (HR:0.66; 95%CI:0.54-0.80) were associated with lower all-cause mortality. These indicators were also associated with lower mortality from cardiovascular diseases, cancers, HIV/TB, other infectious diseases, metabolic conditions, and other non-communicable diseases.                                                           Conclusions                     Poor PF was common and strongly associated with mortality. PF assessment may provide a simple, low-cost approach for identifying high-risk individuals, supporting the need for integrating PF assessment and PA promotion in routine care for aging populations in rural African settings.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag282",
+        "doi": "10.1093/gerona/glag282",
+        "url": "https://doi.org/10.1093/gerona/glag282",
+        "title": "Room-Specific Indoor Heat Exposure and Heat-Health Outcomes in Older Adults: A Within-Person Analysis",
+        "authors": [
+          "Eric T C Lai",
+          "Wui Ling Chu",
+          "Pinjing Su",
+          "Regina Lo",
+          "Michelle Kwan",
+          "Jean Woo"
+        ],
+        "abstract": "Abstract                                        Background                     Older adults spend substantial time at home, yet heat exposure is often inferred from outdoor weather data. We examined whether room-specific indoor temperature was associated with heat-health outcomes in older adults and whether these associations differed across subjective and physiological outcomes.                                                           Methods                     We analyzed repeated home-visit data from 1,122 community-dwelling older adults in a cohort nested within an RCT. Indoor temperature was measured in the living area and sleeping area. Primary outcomes were symptom count and poor self-rated health (SRH); secondary outcomes were systolic blood pressure (SBP), diastolic blood pressure (DBP), pulse, and log-transformed rate pressure product (RPP). Hybrid repeated-measures models separated within-person temperature deviations from between-person average exposure. Sensitivity analyses used fixed-effects models and humidity-sensitive metrics.                                                           Results                     Hotter-than-usual living-area temperature was associated with lower SBP (estimate = -0.635, 95% CI -1.088 to -0.182) and lower DBP (estimate = -0.324, 95% CI -0.592 to -0.056). Hotter-than-usual sleeping-area temperature was associated with poor SRH (estimate = 0.113, 95% CI 0.007 to 0.220) and lower SBP (estimate = -0.539, 95% CI -0.942 to -0.136), and showed the strongest symptom-related signal (estimate = 0.037, 95% CI -0.005 to 0.078). We found no robust overall evidence of effect modification by frailty, living alone, or housing vulnerability. Physiological findings were broadly supported in sensitivity analyses.                                                           Conclusions                     Indoor heat in later life appears room-specific and outcome-specific. These findings support targeted home-based heat adaptation and indoor monitoring for older adults.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag283",
+        "doi": "10.1093/gerona/glag283",
+        "url": "https://doi.org/10.1093/gerona/glag283",
+        "title": "Polygenic Risk, Multidomain Aging Trajectories, and Longevity among U.S. Older Adults",
+        "authors": [
+          "Siting Chen",
+          "Alicia Feryn",
+          "Jack Wiedrick",
+          "Adam Burns",
+          "Jessica Faul",
+          "Jodi Lapidus",
+          "Ana R Quiñones"
+        ],
+        "abstract": "Abstract                                        Background                     How multidomain aging trajectories and longevity potential are shaped by polygenic risk remains poorly understood. Our study characterized genetic risks associated with multidomain aging trajectories and their relationships with achieving longevity.                                                           Methods                     Using data from 10925 adults aged 65 and older in the Health and Retirement Study (1998–2022), we applied group-based trajectory modeling to identify joint trajectories of multiple domains of aging: somatic multimorbidity burden, functional status, cognitive performance, and depressive symptoms. We examined associations of polygenic longevity score (PLS) and polygenic scores (PGSs) for various phenotypes with trajectory group membership and longevity (defined as survival to age 90 years or older). We also estimated direct and indirect associations between PLS and longevity in relation to multidomain aging trajectory groups.                                                           Results                     Four multidomain aging trajectories were characterized: Minimal Impairment with Low Multimorbidity, Minimal Impairment with High Multimorbidity, Multidomain Impairment with Intermediate Multimorbidity, and Multidomain Impairment with High Multimorbidity. Higher PLS was associated with greater likelihood of belonging to the Minimal Impairment with Low Multimorbidity trajectory group and with longevity. Polygenic risk scores for multiple phenotypes were also associated with trajectory group membership and longevity. The majority of the PLS–longevity association was represented by the direct association.                                                           Conclusions                     Genetic propensity for longevity was associated with more favorable multidomain aging trajectories and longevity. These findings highlight genetic contributions and multidomain aging patterns as important correlates of longevity and warrant further investigation of the mechanisms underlying healthy aging.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08845-1",
+        "doi": "10.1186/s12877-026-08845-1",
+        "url": "https://doi.org/10.1186/s12877-026-08845-1",
+        "title": "Informal learning about chronic diseases among older adults: a qualitative study of symptom recognition, disease causation, and self-management",
+        "authors": [
+          "Selma Coban"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08846-0",
+        "doi": "10.1186/s12877-026-08846-0",
+        "url": "https://doi.org/10.1186/s12877-026-08846-0",
+        "title": "Digital competency, technology attitudes, and technology-use experiences among older adults: an explanatory sequential mixed-methods study in a clinical sample in Türkiye",
+        "authors": [
+          "Betülay Kiliç",
+          "Tuğba Yardimci Gürel",
+          "İlknur Palaz",
+          "Gizem Erdoğan",
+          "Fatma İlknur Çinar"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08815-7",
+        "doi": "10.1186/s12877-026-08815-7",
+        "url": "https://doi.org/10.1186/s12877-026-08815-7",
+        "title": "Inflammatory and physiological reserve-related markers are associated with mortality in older adults with central pulmonary embolism: a multidomain analysis",
+        "authors": [
+          "Caner Çınar",
+          "Zeynep Mercancı",
+          "Nazlı Sıla Susmaz",
+          "Derya Kocakaya",
+          "Şehnaz Olgun Yıldızeli",
+          "Cansu Yıldız",
+          "Sait Karakurt"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-12",
         "fetched_from": "crossref"
       },
       {
@@ -195527,6 +196489,27 @@
     ],
     "socialWork": [
       {
+        "id": "doi:10.1093/bjsw/bcag317",
+        "doi": "10.1093/bjsw/bcag317",
+        "url": "https://doi.org/10.1093/bjsw/bcag317",
+        "title": "The alternating dynamics of oppression: Rethinking anti-oppressive social work through a relational lens",
+        "authors": [
+          "Guy Feldman",
+          "Tamar Shwartz-Ziv",
+          "Dassi Postan-Aizik"
+        ],
+        "abstract": "Abstract                   In recent decades, social work has embraced anti-oppressive practice (AOP), which critiques systemic privilege and power imbalance while striving to combat them at multiple levels. A vast literature has explored how various forms of oppression affect differently positioned groups and how social workers can intervene. However, much of the literature relies on a binary understanding of AOP, positioning groups as either subordinated or oppressive. This view often overlooks how, in certain contexts, marginalized groups may enact oppressive practices toward dominant groups. Drawing on fluid understandings of oppression, this article foregrounds the notion of alternating dynamics of oppression to illuminate how patterns of domination and harm between unequally positioned groups can shift cyclically, without negating enduring structures of oppression. These dynamics reflect the intergroup dimension of oppression, where interactions between groups involve mutual engagement in oppressive conduct that may reinforce structural inequalities rather than dismantle them. Drawing on this framework, we outline three interconnected implications for social work practice: bearing witness to mutual suffering, challenging hegemonic narratives of oppression, and building bridges between groups. By engaging the bidirectional nature of oppression, we advance a more analytically and politically robust discussion of AOP amid growing global conflict and division.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1007/s10896-026-01201-2",
         "doi": "10.1007/s10896-026-01201-2",
         "url": "https://doi.org/10.1007/s10896-026-01201-2",
@@ -212364,10 +213347,10 @@
   },
   "totals": {
     "socialSecurity": 1659,
-    "elderCare": 1388,
-    "healthReform": 2034,
-    "agingHealth": 3089,
-    "socialWork": 729
+    "elderCare": 1399,
+    "healthReform": 2052,
+    "agingHealth": 3100,
+    "socialWork": 730
   },
   "feeds_ok": 41
 }
