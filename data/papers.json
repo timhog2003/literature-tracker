@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "fetched": "2026-12-12T15:46:44+00:00",
+  "date": "2026-12-13",
+  "fetched": "2026-12-13T14:41:59+00:00",
   "domains": {
     "socialSecurity": [
       {
@@ -26249,6 +26249,32 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1186/s12877-026-08762-3",
+        "doi": "10.1186/s12877-026-08762-3",
+        "url": "https://doi.org/10.1186/s12877-026-08762-3",
+        "title": "Caregiving burden, frailty, and depressive symptoms among older family caregivers of disabled older adults in China: A cross-sectional analysis",
+        "authors": [
+          "Wanchen Qu",
+          "Xinyu Li",
+          "Jiale Fang",
+          "Qiyuan Xia",
+          "Jinlong Liu",
+          "Qinqin Liu",
+          "Wei Zhang"
+        ],
+        "abstract": "Abstract                                        Background                     Older adults increasingly provide care for disabled older family members, exposing them to concurrent caregiving burden, frailty, and depressive symptoms. This study examined the association between caregiving burden and depressive symptoms among older family caregivers of disabled older adults in China and tested whether caregiver frailty modified this association.                                                           Methods                     We conducted a cross-sectional study using data from a family caregiving survey conducted in community and household settings in Shanghai, China, from June to August 2026. Primary family caregivers were recruited by convenience sampling and independently completed an electronic questionnaire accessed via QR code. Of 1,124 valid caregiver-care recipient dyads, 739 caregivers aged 60 years or older were included. Caregiving burden, frailty, and depressive symptoms were assessed using the 12-item Chinese version of the Zarit Burden Interview, the FRAIL scale, and the nine-item Patient Health Questionnaire. Hierarchical multiple linear regression sequentially entered covariates, caregiving burden, frailty, and their interaction term. Simple slope analyses and a sensitivity analysis were conducted.                                                           Results                                            Severe caregiving burden was reported by 43.7% of caregivers, 51.8% were frail, and 79.7% screened positive for depressive symptoms. Caregiving burden (                       r                        = 0.291) and frailty (                       r                        = 0.502) were positively correlated with depressive symptoms (both                       p                        &lt; 0.001). After adjustment for covariates, burden (β = 1.541, 95% confidence interval 1.091 to 1.991) and frailty (β = 2.966, 95% confidence interval 2.494 to 3.437) were independently associated with depressive symptoms (both                       p                        &lt; 0.001). Frailty explained a larger variance increment than caregiving burden. The burden × frailty interaction was negative and statistically significant (β = -0.528, 95% confidence interval − 0.959 to -0.098,                       p                        = 0.016); simple slopes declined from low (β = 2.070) to high frailty (β = 1.013; all                       p                        &lt; 0.001). The eight-item sensitivity analysis confirmed the interaction (β = -0.435,                       p                        = 0.028).                                                                                Conclusions                     Among old-for-old caregivers, caregiving burden and frailty were independently associated with depressive symptoms, and frailty attenuated the burden–depression association. Given the cross-sectional design, this moderation requires longitudinal confirmation. These findings support future evaluation of frailty-stratified caregiver support strategies, but differential intervention benefits across frailty groups remain untested.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-13",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08781-0",
         "doi": "10.1186/s12877-026-08781-0",
         "url": "https://doi.org/10.1186/s12877-026-08781-0",
@@ -26622,6 +26648,85 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70874",
+        "doi": "10.1111/jgs.70874",
+        "url": "https://doi.org/10.1111/jgs.70874",
+        "title": "Correction to “Pharmacologic Modulation of Circadian Rhythms for Delirium Prevention: An Age‐Stratified Systematic Review and Meta‐Analysis”",
+        "authors": [],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-13",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70893",
+        "doi": "10.1111/jgs.70893",
+        "url": "https://doi.org/10.1111/jgs.70893",
+        "title": "Nephrotic Syndrome in the Guise of Multicomplexity: Case Report",
+        "authors": [
+          "Sahebi Saiyed",
+          "Elena Cabb"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-13",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70895",
+        "doi": "10.1111/jgs.70895",
+        "url": "https://doi.org/10.1111/jgs.70895",
+        "title": "From Documenting the\n                    <scp>4Ms</scp>\n                    to Preserving What Matters in Hospital Care",
+        "authors": [
+          "Hiroyuki Umegaki"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-13",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70881",
+        "doi": "10.1111/jgs.70881",
+        "url": "https://doi.org/10.1111/jgs.70881",
+        "title": "It's Time to Lead on\n                    <scp>AI</scp>",
+        "authors": [
+          "Michael R. Wasserman"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-13",
         "fetched_from": "crossref"
       },
       {
@@ -61527,6 +61632,79 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1056/nejmoa2612594",
+        "doi": "10.1056/nejmoa2612594",
+        "url": "https://doi.org/10.1056/nejmoa2612594",
+        "title": "Ivosidenib and Intensive Chemotherapy in\n                    <i>IDH1</i>\n                    -Mutant Acute Myeloid Leukemia",
+        "authors": [
+          "Bas J. Wouters",
+          "Hartmut Döhner",
+          "Patrycja L. Gradowska",
+          "Christian Récher",
+          "Paula Marlton",
+          "Pierre Peterlin",
+          "Walter Fiedler",
+          "Arnaud Pigneux",
+          "Marjolein Donker",
+          "Jean-Baptiste Micol",
+          "Martin Carré",
+          "Marie-Anne Hospital",
+          "Andrea Lenartova",
+          "Thomas Pabst",
+          "Geerte L. van Sluis",
+          "Anne Banos",
+          "Hervé Dombret",
+          "Laimonas Griškevičius",
+          "Jean-Valere Malfuson",
+          "Cécile Pautas",
+          "Jörg Westermann",
+          "Amine Belhabri",
+          "Maarten F. Corsten",
+          "Jürgen Krauter",
+          "Anna van Rhenen",
+          "Céline Berthon",
+          "Anke Delie",
+          "Ulrich Germing",
+          "Jörg P. Halter",
+          "Maël Heiblig",
+          "Emilie Lemasle",
+          "Markus G. Manz",
+          "Enrico Schalk",
+          "Marcus M. Schittenhelm",
+          "Jorge Sierra",
+          "Pascal Turlure",
+          "Andreas Voß",
+          "Jordi Esteve",
+          "Catherine M. Flynn",
+          "Gunnar Juliusson",
+          "Mika Kontro",
+          "Andrew H. Wei",
+          "Johan Maertens",
+          "Martin Höglund",
+          "Arnold Ganser",
+          "Marc H.G.P. Raaijmakers",
+          "H. Berna Beverloo",
+          "Jacqueline Cloos",
+          "Michaela Feuring",
+          "Michael Heuser",
+          "Peter J.M. Valk",
+          "Gerwin Huls",
+          "Gert J. Ossenkoppele",
+          "Bob Löwenberg",
+          "Konstanze Döhner"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-13",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-13",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1056/nejmicm2607939",
         "doi": "10.1056/nejmicm2607939",
         "url": "https://doi.org/10.1056/nejmicm2607939",
@@ -61781,6 +61959,134 @@
           "healthReform"
         ],
         "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmoa2606549",
+        "doi": "10.1056/nejmoa2606549",
+        "url": "https://doi.org/10.1056/nejmoa2606549",
+        "title": "Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease",
+        "authors": [
+          "Mark T. Gladwin",
+          "Maria M. Brooks",
+          "Sally Campbell-Lee",
+          "Marnie Bertolet",
+          "Enrico M. Novelli",
+          "Flordeliza Villanueva",
+          "Brandon M. Herbert",
+          "Morgan McLemore",
+          "Fuad El Rassi",
+          "Ross M. Fasano",
+          "Luiz Amorim",
+          "Allison A. King",
+          "Dehbia Menouche",
+          "Jeffrey Glassberg",
+          "Charles Jonassaint",
+          "Suzanne Arinsburg",
+          "Alesia Kaplan",
+          "Modupe Idowu",
+          "Yu Bai",
+          "Suzanne R. Thibodeaux",
+          "Wally R. Smith",
+          "Susan Roseff",
+          "Jane Little",
+          "Matthew S. Karafin",
+          "Marilyn J. Telen",
+          "Santosh Saraf",
+          "Julia Z. Xu",
+          "Robert W. Hagar",
+          "Padmaja Veeramreddy",
+          "Payal Desai",
+          "Susan Weiss",
+          "Sophie Lanzkron",
+          "Evan M. Bloch",
+          "Patricia Shi",
+          "Ronald Walsh",
+          "Monika Paroder",
+          "Elizabeth S. Klings",
+          "Reggie R. Thomasson",
+          "Laura De Castro",
+          "Maureen Mburu",
+          "Nancy Petro",
+          "Julie Kanter",
+          "Jose Lima",
+          "Jennie Y. Law",
+          "Magali J. Fontaine",
+          "Scott Scrape",
+          "Samuel O. Anim",
+          "Robert W. Maitta",
+          "Darla Liles",
+          "Owais Bhatti",
+          "Shannon Kelly",
+          "Mariette Asare",
+          "Joseph E. Kiss",
+          "Brenda J. Grossman",
+          "Marisa B. Marques",
+          "Ellen Friedman",
+          "Lydia H. Pecker",
+          "Alicia Colvin",
+          "Nydia Chien",
+          "Jude Jonassaint",
+          "Laurent Savale",
+          "Pablo Bartolucci",
+          "Victor R Gordeuk",
+          "Darrell J Triulzi"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-13",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmoa2610130",
+        "doi": "10.1056/nejmoa2610130",
+        "url": "https://doi.org/10.1056/nejmoa2610130",
+        "title": "Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma",
+        "authors": [
+          "Ciara L. Freeman",
+          "Krina Patel",
+          "Gurbakhash Kaur",
+          "Larry D. Anderson",
+          "Richard T. Maziarz",
+          "Andrzej Jakubowiak",
+          "Cindy Varga",
+          "Noa Biran",
+          "Douglas Sborov",
+          "Natalie Callander",
+          "Carolina Schinke",
+          "Adam S. Sperling",
+          "Abhinav Deol",
+          "Mehmet Kocoglu",
+          "Abraham S. Kanate",
+          "Tara Gregory",
+          "Melhem Solh",
+          "Kamalika Banerjee",
+          "Christine Lui",
+          "Priyanka Nair-Gupta",
+          "Ana Kostic",
+          "Alejandro Urgelles",
+          "Enrique Granados",
+          "Krishna Rana",
+          "Christopher Heery",
+          "Carolyn C. Jackson",
+          "Binod Dhakal",
+          "Matthew J. Frigault"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-13",
         "fetched_from": "crossref"
       },
       {
@@ -116336,6 +116642,32 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1186/s12877-026-08762-3",
+        "doi": "10.1186/s12877-026-08762-3",
+        "url": "https://doi.org/10.1186/s12877-026-08762-3",
+        "title": "Caregiving burden, frailty, and depressive symptoms among older family caregivers of disabled older adults in China: A cross-sectional analysis",
+        "authors": [
+          "Wanchen Qu",
+          "Xinyu Li",
+          "Jiale Fang",
+          "Qiyuan Xia",
+          "Jinlong Liu",
+          "Qinqin Liu",
+          "Wei Zhang"
+        ],
+        "abstract": "Abstract                                        Background                     Older adults increasingly provide care for disabled older family members, exposing them to concurrent caregiving burden, frailty, and depressive symptoms. This study examined the association between caregiving burden and depressive symptoms among older family caregivers of disabled older adults in China and tested whether caregiver frailty modified this association.                                                           Methods                     We conducted a cross-sectional study using data from a family caregiving survey conducted in community and household settings in Shanghai, China, from June to August 2026. Primary family caregivers were recruited by convenience sampling and independently completed an electronic questionnaire accessed via QR code. Of 1,124 valid caregiver-care recipient dyads, 739 caregivers aged 60 years or older were included. Caregiving burden, frailty, and depressive symptoms were assessed using the 12-item Chinese version of the Zarit Burden Interview, the FRAIL scale, and the nine-item Patient Health Questionnaire. Hierarchical multiple linear regression sequentially entered covariates, caregiving burden, frailty, and their interaction term. Simple slope analyses and a sensitivity analysis were conducted.                                                           Results                                            Severe caregiving burden was reported by 43.7% of caregivers, 51.8% were frail, and 79.7% screened positive for depressive symptoms. Caregiving burden (                       r                        = 0.291) and frailty (                       r                        = 0.502) were positively correlated with depressive symptoms (both                       p                        &lt; 0.001). After adjustment for covariates, burden (β = 1.541, 95% confidence interval 1.091 to 1.991) and frailty (β = 2.966, 95% confidence interval 2.494 to 3.437) were independently associated with depressive symptoms (both                       p                        &lt; 0.001). Frailty explained a larger variance increment than caregiving burden. The burden × frailty interaction was negative and statistically significant (β = -0.528, 95% confidence interval − 0.959 to -0.098,                       p                        = 0.016); simple slopes declined from low (β = 2.070) to high frailty (β = 1.013; all                       p                        &lt; 0.001). The eight-item sensitivity analysis confirmed the interaction (β = -0.435,                       p                        = 0.028).                                                                                Conclusions                     Among old-for-old caregivers, caregiving burden and frailty were independently associated with depressive symptoms, and frailty attenuated the burden–depression association. Given the cross-sectional design, this moderation requires longitudinal confirmation. These findings support future evaluation of frailty-stratified caregiver support strategies, but differential intervention benefits across frailty groups remain untested.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-12",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-13",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08781-0",
         "doi": "10.1186/s12877-026-08781-0",
         "url": "https://doi.org/10.1186/s12877-026-08781-0",
@@ -116477,56 +116809,6 @@
         "domains": [
           "elderCare",
           "agingHealth"
-        ],
-        "firstSeen": "2026-12-11",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1093/aje/kwag319",
-        "doi": "10.1093/aje/kwag319",
-        "url": "https://doi.org/10.1093/aje/kwag319",
-        "title": "Chronic Loneliness from Adolescence to Young Adulthood and Prescriptions for Physical Health-Related Medications: A Population-Based Cohort Study",
-        "authors": [
-          "Libor Potočár",
-          "Hedvig Nordeng",
-          "Tomáš Formánek",
-          "Tilmann von Soest"
-        ],
-        "abstract": "Abstract                   Most evidence linking loneliness to poor physical health relies on single assessments of loneliness in older adults. Using linked Norwegian population-based cohort and national prescription registry data (n = 2,602), we applied marginal structural modelling to examine the effects of chronic loneliness on prescriptions for physical health-related medications. Chronic loneliness was defined as one standard deviation above the mean across three occasions from adolescence to young adulthood. Outcomes included use of antibiotics and analgesics, as well as medications for chronic conditions, comprising metabolic, cardiovascular, gastrointestinal, and autoimmune conditions, and migraine, recorded over a 10-year follow-up. We found no effects of chronic loneliness on antibiotic or analgesic use (mean differences ranging from -5.59, 95% confidence interval -20.19–9.00 to 1.32, -6.24–8.88) or on prescriptions for chronic health conditions (hazard ratios ranging from 0.80, 0.37–1.73 to 1.54, 0.78–3.06). In contrast, a positive control analysis revealed a detrimental effect on antidepressant use (1.81, 1.28–2.56), supporting the robustness of our analytical approach. Overall, we found no evidence that chronic loneliness causally increases prescriptions for physical health conditions in young adulthood. Loneliness may thus serve as a correlate rather than a driver of physical health during this early life stage.",
-        "source": "American Journal Of Epidemiology",
-        "issn": "0002-9262",
-        "date": "2026-12-11",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "healthReform"
-        ],
-        "firstSeen": "2026-12-11",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1093/aje/kwag321",
-        "doi": "10.1093/aje/kwag321",
-        "url": "https://doi.org/10.1093/aje/kwag321",
-        "title": "Machine Learning–Based Discovery of Clinical Heterogeneity in Polygenic Risk for Coronary Artery Disease",
-        "authors": [
-          "Yi-Pin Lai",
-          "Giorgio E M Melloni",
-          "Sabina A Murphy",
-          "Marc S Sabatine",
-          "Benjamin M Scirica",
-          "Christian T Ruff",
-          "Nicholas A Marston",
-          "Andrea Bellavia"
-        ],
-        "abstract": "Abstract                   Polygenic risk scores (PRS) may improve risk stratification by identifying clinical contexts in which genetic susceptibility has greater impact on disease risk. However, conventional interaction analyses are constrained by model assumptions, pre-specification requirements, and multiple-testing burden in high-dimensional settings. We developed a two-stage framework integrating machine learning (ML)-based interaction screening, interpretable ML, and regression-based testing to identify clinically relevant PRS interactions in large-scale population datasets. Using the UK Biobank, we studied interactions between a coronary artery disease (CAD) PRS and conventional risk factors for incident myocardial infarction (MI: n=4,598) among 323,267 individuals of European ancestry free of atherosclerotic cardiovascular disease at baseline (median follow-up, 12.1 years). Candidate interactions were prioritized using XGBoost, Friedman's H-statistics and SHAP values, then evaluated using Cox models adjusting for multiplicity using False Discovery Rate. Regression analyses supported interactions between CAD PRS and age, estimated glomerular filtration rate (eGFR-CysC), and systolic blood pressure (SBP) (q-values &amp;lt;0.001, 0.0073, and 0.0077, respectively), with stronger relative associations observed among younger individuals, those with higher eGFR-CysC, and lower SBP. These findings support the concept that polygenic risk is context-dependent and illustrate how ML and epidemiologic validation can be integrated to identify clinically relevant effect modification in large-scale population studies.",
-        "source": "American Journal Of Epidemiology",
-        "issn": "0002-9262",
-        "date": "2026-12-11",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "healthReform"
         ],
         "firstSeen": "2026-12-11",
         "fetched_from": "crossref"
@@ -116759,6 +117041,135 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-12",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag319",
+        "doi": "10.1093/aje/kwag319",
+        "url": "https://doi.org/10.1093/aje/kwag319",
+        "title": "Chronic Loneliness from Adolescence to Young Adulthood and Prescriptions for Physical Health-Related Medications: A Population-Based Cohort Study",
+        "authors": [
+          "Libor Potočár",
+          "Hedvig Nordeng",
+          "Tomáš Formánek",
+          "Tilmann von Soest"
+        ],
+        "abstract": "Abstract                   Most evidence linking loneliness to poor physical health relies on single assessments of loneliness in older adults. Using linked Norwegian population-based cohort and national prescription registry data (n = 2,602), we applied marginal structural modelling to examine the effects of chronic loneliness on prescriptions for physical health-related medications. Chronic loneliness was defined as one standard deviation above the mean across three occasions from adolescence to young adulthood. Outcomes included use of antibiotics and analgesics, as well as medications for chronic conditions, comprising metabolic, cardiovascular, gastrointestinal, and autoimmune conditions, and migraine, recorded over a 10-year follow-up. We found no effects of chronic loneliness on antibiotic or analgesic use (mean differences ranging from -5.59, 95% confidence interval -20.19–9.00 to 1.32, -6.24–8.88) or on prescriptions for chronic health conditions (hazard ratios ranging from 0.80, 0.37–1.73 to 1.54, 0.78–3.06). In contrast, a positive control analysis revealed a detrimental effect on antidepressant use (1.81, 1.28–2.56), supporting the robustness of our analytical approach. Overall, we found no evidence that chronic loneliness causally increases prescriptions for physical health conditions in young adulthood. Loneliness may thus serve as a correlate rather than a driver of physical health during this early life stage.",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag321",
+        "doi": "10.1093/aje/kwag321",
+        "url": "https://doi.org/10.1093/aje/kwag321",
+        "title": "Machine Learning–Based Discovery of Clinical Heterogeneity in Polygenic Risk for Coronary Artery Disease",
+        "authors": [
+          "Yi-Pin Lai",
+          "Giorgio E M Melloni",
+          "Sabina A Murphy",
+          "Marc S Sabatine",
+          "Benjamin M Scirica",
+          "Christian T Ruff",
+          "Nicholas A Marston",
+          "Andrea Bellavia"
+        ],
+        "abstract": "Abstract                   Polygenic risk scores (PRS) may improve risk stratification by identifying clinical contexts in which genetic susceptibility has greater impact on disease risk. However, conventional interaction analyses are constrained by model assumptions, pre-specification requirements, and multiple-testing burden in high-dimensional settings. We developed a two-stage framework integrating machine learning (ML)-based interaction screening, interpretable ML, and regression-based testing to identify clinically relevant PRS interactions in large-scale population datasets. Using the UK Biobank, we studied interactions between a coronary artery disease (CAD) PRS and conventional risk factors for incident myocardial infarction (MI: n=4,598) among 323,267 individuals of European ancestry free of atherosclerotic cardiovascular disease at baseline (median follow-up, 12.1 years). Candidate interactions were prioritized using XGBoost, Friedman's H-statistics and SHAP values, then evaluated using Cox models adjusting for multiplicity using False Discovery Rate. Regression analyses supported interactions between CAD PRS and age, estimated glomerular filtration rate (eGFR-CysC), and systolic blood pressure (SBP) (q-values &amp;lt;0.001, 0.0073, and 0.0077, respectively), with stronger relative associations observed among younger individuals, those with higher eGFR-CysC, and lower SBP. These findings support the concept that polygenic risk is context-dependent and illustrate how ML and epidemiologic validation can be integrated to identify clinically relevant effect modification in large-scale population studies.",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-11",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70874",
+        "doi": "10.1111/jgs.70874",
+        "url": "https://doi.org/10.1111/jgs.70874",
+        "title": "Correction to “Pharmacologic Modulation of Circadian Rhythms for Delirium Prevention: An Age‐Stratified Systematic Review and Meta‐Analysis”",
+        "authors": [],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-13",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70893",
+        "doi": "10.1111/jgs.70893",
+        "url": "https://doi.org/10.1111/jgs.70893",
+        "title": "Nephrotic Syndrome in the Guise of Multicomplexity: Case Report",
+        "authors": [
+          "Sahebi Saiyed",
+          "Elena Cabb"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-13",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70895",
+        "doi": "10.1111/jgs.70895",
+        "url": "https://doi.org/10.1111/jgs.70895",
+        "title": "From Documenting the\n                    <scp>4Ms</scp>\n                    to Preserving What Matters in Hospital Care",
+        "authors": [
+          "Hiroyuki Umegaki"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-13",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70881",
+        "doi": "10.1111/jgs.70881",
+        "url": "https://doi.org/10.1111/jgs.70881",
+        "title": "It's Time to Lead on\n                    <scp>AI</scp>",
+        "authors": [
+          "Michael R. Wasserman"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-11",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-13",
         "fetched_from": "crossref"
       },
       {
@@ -213347,9 +213758,9 @@
   },
   "totals": {
     "socialSecurity": 1659,
-    "elderCare": 1399,
-    "healthReform": 2052,
-    "agingHealth": 3100,
+    "elderCare": 1404,
+    "healthReform": 2055,
+    "agingHealth": 3105,
     "socialWork": 730
   },
   "feeds_ok": 41
