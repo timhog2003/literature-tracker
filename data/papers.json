@@ -1,8 +1,33 @@
 {
-  "date": "2026-12-14",
-  "fetched": "2026-12-14T15:58:30+00:00",
+  "date": "2026-12-15",
+  "fetched": "2026-12-15T20:35:26+00:00",
   "domains": {
     "socialSecurity": [
+      {
+        "id": "doi:10.1111/1468-0009.70150",
+        "doi": "10.1111/1468-0009.70150",
+        "url": "https://doi.org/10.1111/1468-0009.70150",
+        "title": "When Data Standards Meet Health‐System Implementation: What Asian‐Origin Disaggregation Reveals About Whole‐Person Health Needs",
+        "authors": [
+          "DHRUV KHURANA",
+          "MARYAH GARNER",
+          "GEOFFREY LEUNG",
+          "BIJAN SASANINIA",
+          "ANTHONY FIREK",
+          "SONAM KHURANA"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Granular race and ethnicity standards will not automatically improve equity measurement unless health systems preserve subgroup data across electronic health record (EHR) workflows, registration processes, and analytic reporting.                                                                                         In safety‐net screening data, aggregating Asian‐origin adults into a single category obscured clinically and operationally relevant differences in social, emotional, utilization‐related, self‐management, and lifestyle‐related needs.                                                                                         Residual “Other/unspecified” categories and loss of subgroup specificity as EHR taxonomies change should be treated as implementation‐quality signals, not merely analytic inconveniences or limitations.                                                                                                                                                                                        Context                     The 2024 revision to federal race and ethnicity data standards creates new expectations for granular demographic measurement. However, the policy value of disaggregation depends on whether health systems can preserve and use granular categories in routine data systems rather than collapsing them into broad aggregates. Asian‐origin populations provide a critical test case because they are often reported as a single category despite substantial subgroup heterogeneity.                                                           Methods                                            We conducted a cross‐sectional analysis of electronic health record (EHR)‐linked Whole                       PERSON                       Health Score data from adults with at least one complete assessment between August 2020 and June 2026 in a large safety‐net health system. Asian‐origin adults were classified as Filipino, South Asian, Chinese/Taiwanese, Vietnamese, Korean, Japanese/Okinawan, Other Southeast Asian, or Other/unspecified Asian using structured race labels documented across complete assessments. Analyses of domain scores, risk‐zone outcomes, and item‐level adverse indicators compared each subgroup with the traditional non‐Hispanic Asian aggregate among non‐Hispanic Asian adults and tested heterogeneity across subgroups within the full Asian‐origin cohort, adjusting for age, sex, payor category, and assessment year.                                                                                Findings                     Among 5,852 adults with Asian‐origin race labels and complete assessments, disaggregated analyses revealed substantial multidomain heterogeneity that was not visible in the traditional aggregate non‐Hispanic Asian category. The most consistent differences were observed in socioeconomic, emotional health, resource utilization, ownership/self‐management, and nutrition &amp; lifestyle domains. A large (30.8%) residual Other/unspecified Asian category and the identification of 111 additional Asian‐origin patients under cumulative rather than latest‐assessment classification showed that subgroup visibility depended not only on disaggregation itself, but also on whether race data were retained and carried forward across routine EHR workflows.                                                           Conclusions                     Granular race and ethnicity standards can improve equity measurement only when health systems preserve subgroup specificity in registration, EHR storage, analytic reporting, and care operations. For safety‐net systems, the implementation quality of demographic data infrastructure is central to whether revised standards produce actionable visibility rather than nominal compliance.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1111/1468-0009.70148",
         "doi": "10.1111/1468-0009.70148",
@@ -26203,6 +26228,174 @@
     ],
     "elderCare": [
       {
+        "id": "doi:10.1186/s12877-026-08830-8",
+        "doi": "10.1186/s12877-026-08830-8",
+        "url": "https://doi.org/10.1186/s12877-026-08830-8",
+        "title": "Latent profiles of social alienation among community-dwelling older adults with multimorbidity: a cross-sectional study",
+        "authors": [
+          "Xinyue Niu",
+          "Lin Li",
+          "Chenglei Wu",
+          "Huiqi Chen",
+          "Jing Yu",
+          "Yi Qiu",
+          "Jingru Song",
+          "Qin Shen"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08734-7",
+        "doi": "10.1186/s12877-026-08734-7",
+        "url": "https://doi.org/10.1186/s12877-026-08734-7",
+        "title": "Unveiling the intersectional effects of gender and socio-economic status on health outcomes in later life: a comparative study of Punjab and Uttar Pradesh",
+        "authors": [
+          "Mashkoor Ahmad",
+          "Rais Akhtar",
+          "Qurratul Aein Ali",
+          "Md Sayed Hasan"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08843-3",
+        "doi": "10.1186/s12877-026-08843-3",
+        "url": "https://doi.org/10.1186/s12877-026-08843-3",
+        "title": "Association between red blood cell distribution width at admission and failure to regain independent ambulation 180 days after surgery: a cohort study among older patients with hip fracture",
+        "authors": [
+          "Xinqun Cheng",
+          "Qingcheng Song",
+          "Guimiao Li",
+          "Jingqiao Li",
+          "Dongwei Wu",
+          "Yanjiang Yang",
+          "Huilian Sun",
+          "Zhenbang Yang",
+          "Chengsi Li",
+          "Tianyu Wang",
+          "Xiuting Li",
+          "Yingze Zhang",
+          "Yanbin Zhu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08835-3",
+        "doi": "10.1186/s12877-026-08835-3",
+        "url": "https://doi.org/10.1186/s12877-026-08835-3",
+        "title": "Development of a simplified ADL-based score for predicting 60-day mortality in older adults with myeloid malignancies receiving HMA therapy: a prospective derivation study",
+        "authors": [
+          "Mihee Kim",
+          "Seo-Yeon Ahn",
+          "Ho Cheol Jang",
+          "Ga-Young Song",
+          "Sung-Hoon Jung",
+          "Deok-Hwan Yang",
+          "Je-Jung Lee",
+          "Han Zo Choi",
+          "Hyeoung-Joon Kim",
+          "Jae-Sook Ahn",
+          "Dennis Dong Hwan Kim"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08832-6",
+        "doi": "10.1186/s12877-026-08832-6",
+        "url": "https://doi.org/10.1186/s12877-026-08832-6",
+        "title": "Endoscopic swallowing patterns associated with Alzheimer’s disease and related dementias in geriatric inpatients with oropharyngeal dysphagia: a retrospective cohort study",
+        "authors": [
+          "Sara Peranovic",
+          "Thomas D. Kocar",
+          "Bendix Labeit",
+          "Sriramya Lapa",
+          "Paul Muhle",
+          "Sonja Suntrup-Krueger",
+          "Regina Kerkmann",
+          "Maryam Pourhassan",
+          "Tineke Greiner",
+          "Tobias Warnecke",
+          "Rainer Dziewas",
+          "Nina Rosa Neuendorff",
+          "Rainer Wirth",
+          "Gero Lueg"
+        ],
+        "abstract": "Abstract                                        Background                     Oropharyngeal dysphagia is common in older adults with Alzheimer’s disease and related dementias (ADRD), but it is insufficiently understood how endoscopic swallowing abnormalities co-occur in this population. This exploratory study aimed to identify combinations of findings on flexible endoscopic evaluation of swallowing (FEES) that are associated with dementia in hospitalized older adults with oropharyngeal dysphagia..                                                           Methods                     We retrospectively analysed consecutive geriatric inpatients with oropharyngeal dysphagia who underwent standardized FEES (December 2019 to January 2025). Dementia (Alzheimer’s disease and related dementias) was diagnosed according to ICD-10 and DSM-5 criteria. Agglomerative hierarchical clustering (Ward’s method) was applied to dichotomized FEES features. The feature subset was selected among all 2,047 combinations of 11 expert-defined candidate features by its agreement with dementia status (adjusted Rand index, ARI). Selection optimism was assessed by permutation testing.                                                           Results                     Of 158 patients, 98 had dementia. Patients with dementia were of similar age but frailer and less independent. They more often showed prolonged pre-pharyngeal bolus transit (34% vs. 7%), repetitive swallowing (66% vs. 33%), delayed pharyngeal swallow initiation (34% vs. 13%) and piriform sinus residue (58% vs. 37%; all p ≤ 0.009), whereas premature spillage and penetration–aspiration (PAS ≥ 3; 13% vs. 18%) did not differ. The selected five features (these four plus reduced white-out intensity) yielded an ARI of 0.25 (permutation p = 0.001) and three clusters with dementia proportions of 29%, 70% and 85%. Each of the four findings remained associated with dementia after adjustment for age, Barthel Index, sex, Parkinson’s disease and prior stroke..                                                           Conclusions                     In this hospital-based sample, dementia was associated with co-occurring findings across swallowing phases, not with more frequent airway invasion. Clusters with a higher proportion of patients with dementia showed more complex dysphagia patterns, suggesting a spectrum rather than a diagnosis-specific phenotype. These patterns require independent validation.                                                           Trial registration                     DRKS00032433 (Registration date: 07 August 2023).",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08858-w",
+        "doi": "10.1186/s12877-026-08858-w",
+        "url": "https://doi.org/10.1186/s12877-026-08858-w",
+        "title": "Exploratory model development for postoperative refracture after total hip arthroplasty in older adults: a retrospective two-center cohort study",
+        "authors": [
+          "Chaowei Lin",
+          "Lidan Shan",
+          "Wanchen Chen",
+          "Lintuo Huang"
+        ],
+        "abstract": "Abstract                                        Background                     Older adults who undergo total hip arthroplasty for a recorded diagnosis of osteoporotic femoral neck fracture remain at risk of postoperative refracture. We developed and evaluated an exploratory prediction model incorporating geriatric assessments, with death before refracture classified as a non-event.                                                           Methods                     This retrospective two-center study included 422 patients aged 60 years or older undergoing primary total hip arthroplasty. A linear Ridge logistic model used 27 candidate variables to predict first new hip or proximal femoral fracture before death through postoperative day 365 after surgery. The intended prediction landmark was index-admission discharge, and the clinical team confirmed that all 27 candidate inputs were available by discharge. Reciprocal center-held-out evaluation used training-center preprocessing and repeated inner cross-validation for penalty selection. Sensitivity analyses assessed nonlinearity, data handling, complete grip-strength and appendicular skeletal muscle mass index (ASMI) records, predictor-block removal, center-specific laboratory and dual-energy X-ray absorptiometry (DXA) distributions, and discharge-origin competing risks.                                                           Results                     Centers 0 and 1 included 261 and 161 patients. Fifty-six experienced refracture before death, 82 died first, and 284 were classified as event-free through postoperative day 365. Center-held-out areas under the receiver operating characteristic curve (AUCs) were 0.793 (95% confidence interval [CI], 0.707 to 0.870) and 0.749 (95% CI, 0.657 to 0.824), with Brier scores of 0.091 and 0.113. Exploratory ablations showed lower AUC after removal of the frailty predictor (− 0.058 to − 0.052) and higher AUC after laboratory-block removal (+ 0.045 to + 0.046), with paired 95% CIs excluding zero. Absolute standardized mean differences across laboratory and DXA variables ranged from 0.056 to 0.296. Among 407 participants with complete grip-strength and ASMI measurements, classification according to the Asian Working Group for Sarcopenia (AWGS) 2019 criteria agreed with the stored sarcopenia label in all 407. At 351 days after discharge, cumulative incidence was 12.80% (95% CI, 9.97 to 16.42) for refracture and 19.43% (95% CI, 16.00 to 23.60) for death before refracture.                                                           Conclusions                     The exploratory model yielded center-held-out AUCs of 0.793 and 0.749. Independent validation, calibration assessment, and prospective clinical-utility evaluation are needed before clinical use of the model or Web-based clinical decision support system.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1111/jgs.70880",
         "doi": "10.1111/jgs.70880",
         "url": "https://doi.org/10.1111/jgs.70880",
@@ -26360,6 +26553,60 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-14",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08190-3",
+        "doi": "10.1186/s12877-026-08190-3",
+        "url": "https://doi.org/10.1186/s12877-026-08190-3",
+        "title": "Sleep disturbances in Taiwanese people with dementia: a nationwide survey of community-dwelling older adults",
+        "authors": [
+          "Hsin-Miao Wang",
+          "Sun-Wung Hsieh",
+          "Ling-Chun Huang",
+          "Ping-Song Chou",
+          "Hsiang-Ju Chung",
+          "Hui-Yi Liao",
+          "Chih-Cheng Hsu",
+          "Yuan-Han Yang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08746-3",
+        "doi": "10.1186/s12877-026-08746-3",
+        "url": "https://doi.org/10.1186/s12877-026-08746-3",
+        "title": "Effectiveness of an online empowerment-oriented psychoeducation program for family caregivers of community-dwelling older adults (PP-E): a randomized controlled trial",
+        "authors": [
+          "Marcus Yu Lung Chiu",
+          "Edwin Ka Hung Chung",
+          "Kin-Kit Li",
+          "Dannii Y. Yeung",
+          "Alice M. L. Chong",
+          "Jeffrey Sheung Yu Shing",
+          "Jeffrey Shu Ho Lui",
+          "Tit Wing Lo"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
         "fetched_from": "crossref"
       },
       {
@@ -61792,6 +62039,216 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1001/jama.2025.16136",
+        "doi": "10.1001/jama.2025.16136",
+        "url": "https://doi.org/10.1001/jama.2025.16136",
+        "title": "JAMA",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmoa2613294",
+        "doi": "10.1056/nejmoa2613294",
+        "url": "https://doi.org/10.1056/nejmoa2613294",
+        "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy",
+        "authors": [
+          "Ola Landgren",
+          "María Victoria Mateos",
+          "Aurore Perrot",
+          "Cyrille Touzeau",
+          "Meletios A. Dimopoulos",
+          "Hang Quach",
+          "Elena Zamagni",
+          "Fredrik Schjesvold",
+          "Ludek Pour",
+          "Paola Ochoa",
+          "Miriam Kull",
+          "Rayan Kaedbey",
+          "Juha Lievonen",
+          "Thomas Chalopin",
+          "Magnus Moksnes",
+          "James Campbell Wagemann",
+          "Ronan Le Calloch",
+          "Simon Hallam",
+          "Tobias S. Slørdahl",
+          "Jorge Milone",
+          "Monika Engelhardt",
+          "Sebastian Schlaweck",
+          "Laura Abril Sabater",
+          "Jindriska Lindsay",
+          "Supratik Basu",
+          "Hannah Giles",
+          "Vittorio Montefusco",
+          "Catharina van Elssen",
+          "Max Flogegård",
+          "Saulius Girnius",
+          "Youngil Koh",
+          "Hiroshi Handa",
+          "Jaimal Kothari",
+          "Natalie Callander",
+          "Javier de la Rubia",
+          "Steven Schuster",
+          "Fangxin Hong",
+          "Ashleigh O’Connell",
+          "Anne Yver",
+          "Samhita Chakraborty",
+          "Charlotte Pawlyn"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmoa2613896",
+        "doi": "10.1056/nejmoa2613896",
+        "url": "https://doi.org/10.1056/nejmoa2613896",
+        "title": "Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria",
+        "authors": [
+          "Amy K. Yeung",
+          "Janneke Langendonk",
+          "Paula Aguilera",
+          "Mark Amster",
+          "Karl E. Anderson",
+          "Manisha Balwani",
+          "Luca Barbieri",
+          "Herbert L. Bonkovsky",
+          "Fiona Browne",
+          "Manuchehr Darani",
+          "Robert Dawe",
+          "Petra De Haes",
+          "Laurent Gouya",
+          "Liezel Griffin",
+          "Siobán Keel",
+          "Ilja Kubisch",
+          "Marie Le Moigne",
+          "Cynthia Levy",
+          "Tasneem F. Mohammad",
+          "Manuel P. Pereira",
+          "Bruce Ritchie",
+          "Robert Sarkany",
+          "Peter Stewart",
+          "Staffan Wahlin",
+          "Bruce Wang",
+          "Melanie Chin",
+          "Will Savage",
+          "Gayle Ross"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70150",
+        "doi": "10.1111/1468-0009.70150",
+        "url": "https://doi.org/10.1111/1468-0009.70150",
+        "title": "When Data Standards Meet Health‐System Implementation: What Asian‐Origin Disaggregation Reveals About Whole‐Person Health Needs",
+        "authors": [
+          "DHRUV KHURANA",
+          "MARYAH GARNER",
+          "GEOFFREY LEUNG",
+          "BIJAN SASANINIA",
+          "ANTHONY FIREK",
+          "SONAM KHURANA"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Granular race and ethnicity standards will not automatically improve equity measurement unless health systems preserve subgroup data across electronic health record (EHR) workflows, registration processes, and analytic reporting.                                                                                         In safety‐net screening data, aggregating Asian‐origin adults into a single category obscured clinically and operationally relevant differences in social, emotional, utilization‐related, self‐management, and lifestyle‐related needs.                                                                                         Residual “Other/unspecified” categories and loss of subgroup specificity as EHR taxonomies change should be treated as implementation‐quality signals, not merely analytic inconveniences or limitations.                                                                                                                                                                                        Context                     The 2024 revision to federal race and ethnicity data standards creates new expectations for granular demographic measurement. However, the policy value of disaggregation depends on whether health systems can preserve and use granular categories in routine data systems rather than collapsing them into broad aggregates. Asian‐origin populations provide a critical test case because they are often reported as a single category despite substantial subgroup heterogeneity.                                                           Methods                                            We conducted a cross‐sectional analysis of electronic health record (EHR)‐linked Whole                       PERSON                       Health Score data from adults with at least one complete assessment between August 2020 and June 2026 in a large safety‐net health system. Asian‐origin adults were classified as Filipino, South Asian, Chinese/Taiwanese, Vietnamese, Korean, Japanese/Okinawan, Other Southeast Asian, or Other/unspecified Asian using structured race labels documented across complete assessments. Analyses of domain scores, risk‐zone outcomes, and item‐level adverse indicators compared each subgroup with the traditional non‐Hispanic Asian aggregate among non‐Hispanic Asian adults and tested heterogeneity across subgroups within the full Asian‐origin cohort, adjusting for age, sex, payor category, and assessment year.                                                                                Findings                     Among 5,852 adults with Asian‐origin race labels and complete assessments, disaggregated analyses revealed substantial multidomain heterogeneity that was not visible in the traditional aggregate non‐Hispanic Asian category. The most consistent differences were observed in socioeconomic, emotional health, resource utilization, ownership/self‐management, and nutrition &amp; lifestyle domains. A large (30.8%) residual Other/unspecified Asian category and the identification of 111 additional Asian‐origin patients under cumulative rather than latest‐assessment classification showed that subgroup visibility depended not only on disaggregation itself, but also on whether race data were retained and carried forward across routine EHR workflows.                                                           Conclusions                     Granular race and ethnicity standards can improve equity measurement only when health systems preserve subgroup specificity in registration, EHR storage, analytic reporting, and care operations. For safety‐net systems, the implementation quality of demographic data infrastructure is central to whether revised standards produce actionable visibility rather than nominal compliance.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1007/s40273-026-01708-y",
+        "doi": "10.1007/s40273-026-01708-y",
+        "url": "https://doi.org/10.1007/s40273-026-01708-y",
+        "title": "Acknowledgement to Referees",
+        "authors": [],
+        "abstract": "",
+        "source": "PharmacoEconomics",
+        "issn": "1170-7690",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1007/s40273-026-01709-x",
+        "doi": "10.1007/s40273-026-01709-x",
+        "url": "https://doi.org/10.1007/s40273-026-01709-x",
+        "title": "Systematic Reviews of Cost-Effectiveness Models: A Practical Workflow for Decision-Focused Appraisal, Harmonisation and Synthesis",
+        "authors": [
+          "Carlos Canelo-Aybar",
+          "Wendy Nieto-Gutierrez",
+          "Jhoselyn M. Cavero O’Higgins",
+          "Silvia Moler-Zapata",
+          "Federico Germini",
+          "Holger J. Schünemann"
+        ],
+        "abstract": "",
+        "source": "PharmacoEconomics",
+        "issn": "1170-7690",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1007/s40273-026-01687-0",
+        "doi": "10.1007/s40273-026-01687-0",
+        "url": "https://doi.org/10.1007/s40273-026-01687-0",
+        "title": "The Paradox of Choice: An Exploratory Comparison of AI Screening Tools in Health Economic Systematic Reviews",
+        "authors": [
+          "Lotte Staal",
+          "Sopany Saing",
+          "Olivier Manintveld",
+          "Hendrik Koffijberg"
+        ],
+        "abstract": "",
+        "source": "PharmacoEconomics",
+        "issn": "1170-7690",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/aje/kwag318",
         "doi": "10.1093/aje/kwag318",
         "url": "https://doi.org/10.1093/aje/kwag318",
@@ -61858,6 +62315,242 @@
           "healthReform"
         ],
         "firstSeen": "2026-12-14",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.23329",
+        "doi": "10.1001/jama.2026.23329",
+        "url": "https://doi.org/10.1001/jama.2026.23329",
+        "title": "Bacille Calmette-Guérin (BCG) Strain and Priming for Treatment of Bladder Cancer",
+        "authors": [
+          "Robert S. Svatek",
+          "Catherine Tangen",
+          "Joshua J. Meeks",
+          "Scott Michael Gilbert",
+          "Yair Lotan",
+          "Mark Tyson",
+          "Paul Crispen",
+          "Scott Edward Delacroix",
+          "Jessie Gills",
+          "Siamak Daneshmand",
+          "Michael Woods",
+          "Viraj A. Master",
+          "James Ryan Mark",
+          "Samuel Kaffenberger",
+          "Ajjai Shivaram Alva",
+          "Rick Bangs",
+          "Darrell Nakagawa",
+          "Joseph M. Unger",
+          "Melissa Plets",
+          "Ian Murchie Thompson",
+          "Seth P. Lerner"
+        ],
+        "abstract": "Importance                     Intravesical TICE (bacille Calmette-Guérin [BCG] live) is the standard treatment for patients with high-grade (HG) non–muscle-invasive bladder cancer (NMIBC) in the US. Disease recurrence after BCG live treatment of NMIBC has been exacerbated by drug shortages. Alternative BCG strains could mitigate deficiencies. Priming the immune system with intradermal BCG could enhance intravesical BCG efficacy.                                                           Objective                     To test coprimary hypotheses that Tokyo strain BCG is noninferior to BCG live and that adding intradermal priming to intravesical Tokyo strain BCG is superior to intravesical Tokyo strain BCG alone.                                                           Design, Setting, and Participants                     Phase 3, open-label, randomized clinical trial conducted at 70 sites in the US for 1000 patients with BCG-naive HG NMIBC and negative purified protein derivative reactivity between February 7, 2017, and December 15, 2020. Data were analyzed from November 6, 2025, through September 12, 2026.                                                           Interventions                     Intravesical Tokyo strain BCG with or without intradermal Tokyo strain BCG or intravesical BCG live.                                                           Main Outcomes and Measures                     The primary end point was HG recurrence-free survival (HGRFS). Additional end points included safety, patient-reported Bladder Cancer Index scores, and correlation of purified protein derivative conversion with HGRFS.                                                           Results                     Among 1000 patients enrolled, 984 were eligible (median age, 70 years [IQR, 63-77]; 816 were males [82.9%]). After a median follow-up of 4.6 years (IQR, 3.6-5.0 years), HG cancer recurrence or death occurred in 108 of 327 participants (33%) randomized to priming, 104 of 327 (32%) randomized to Tokyo strain BCG, and 130 of 330 (39%) randomized to BCG live. Tokyo strain BCG was noninferior to BCG live (noninferior margin = 1.34; hazard ratio = 0.82; 95.8% CI, 0.63-1.08). Intradermal priming did not improve HGRFS (hazard ratio = 1.00; 95.8% CI, 0.76-1.33). Grade 3 to 4 adverse events were higher with Tokyo BCG (35 of 325 [10.8%]) vs BCG live (21 of 327 [6.4%]). Compared with Tokyo BCG, BCG live resulted in a 3.7-point (95% CI, 1.75-5.62 points) improvement in patient-reported Bladder Cancer Index score at 6 months that was below the clinically meaningful threshold. Purified protein derivative conversion at 3 months was higher with the Tokyo strain, unaffected by intradermal BCG, and not correlated with HGRFS.                                                           Conclusions and Relevance                     Tokyo BCG was statistically noninferior to BCG live for treating HG NMIBC based on HGRFS at a median of 4.6 years. Intradermal BCG did not improve intravesical BCG efficacy.                                                           Trial Registration                                            ClinicalTrials.gov Identifier:                       NCT03091660",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.25603",
+        "doi": "10.1001/jama.2026.25603",
+        "url": "https://doi.org/10.1001/jama.2026.25603",
+        "title": "Mepivacaine Instillation vs Placebo for Pain During IUD Placement",
+        "authors": [
+          "Guanyu Yang",
+          "Hailong Bing",
+          "Qinjun Chu"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.25606",
+        "doi": "10.1001/jama.2026.25606",
+        "url": "https://doi.org/10.1001/jama.2026.25606",
+        "title": "Mepivacaine Instillation vs Placebo for Pain During IUD Placement—Reply",
+        "authors": [
+          "Karin Elgemark",
+          "Niklas Envall",
+          "Helena Kopp Kallner"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.23642",
+        "doi": "10.1001/jama.2026.23642",
+        "url": "https://doi.org/10.1001/jama.2026.23642",
+        "title": "Bacille Calmette-Guérin (BCG) Strain and Priming for Treatment of Bladder Cancer",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.28221",
+        "doi": "10.1001/jama.2026.28221",
+        "url": "https://doi.org/10.1001/jama.2026.28221",
+        "title": "Error in Results",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26967",
+        "doi": "10.1001/jama.2026.26967",
+        "url": "https://doi.org/10.1001/jama.2026.26967",
+        "title": "Incorrect Data in Tables, Figure, and Supplement",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.27173",
+        "doi": "10.1001/jama.2026.27173",
+        "url": "https://doi.org/10.1001/jama.2026.27173",
+        "title": "Iron Deficiency Prevalence and the Research Opportunities Ahead",
+        "authors": [
+          "George Goshua",
+          "Tracy Lieu",
+          "Linda Brubaker"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26764",
+        "doi": "10.1001/jama.2026.26764",
+        "url": "https://doi.org/10.1001/jama.2026.26764",
+        "title": "Iron Deficiency and Related Anemia in Females Under 2026 American Society of Hematology Guidelines",
+        "authors": [
+          "Shady Abohashem",
+          "Maureen M. Achebe"
+        ],
+        "abstract": "This cross-sectional study examines the prevalence of iron deficiency and iron-deficiency anemia in reproductive-age females in the US under the World Health Organization and American Society of Hematology guidelines.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.28688",
+        "doi": "10.1001/jama.2026.28688",
+        "url": "https://doi.org/10.1001/jama.2026.28688",
+        "title": "Expression of Concern: Chan L, et al, Clinical, Biomarker, and Research Tests Among US Government Personnel and Their Family Members Involved in Anomalous Health Incidents, and Pierpaoli C, et al, Neuroimaging Findings in US Government Personnel and Their Family Members Involved in Anomalous Health Incidents",
+        "authors": [
+          "Kirsten Bibbins-Domingo"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmc2612743",
+        "doi": "10.1056/nejmc2612743",
+        "url": "https://doi.org/10.1056/nejmc2612743",
+        "title": "Leukemia-Restricted FOLR1 CAR T Cells for Acute Myeloid Leukemia",
+        "authors": [
+          "Katherine Tarlock",
+          "Corinne Summers",
+          "Danielle Kirkey",
+          "Rhonda E. Ries",
+          "Laura Pardo",
+          "Quy Le",
+          "Andrew J. Menssen",
+          "Chad A. Hudson",
+          "Benjamin J. Huang",
+          "Colleen Annesley",
+          "Anurekha Hall",
+          "Adam Lamble",
+          "Murat Alp Oztek",
+          "Folashade Otegbeye",
+          "Lara A. Kropp",
+          "Christy Greene",
+          "Armenuhi Avanesyan",
+          "Stefanie Schmuck",
+          "Concetta Quintarelli",
+          "Biagio De Angelis",
+          "Jenna Voutsinas",
+          "Michael R. Loken",
+          "Vicky Wu",
+          "Stanley R. Riddell",
+          "Franco Locatelli",
+          "Soheil Meshinchi"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-15",
         "fetched_from": "crossref"
       },
       {
@@ -116825,6 +117518,267 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1186/s12877-026-08830-8",
+        "doi": "10.1186/s12877-026-08830-8",
+        "url": "https://doi.org/10.1186/s12877-026-08830-8",
+        "title": "Latent profiles of social alienation among community-dwelling older adults with multimorbidity: a cross-sectional study",
+        "authors": [
+          "Xinyue Niu",
+          "Lin Li",
+          "Chenglei Wu",
+          "Huiqi Chen",
+          "Jing Yu",
+          "Yi Qiu",
+          "Jingru Song",
+          "Qin Shen"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08734-7",
+        "doi": "10.1186/s12877-026-08734-7",
+        "url": "https://doi.org/10.1186/s12877-026-08734-7",
+        "title": "Unveiling the intersectional effects of gender and socio-economic status on health outcomes in later life: a comparative study of Punjab and Uttar Pradesh",
+        "authors": [
+          "Mashkoor Ahmad",
+          "Rais Akhtar",
+          "Qurratul Aein Ali",
+          "Md Sayed Hasan"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08843-3",
+        "doi": "10.1186/s12877-026-08843-3",
+        "url": "https://doi.org/10.1186/s12877-026-08843-3",
+        "title": "Association between red blood cell distribution width at admission and failure to regain independent ambulation 180 days after surgery: a cohort study among older patients with hip fracture",
+        "authors": [
+          "Xinqun Cheng",
+          "Qingcheng Song",
+          "Guimiao Li",
+          "Jingqiao Li",
+          "Dongwei Wu",
+          "Yanjiang Yang",
+          "Huilian Sun",
+          "Zhenbang Yang",
+          "Chengsi Li",
+          "Tianyu Wang",
+          "Xiuting Li",
+          "Yingze Zhang",
+          "Yanbin Zhu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08835-3",
+        "doi": "10.1186/s12877-026-08835-3",
+        "url": "https://doi.org/10.1186/s12877-026-08835-3",
+        "title": "Development of a simplified ADL-based score for predicting 60-day mortality in older adults with myeloid malignancies receiving HMA therapy: a prospective derivation study",
+        "authors": [
+          "Mihee Kim",
+          "Seo-Yeon Ahn",
+          "Ho Cheol Jang",
+          "Ga-Young Song",
+          "Sung-Hoon Jung",
+          "Deok-Hwan Yang",
+          "Je-Jung Lee",
+          "Han Zo Choi",
+          "Hyeoung-Joon Kim",
+          "Jae-Sook Ahn",
+          "Dennis Dong Hwan Kim"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08832-6",
+        "doi": "10.1186/s12877-026-08832-6",
+        "url": "https://doi.org/10.1186/s12877-026-08832-6",
+        "title": "Endoscopic swallowing patterns associated with Alzheimer’s disease and related dementias in geriatric inpatients with oropharyngeal dysphagia: a retrospective cohort study",
+        "authors": [
+          "Sara Peranovic",
+          "Thomas D. Kocar",
+          "Bendix Labeit",
+          "Sriramya Lapa",
+          "Paul Muhle",
+          "Sonja Suntrup-Krueger",
+          "Regina Kerkmann",
+          "Maryam Pourhassan",
+          "Tineke Greiner",
+          "Tobias Warnecke",
+          "Rainer Dziewas",
+          "Nina Rosa Neuendorff",
+          "Rainer Wirth",
+          "Gero Lueg"
+        ],
+        "abstract": "Abstract                                        Background                     Oropharyngeal dysphagia is common in older adults with Alzheimer’s disease and related dementias (ADRD), but it is insufficiently understood how endoscopic swallowing abnormalities co-occur in this population. This exploratory study aimed to identify combinations of findings on flexible endoscopic evaluation of swallowing (FEES) that are associated with dementia in hospitalized older adults with oropharyngeal dysphagia..                                                           Methods                     We retrospectively analysed consecutive geriatric inpatients with oropharyngeal dysphagia who underwent standardized FEES (December 2019 to January 2025). Dementia (Alzheimer’s disease and related dementias) was diagnosed according to ICD-10 and DSM-5 criteria. Agglomerative hierarchical clustering (Ward’s method) was applied to dichotomized FEES features. The feature subset was selected among all 2,047 combinations of 11 expert-defined candidate features by its agreement with dementia status (adjusted Rand index, ARI). Selection optimism was assessed by permutation testing.                                                           Results                     Of 158 patients, 98 had dementia. Patients with dementia were of similar age but frailer and less independent. They more often showed prolonged pre-pharyngeal bolus transit (34% vs. 7%), repetitive swallowing (66% vs. 33%), delayed pharyngeal swallow initiation (34% vs. 13%) and piriform sinus residue (58% vs. 37%; all p ≤ 0.009), whereas premature spillage and penetration–aspiration (PAS ≥ 3; 13% vs. 18%) did not differ. The selected five features (these four plus reduced white-out intensity) yielded an ARI of 0.25 (permutation p = 0.001) and three clusters with dementia proportions of 29%, 70% and 85%. Each of the four findings remained associated with dementia after adjustment for age, Barthel Index, sex, Parkinson’s disease and prior stroke..                                                           Conclusions                     In this hospital-based sample, dementia was associated with co-occurring findings across swallowing phases, not with more frequent airway invasion. Clusters with a higher proportion of patients with dementia showed more complex dysphagia patterns, suggesting a spectrum rather than a diagnosis-specific phenotype. These patterns require independent validation.                                                           Trial registration                     DRKS00032433 (Registration date: 07 August 2023).",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08858-w",
+        "doi": "10.1186/s12877-026-08858-w",
+        "url": "https://doi.org/10.1186/s12877-026-08858-w",
+        "title": "Exploratory model development for postoperative refracture after total hip arthroplasty in older adults: a retrospective two-center cohort study",
+        "authors": [
+          "Chaowei Lin",
+          "Lidan Shan",
+          "Wanchen Chen",
+          "Lintuo Huang"
+        ],
+        "abstract": "Abstract                                        Background                     Older adults who undergo total hip arthroplasty for a recorded diagnosis of osteoporotic femoral neck fracture remain at risk of postoperative refracture. We developed and evaluated an exploratory prediction model incorporating geriatric assessments, with death before refracture classified as a non-event.                                                           Methods                     This retrospective two-center study included 422 patients aged 60 years or older undergoing primary total hip arthroplasty. A linear Ridge logistic model used 27 candidate variables to predict first new hip or proximal femoral fracture before death through postoperative day 365 after surgery. The intended prediction landmark was index-admission discharge, and the clinical team confirmed that all 27 candidate inputs were available by discharge. Reciprocal center-held-out evaluation used training-center preprocessing and repeated inner cross-validation for penalty selection. Sensitivity analyses assessed nonlinearity, data handling, complete grip-strength and appendicular skeletal muscle mass index (ASMI) records, predictor-block removal, center-specific laboratory and dual-energy X-ray absorptiometry (DXA) distributions, and discharge-origin competing risks.                                                           Results                     Centers 0 and 1 included 261 and 161 patients. Fifty-six experienced refracture before death, 82 died first, and 284 were classified as event-free through postoperative day 365. Center-held-out areas under the receiver operating characteristic curve (AUCs) were 0.793 (95% confidence interval [CI], 0.707 to 0.870) and 0.749 (95% CI, 0.657 to 0.824), with Brier scores of 0.091 and 0.113. Exploratory ablations showed lower AUC after removal of the frailty predictor (− 0.058 to − 0.052) and higher AUC after laboratory-block removal (+ 0.045 to + 0.046), with paired 95% CIs excluding zero. Absolute standardized mean differences across laboratory and DXA variables ranged from 0.056 to 0.296. Among 407 participants with complete grip-strength and ASMI measurements, classification according to the Asian Working Group for Sarcopenia (AWGS) 2019 criteria agreed with the stored sarcopenia label in all 407. At 351 days after discharge, cumulative incidence was 12.80% (95% CI, 9.97 to 16.42) for refracture and 19.43% (95% CI, 16.00 to 23.60) for death before refracture.                                                           Conclusions                     The exploratory model yielded center-held-out AUCs of 0.793 and 0.749. Independent validation, calibration assessment, and prospective clinical-utility evaluation are needed before clinical use of the model or Web-based clinical decision support system.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261511296",
+        "doi": "10.1177/13872877261511296",
+        "url": "https://doi.org/10.1177/13872877261511296",
+        "title": "Story-based long-term forgetting and pathology in autosomal dominant Alzheimer's disease",
+        "authors": [
+          "Isabel Solis",
+          "Ana Baena",
+          "Daisy T. Noriega-Makarskyy",
+          "Jason C. You",
+          "Averi Giudessi",
+          "Jairo E. Martinez",
+          "Meredith Rowe",
+          "Jorge Alcina",
+          "Catarina Tristão-Pereira",
+          "Vincent Malotaux",
+          "Bing He",
+          "Vivian Ku",
+          "Amanda Gonzalez",
+          "Lusiana Martinez",
+          "Nadeshka Ramirez Perez",
+          "Liliana Ramirez-Gomez",
+          "Marta Gonzalez Catalan",
+          "Daniel G. Saldana",
+          "Alice D. Lam",
+          "David Aguillon",
+          "Yakeel T. Quiroz"
+        ],
+        "abstract": "Identifying presymptomatic cognitive changes in Alzheimer's disease (AD) is essential. Long-term forgetting (LTF), the accelerated loss across delays, may reflect medial temporal lobe disruption. We examined LTF in cognitively unimpaired                     PSEN1                     E280A carriers (28 mutation carriers [MC], 24 non-carriers [NC]) using Logical Memory recall at Day 1 (20-min delay), Day 2, and Day 7. A subsample underwent amyloid and tau PET imaging. MC showed greater forgetting than NC across delays. Greater amyloid and entorhinal tau burden were associated with increased forgetting across delays in MC, with tau showing the strongest association; these associations were not observed in NC. These findings suggest that extended delay memory performance may help characterize subtle early memory dysfunction associated with emerging AD pathology in preclinical autosomal dominant AD.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261511984",
+        "doi": "10.1177/13872877261511984",
+        "url": "https://doi.org/10.1177/13872877261511984",
+        "title": "Understanding social determinants of health and cognitive impairment risk in representative populations using machine learning: A HABS-HD study",
+        "authors": [
+          "Ibshar Khandakar",
+          "Kai Zhang",
+          "Leigh A. Johnson",
+          "Edna Patricia Mendoza",
+          "Lubnaa B. Abdullah",
+          "James Hall",
+          "Sid E. O'Bryant",
+          "Rajesh Nandy",
+          "Shanshan Wang",
+          "Nicole Phillips",
+          "Robert Barber",
+          "Zhengyang Zhou"
+        ],
+        "abstract": "Background                     This study examines the contributions of social determinants of health (SDoH)-related risk factors to cognitive impairment among Black/African Americans (B/AA), Mexican Americans (MA), and Non-Hispanic Whites (NHW) using machine learning.                                                           Objective                     To identify and compare the relative importance of SDoH-related risk factors associated with cognitive impairment among B/AA, MA, and NWH adults using eXtreme Gradient Boosting machine learning.                                                           Methods                     This study assessed 22 SDoH factors among 3838 participants from the Health and Aging Brain Study – Health Disparities (HABS-HD). A machine learning approach, eXtreme Gradient Boosting, was used to assess the importance of these risk factors on predicting cognitive impairment diagnosis.                                                           Results                     Household income was consistently among the top factors across all three groups, with lower household income associated with greater cognitive impairment. For the B/AA group, other leading factors included lower educational attainment, greater neighborhood disadvantage, and higher levels of worry, all of which were associated with cognitive impairment. For the MA group, the strongest factors were higher depressive symptoms, lower educational attainment, and fewer years living in the United States, each associated with cognitive impairment. For the NHW group, higher depressive symptoms and greater worry emerged as the most important factors associated with greater cognitive impairment.                                                           Conclusions                     Distinct patterns of important SDoH-related predictors associated with cognitive impairment were identified across the representative populations. The findings suggested varying levels of importance across the SDoH-related factors for cognitive impairment in the B/AA, MA, and NHW populations.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261517378",
+        "doi": "10.1177/13872877261517378",
+        "url": "https://doi.org/10.1177/13872877261517378",
+        "title": "Machine learning and single-nucleus transcriptomics identify cell-type-specific expression alterations of a neuroinflammatory gene triad in Alzheimer's disease",
+        "authors": [
+          "Zhifei Wang",
+          "Xiangyu Jing",
+          "Aiguo Xue",
+          "Haiyu Mu",
+          "Jinlian Song",
+          "Linhao Zong"
+        ],
+        "abstract": "Background                     Alzheimer's disease (AD) is a prevalent neurodegenerative disorder, and neuroinflammation is increasingly recognized as a core driver of its pathogenesis. However, neuroinflammation-related expression markers associated with AD and their cell-type-specific roles remain incompletely characterized.                                                           Objective                     This study aimed to identify a robust neuroinflammation-related brain-tissue expression signature associated with AD and elucidate its potential roles in AD pathogenesis.                                                           Methods                     We analyzed transcriptomic datasets from AD patients and healthy controls to identify differentially expressed neuroinflammation-related genes (DENIGs). A nested cross-validation framework with feature selection confined within each fold was employed to screen candidate marker genes. Then, we constructed a nomogram for classification, performed single-nucleus transcriptome analyses, and examined gene expression by real-time quantitative PCR (qPCR) experiments in the cortex and hippocampus of AD model mice.                                                           Results                     Three candidate marker genes were identified: ADCYAP1, GFAP, and NPTX2. The nested cross-validation workflow achieved a mean AUC of 0.884, and the three-gene combined model showed high classification performance with AUC values of 0.901 in the training set and 0.825 and 0.864 in two external test sets. Single-nucleus transcriptomics revealed cell-type expression: NPTX2 in oligodendrocytes and excitatory neurons, GFAP in astrocytes, and ADCYAP1 in excitatory neurons. Subcluster analysis identified AD-associated subpopulations with altered expression of these genes. Mouse qPCR results were consistent with the direction of expression changes observed in the transcriptomic datasets.                                                           Conclusions                     This study identifies an AD-associated brain-tissue expression signature comprising ADCYAP1, GFAP, and NPTX2 and characterizes their cell-type-specific expression alterations, providing a basis for further mechanistic investigation and independent validation.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1111/jgs.70880",
         "doi": "10.1111/jgs.70880",
         "url": "https://doi.org/10.1111/jgs.70880",
@@ -117109,6 +118063,60 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-14",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08190-3",
+        "doi": "10.1186/s12877-026-08190-3",
+        "url": "https://doi.org/10.1186/s12877-026-08190-3",
+        "title": "Sleep disturbances in Taiwanese people with dementia: a nationwide survey of community-dwelling older adults",
+        "authors": [
+          "Hsin-Miao Wang",
+          "Sun-Wung Hsieh",
+          "Ling-Chun Huang",
+          "Ping-Song Chou",
+          "Hsiang-Ju Chung",
+          "Hui-Yi Liao",
+          "Chih-Cheng Hsu",
+          "Yuan-Han Yang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08746-3",
+        "doi": "10.1186/s12877-026-08746-3",
+        "url": "https://doi.org/10.1186/s12877-026-08746-3",
+        "title": "Effectiveness of an online empowerment-oriented psychoeducation program for family caregivers of community-dwelling older adults (PP-E): a randomized controlled trial",
+        "authors": [
+          "Marcus Yu Lung Chiu",
+          "Edwin Ka Hung Chung",
+          "Kin-Kit Li",
+          "Dannii Y. Yeung",
+          "Alice M. L. Chong",
+          "Jeffrey Sheung Yu Shing",
+          "Jeffrey Shu Ho Lui",
+          "Tit Wing Lo"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
         "fetched_from": "crossref"
       },
       {
@@ -214273,10 +215281,10 @@
     ]
   },
   "totals": {
-    "socialSecurity": 1659,
-    "elderCare": 1411,
-    "healthReform": 2058,
-    "agingHealth": 3117,
+    "socialSecurity": 1660,
+    "elderCare": 1419,
+    "healthReform": 2075,
+    "agingHealth": 3128,
     "socialWork": 730
   },
   "feeds_ok": 41
