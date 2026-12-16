@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "fetched": "2026-12-15T20:35:26+00:00",
+  "date": "2026-12-16",
+  "fetched": "2026-12-16T12:40:51+00:00",
   "domains": {
     "socialSecurity": [
       {
@@ -26228,6 +26228,87 @@
     ],
     "elderCare": [
       {
+        "id": "doi:10.1186/s12877-026-08769-w",
+        "doi": "10.1186/s12877-026-08769-w",
+        "url": "https://doi.org/10.1186/s12877-026-08769-w",
+        "title": "Online training interventions and e-learning platforms for informal caregivers of older people: a rapid review",
+        "authors": [
+          "Matteo Finco",
+          "Sara Santini",
+          "Giovanni Lamura",
+          "Stecy Yghemonos",
+          "Stefania Ilinca",
+          "Elizabeth Hanson"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08862-0",
+        "doi": "10.1186/s12877-026-08862-0",
+        "url": "https://doi.org/10.1186/s12877-026-08862-0",
+        "title": "Continuous long-acting benzodiazepine use and risk of dementia or Parkinson’s disease in older adults after traumatic brain injury: a nationwide cohort study",
+        "authors": [
+          "Meng-Wei Tsai",
+          "Yung-De Kuo",
+          "Tee-Tau Eric Nyam",
+          "Kuan-Chi Tu",
+          "Jhi-Joung Wang",
+          "Chung-Han Ho",
+          "Jinn-Rung Kuo"
+        ],
+        "abstract": "Abstract                                        Background                     Traumatic brain injury (TBI) in older adults is associated with long-term neurological vulnerability, including increased risks of dementia and Parkinson’s disease. Long-acting benzodiazepines (BZD) are frequently prescribed for sleep and neuropsychiatric symptoms, but the association between sustained use after TBI and subsequent neurodegenerative outcomes remains unclear. This study examined the association between continuous long-acting BZD use and subsequent dementia or Parkinson’s disease among older adults after TBI.                                                           Methods                     Using Taiwan’s National Health Insurance Research Database, we conducted a nationwide retrospective cohort study of patients aged 60 years or older with TBI during 2017–2021. Patients with pre-existing dementia or Parkinson’s disease were excluded. A 1-year landmark design was adopted, with long-acting BZD use assessed during the first year after TBI and outcome follow-up beginning at the landmark among patients who remained alive and free of dementia or Parkinson’s disease. Continuous use was defined as at least 28 consecutive days of treatment or cumulative use of at least 28 days with prescription gaps of no more than 7 days. Cox proportional hazards models estimated the association between continuous use and incident dementia or Parkinson’s disease, adjusting for demographic, socioeconomic, Charlson Comorbidity Index, vascular and neuropsychiatric comorbidities, sleep disorder and pre-injury BZD use.                                                           Results                     Among 15,951 long-acting BZD users, 4,524 were continuous users and 11,427 were non-continuous users. During a mean follow-up of 3.23 years, dementia or Parkinson’s disease occurred in 649 continuous users (14.35%) and 1,162 non-continuous users (10.17%). Continuous use was associated with a higher risk of the composite outcome (adjusted hazard ratio [AHR]: 1.44, 95% confidence interval [CI] 1.30–1.59). The association was also observed for dementia (AHR: 1.41, 95% CI 1.27–1.56) and Parkinson’s disease (AHR: 1.59, 95% CI 1.25–2.03) analysed separately.                                                           Conclusions                     Among older adults with TBI who remained alive and free of dementia or Parkinson’s disease at the 1-year landmark, continuous long-acting BZD use during the first post-injury year was associated with subsequent neurodegenerative diagnoses. However, residual confounding by injury severity and treatment indication, as well as reverse causation, cannot be excluded. These observational findings do not establish a causal relationship or a TBI-specific effect.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08854-0",
+        "doi": "10.1186/s12877-026-08854-0",
+        "url": "https://doi.org/10.1186/s12877-026-08854-0",
+        "title": "Prediction of 12-month post-discharge falls among hospitalised older adults with frailty or pre-frailty: a prospective two-centre development and independent external evaluation study",
+        "authors": [
+          "Haifang Zhou",
+          "Yudong Dong",
+          "Mengchi Li",
+          "Mingna Fan",
+          "Lumeng Lu",
+          "Rui Sun",
+          "Meihong Zhao",
+          "Yuxia Chen",
+          "Naicui Xu",
+          "Danni Yu",
+          "Xueyan Huang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08830-8",
         "doi": "10.1186/s12877-026-08830-8",
         "url": "https://doi.org/10.1186/s12877-026-08830-8",
@@ -26393,6 +26474,123 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70892",
+        "doi": "10.1111/jgs.70892",
+        "url": "https://doi.org/10.1111/jgs.70892",
+        "title": "A Roadmap to Guide Planning and Implementing Deprescribing Using an N‐of‐1 Approach",
+        "authors": [
+          "Nagham J. Ailabouni",
+          "Christopher R. Freeman",
+          "Parag Goyal"
+        ],
+        "abstract": "ABSTRACT                   With populations aging worldwide, the prevalence of multimorbidity and polypharmacy is on the rise. Deprescribing has emerged as a strategy to address the risks associated with polypharmacy. Uptake of deprescribing into clinical practice remains limited due to various complex patient, prescriber, and system‐level barriers. N‐of‐1 trials, a type of within‐patient multiple crossover clinical trial designed to generate individualized evidence on treatment effects, could serve as a useful deprescribing implementation strategy. This strategy allows clinicians and patients to compare the continuation versus deprescribing of a medicine within an individual patient, generating real‐world patient‐centered data to inform shared decision‐making and therapeutic precision within the context of individual health priorities. Despite their potential promise, practical guidance on how to conduct deprescribing N‐of‐1 trials in clinical practice is limited to date. In this special article, we provide a rationale for deprescribing N‐of‐1 trials and a step‐by‐step roadmap using a hypothetical patient case. By facilitating personalized data‐driven shared‐decision making, N‐of‐1 trials could promote deprescribing and potentially improve health outcomes.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70891",
+        "doi": "10.1111/jgs.70891",
+        "url": "https://doi.org/10.1111/jgs.70891",
+        "title": "Meeting Trainees Where They Are: Leveraging Social Media for Geriatric Medicine Education and Recruitment",
+        "authors": [
+          "Kelly Cheung",
+          "Hayoung Ahn",
+          "Audrey Lam",
+          "Angela Yeh",
+          "Stephanie E. Rogers",
+          "Anita Chandra"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70878",
+        "doi": "10.1111/jgs.70878",
+        "url": "https://doi.org/10.1111/jgs.70878",
+        "title": "Improving Older Adults' Cognition During Active Breast Cancer Treatment: Pilot Phase\n                    <scp>II</scp>\n                    Randomized Trial",
+        "authors": [
+          "Allison Magnuson",
+          "Jeremy MacLaren Kelly",
+          "Heidi D'Aurizio",
+          "Robert J. Ferguson",
+          "Oscar Y. Franco‐Rocha",
+          "Jessica Bauer",
+          "Jessica Mortimer",
+          "Lucia Berkhof",
+          "Sofiia Hryniv",
+          "Grace DiGiovanni",
+          "Michael B. Sohn",
+          "Lu Wang",
+          "Lewis Mustian",
+          "Valerie Targia",
+          "Gary Morrow",
+          "Heidi Klepin",
+          "Feng Vankee Lin",
+          "Marsha Wittink",
+          "Lauren DeCaporale‐Ryan",
+          "Kassandra Scioli",
+          "Giselle Gomez Fuentes",
+          "Kimberly Parkhurst",
+          "Alissa Huston",
+          "Jason Zittel",
+          "Ajay Dhakal",
+          "Kah Poh Loh",
+          "Supriya Mohile",
+          "Michelle Janelsins"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Cancer‐related cognitive dysfunction (CRCD) is a common problem for older adults with breast cancer. However, interventions addressing CRCD in this population are scarce. We conducted a pilot Phase II randomized trial evaluating Memory and Attention Adaptation Training‐Geriatrics (MAAT‐G), a behavioral CRCD intervention for older adults, versus supportive therapy (ST), a reflective listening condition.                                                           Methods                     Eligible patients were aged 65+ and receiving systemic breast cancer treatment (e.g., chemotherapy, targeted therapies, or cyclin‐dependent kinase inhibitors). Patients were randomized to MAAT‐G or ST, both delivered over 10 individualized weekly sessions via videoconferencing by a trained clinician. For each intervention, we examined pre‐post changes in FACT‐Cog (primary outcome), COWA, HVLT‐R, BTACT, and CANTAB. We tested group differences via linear regression models with the arm as the main factor and relevant covariates. Participants also completed an exit interview to explore perceived cognitive benefits.                                                           Results                                            MAAT‐G maintained FACT‐Cog (pre = 89.9, post = 90.7,                       p                        = 0.711) and improved COWA (pre = 10.8, post = 11.9,                       p                        = 0.022) and CANTAB (pre = 18.3, post = 14.5,                       p                        = 0.037) scores. ST improved FACT‐Cog (pre = 91.3, post = 94.8,                       p                        = 0.096), COWA (pre = 11.5, post = 12.6,                       p                        = 0.008), and CANTAB (pre = 21.6, post = 15.6,                       p                        = 0.015) scores. Group comparisons were not statistically significant across outcomes (                       p                        &gt; 0.1), suggesting that intervention effects were similar for both MAAT‐G and ST. However, a greater proportion of MAAT‐G participants (96.6%) qualitatively expressed perceived cognitive benefit from the intervention, as compared to ST (55.2%,                       p                        = 0.002).                                                                                Conclusions                     Both interventions addressed CRCD by maintaining or improving cognitive function in older adults receiving systemic breast cancer treatment. In mixed‐methods analyses, a greater proportion of MAAT‐G patients described cognitive benefits.                                                           Trial Registration                                            The study was registered in                       ClinicalTrials.gov                       (NCT04230941)",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70883",
+        "doi": "10.1111/jgs.70883",
+        "url": "https://doi.org/10.1111/jgs.70883",
+        "title": "Use of High‐Quality Hospice Care Among Medicare Beneficiaries With Dementia: Association With Home Health Agency Quality",
+        "authors": [
+          "Ruonan Ding",
+          "Ming‐Ting Yang",
+          "Helena Temkin‐Greener",
+          "Shubing Cai"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Patients with dementia account for nearly half of hospice enrollments. However, hospice use and quality differ by race, ethnicity, and dual eligibility. Prior research has linked home health use to hospice enrollment, but little is known about whether home health agency (HHA) quality is associated with the quality of the hospice that patients subsequently enter, or whether differences in the use of higher‐quality hospices remain during this transition.                                                           Methods                     This cohort study linked 2021–2022 Medicare claims to publicly available datasets to assess the association between HHA and hospice quality among 70,290 Medicare fee‐for‐service beneficiaries with Alzheimer's disease and related dementias (ADRD) who transitioned from home health care to hospice in 2022. The outcome was hospice quality, measured by the average Consumer Assessment of Healthcare Providers and Systems (CAHPS) Hospice Survey score (higher quality if ≥ 82.5 [national median]). The independent variable was HHA quality, defined as whether the Patient Survey Star Rating was ≥ 3.5 stars. We estimated linear probability models with HHA random effects, adjusting for individual‐, agency‐, and county‐level covariates.                                                           Results                                            Beneficiaries receiving care from higher‐quality HHAs had an 18.9 percentage point higher adjusted probability of entering a higher‐quality hospice than those from lower‐quality HHAs (53.5% vs. 34.6%;                       p                        &lt; 0.01). The association was smaller with county fixed effects but remained significant across sensitivity analyses. Black, Hispanic, Asian, and dual‐eligible beneficiaries were less likely to enter higher‐quality hospices.                                                                                Conclusions                     Higher HHA quality was associated with entry into higher‐quality hospices among beneficiaries with ADRD. Improving HHA quality and addressing racial and socioeconomic differences may increase the use of higher‐quality hospice care for this population.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
         "fetched_from": "crossref"
       },
       {
@@ -62039,6 +62237,125 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1007/s40273-026-01696-z",
+        "doi": "10.1007/s40273-026-01696-z",
+        "url": "https://doi.org/10.1007/s40273-026-01696-z",
+        "title": "Cost-Effectiveness Analysis of Novel Add-on Cardiorenal-Protective Therapies in Type 2 Diabetes and Chronic Kidney Disease with Albuminuria: A US Payer Perspective",
+        "authors": [
+          "Haifa Alharbi",
+          "Ioana Popovici",
+          "Alexandra Perez",
+          "Yarelis Alvarado",
+          "Chong Kim",
+          "Patrick Sullivan"
+        ],
+        "abstract": "",
+        "source": "PharmacoEconomics",
+        "issn": "1170-7690",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag263",
+        "doi": "10.1093/aje/kwag263",
+        "url": "https://doi.org/10.1093/aje/kwag263",
+        "title": "Epidemic Forecasting: Lessons Learned from the SARS-CoV-2 Pandemic to Balance Accuracy, Feasibility, and Impact",
+        "authors": [
+          "Thomas Ferté",
+          "Vincent Thevenet",
+          "Xavier Hinaut",
+          "Pierrick Legrand",
+          "Dan Dutartre",
+          "Romain Griffier",
+          "Vianney Jouhet",
+          "Boris P Hejblum",
+          "Rodolphe Thiébaut"
+        ],
+        "abstract": "Abstract                   The COVID-19 pandemic highlighted the importance of reliable, real-time hospital forecasting. At Bordeaux University Hospital, we developed models to predict SARS-CoV-2-related hospitalizations 14 days in advance using integrated data sources. We identified six key lessons to guide future epidemic response: (1) Multimodal data improves accuracy; (2) Simple baseline models are essential for benchmarking and building trust; (3) Model and metric choices must align with decision goals which often means prioritizing absolute over relative metrics and beginning with simple models; (4) Prediction intervals should be provided to communicate the uncertainty associated with forecasts; (5) Real-world constraints such as computational cost, maintainability, and required expertise should guide model selection; (6) Forecasts must be contextualized and communicated carefully to policymakers. We advocate for a systems-level forecasting approach that balances accuracy, feasibility, and impact.",
+        "source": "American Journal of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag315",
+        "doi": "10.1093/aje/kwag315",
+        "url": "https://doi.org/10.1093/aje/kwag315",
+        "title": "Homicide in pregnant and postpartum versus nonpregnant and nonpostpartum populations 2020-2023: estimation of a rate ratio using a person-time framework",
+        "authors": [
+          "Claire R McNellan",
+          "Neal Marquez",
+          "Monica Alexander"
+        ],
+        "abstract": "Abstract                   We estimate the national homicide rate ratio between pregnant/postpartum and nonpregnant/nonpostpartum women accounting for person-time exposure, which prior studies overlooked. Applying a framework for descriptive epidemiology, we complete a retrospective analysis to estimate the pregnancy-associated homicide rate and estimate the national homicide rate ratio between pregnant/postpartum and nonpregnant/nonpostpartum populations for the period 2020-2023. We use National Vital Statistics System death, fetal death, birth, and Census Bureau data to identify the population at risk. We compare mortality rates and 95% confidence intervals overall and stratified by race, ethnicity, and age. Among the 20 913 273 pregnancies contributing person-time, there were 715 homicides. The relative homicide rate was 42% higher among nonpregnant/nonpostpartum compared to pregnant/postpartum populations. Pregnant/postpartum individuals aged 10–19 experienced higher homicide rates than their nonpregnant/nonpostpartum peers (homicide rate ratio 4.00; 95% CI 3.21-4.92). Homicide rate ratios between nonpregnant/nonpostpartum and pregnant/postpartum women calculated accounting for exposure time contradict previous estimates. Accurate comparison of mortality rates is essential to develop strategies protective against maternal mortality.",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag322",
+        "doi": "10.1093/aje/kwag322",
+        "url": "https://doi.org/10.1093/aje/kwag322",
+        "title": "On the Scale of Truncation in Inverse Probability of Treatment Weighting",
+        "authors": [
+          "Janie Coulombe"
+        ],
+        "abstract": "",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70150",
+        "doi": "10.1111/1468-0009.70150",
+        "url": "https://doi.org/10.1111/1468-0009.70150",
+        "title": "When Data Standards Meet Health‐System Implementation: What Asian‐Origin Disaggregation Reveals About Whole‐Person Health Needs",
+        "authors": [
+          "DHRUV KHURANA",
+          "MARYAH GARNER",
+          "GEOFFREY LEUNG",
+          "BIJAN SASANINIA",
+          "ANTHONY FIREK",
+          "SONAM KHURANA"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Granular race and ethnicity standards will not automatically improve equity measurement unless health systems preserve subgroup data across electronic health record (EHR) workflows, registration processes, and analytic reporting.                                                                                         In safety‐net screening data, aggregating Asian‐origin adults into a single category obscured clinically and operationally relevant differences in social, emotional, utilization‐related, self‐management, and lifestyle‐related needs.                                                                                         Residual “Other/unspecified” categories and loss of subgroup specificity as EHR taxonomies change should be treated as implementation‐quality signals, not merely analytic inconveniences or limitations.                                                                                                                                                                                        Context                     The 2024 revision to federal race and ethnicity data standards creates new expectations for granular demographic measurement. However, the policy value of disaggregation depends on whether health systems can preserve and use granular categories in routine data systems rather than collapsing them into broad aggregates. Asian‐origin populations provide a critical test case because they are often reported as a single category despite substantial subgroup heterogeneity.                                                           Methods                                            We conducted a cross‐sectional analysis of electronic health record (EHR)‐linked Whole                       PERSON                       Health Score data from adults with at least one complete assessment between August 2020 and June 2026 in a large safety‐net health system. Asian‐origin adults were classified as Filipino, South Asian, Chinese/Taiwanese, Vietnamese, Korean, Japanese/Okinawan, Other Southeast Asian, or Other/unspecified Asian using structured race labels documented across complete assessments. Analyses of domain scores, risk‐zone outcomes, and item‐level adverse indicators compared each subgroup with the traditional non‐Hispanic Asian aggregate among non‐Hispanic Asian adults and tested heterogeneity across subgroups within the full Asian‐origin cohort, adjusting for age, sex, payor category, and assessment year.                                                                                Findings                     Among 5,852 adults with Asian‐origin race labels and complete assessments, disaggregated analyses revealed substantial multidomain heterogeneity that was not visible in the traditional aggregate non‐Hispanic Asian category. The most consistent differences were observed in socioeconomic, emotional health, resource utilization, ownership/self‐management, and nutrition &amp; lifestyle domains. A large (30.8%) residual Other/unspecified Asian category and the identification of 111 additional Asian‐origin patients under cumulative rather than latest‐assessment classification showed that subgroup visibility depended not only on disaggregation itself, but also on whether race data were retained and carried forward across routine EHR workflows.                                                           Conclusions                     Granular race and ethnicity standards can improve equity measurement only when health systems preserve subgroup specificity in registration, EHR storage, analytic reporting, and care operations. For safety‐net systems, the implementation quality of demographic data infrastructure is central to whether revised standards produce actionable visibility rather than nominal compliance.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1001/jama.2025.16136",
         "doi": "10.1001/jama.2025.16136",
         "url": "https://doi.org/10.1001/jama.2025.16136",
@@ -62156,31 +62473,6 @@
         "subjects": [],
         "domains": [
           "healthReform"
-        ],
-        "firstSeen": "2026-12-15",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1111/1468-0009.70150",
-        "doi": "10.1111/1468-0009.70150",
-        "url": "https://doi.org/10.1111/1468-0009.70150",
-        "title": "When Data Standards Meet Health‐System Implementation: What Asian‐Origin Disaggregation Reveals About Whole‐Person Health Needs",
-        "authors": [
-          "DHRUV KHURANA",
-          "MARYAH GARNER",
-          "GEOFFREY LEUNG",
-          "BIJAN SASANINIA",
-          "ANTHONY FIREK",
-          "SONAM KHURANA"
-        ],
-        "abstract": "Policy Points                                                                                                                                         Granular race and ethnicity standards will not automatically improve equity measurement unless health systems preserve subgroup data across electronic health record (EHR) workflows, registration processes, and analytic reporting.                                                                                         In safety‐net screening data, aggregating Asian‐origin adults into a single category obscured clinically and operationally relevant differences in social, emotional, utilization‐related, self‐management, and lifestyle‐related needs.                                                                                         Residual “Other/unspecified” categories and loss of subgroup specificity as EHR taxonomies change should be treated as implementation‐quality signals, not merely analytic inconveniences or limitations.                                                                                                                                                                                        Context                     The 2024 revision to federal race and ethnicity data standards creates new expectations for granular demographic measurement. However, the policy value of disaggregation depends on whether health systems can preserve and use granular categories in routine data systems rather than collapsing them into broad aggregates. Asian‐origin populations provide a critical test case because they are often reported as a single category despite substantial subgroup heterogeneity.                                                           Methods                                            We conducted a cross‐sectional analysis of electronic health record (EHR)‐linked Whole                       PERSON                       Health Score data from adults with at least one complete assessment between August 2020 and June 2026 in a large safety‐net health system. Asian‐origin adults were classified as Filipino, South Asian, Chinese/Taiwanese, Vietnamese, Korean, Japanese/Okinawan, Other Southeast Asian, or Other/unspecified Asian using structured race labels documented across complete assessments. Analyses of domain scores, risk‐zone outcomes, and item‐level adverse indicators compared each subgroup with the traditional non‐Hispanic Asian aggregate among non‐Hispanic Asian adults and tested heterogeneity across subgroups within the full Asian‐origin cohort, adjusting for age, sex, payor category, and assessment year.                                                                                Findings                     Among 5,852 adults with Asian‐origin race labels and complete assessments, disaggregated analyses revealed substantial multidomain heterogeneity that was not visible in the traditional aggregate non‐Hispanic Asian category. The most consistent differences were observed in socioeconomic, emotional health, resource utilization, ownership/self‐management, and nutrition &amp; lifestyle domains. A large (30.8%) residual Other/unspecified Asian category and the identification of 111 additional Asian‐origin patients under cumulative rather than latest‐assessment classification showed that subgroup visibility depended not only on disaggregation itself, but also on whether race data were retained and carried forward across routine EHR workflows.                                                           Conclusions                     Granular race and ethnicity standards can improve equity measurement only when health systems preserve subgroup specificity in registration, EHR storage, analytic reporting, and care operations. For safety‐net systems, the implementation quality of demographic data infrastructure is central to whether revised standards produce actionable visibility rather than nominal compliance.",
-        "source": "The Milbank Quarterly",
-        "issn": "0887-378X",
-        "date": "2026-12-15",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "socialSecurity"
         ],
         "firstSeen": "2026-12-15",
         "fetched_from": "crossref"
@@ -117518,6 +117810,405 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1186/s12877-026-08769-w",
+        "doi": "10.1186/s12877-026-08769-w",
+        "url": "https://doi.org/10.1186/s12877-026-08769-w",
+        "title": "Online training interventions and e-learning platforms for informal caregivers of older people: a rapid review",
+        "authors": [
+          "Matteo Finco",
+          "Sara Santini",
+          "Giovanni Lamura",
+          "Stecy Yghemonos",
+          "Stefania Ilinca",
+          "Elizabeth Hanson"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08862-0",
+        "doi": "10.1186/s12877-026-08862-0",
+        "url": "https://doi.org/10.1186/s12877-026-08862-0",
+        "title": "Continuous long-acting benzodiazepine use and risk of dementia or Parkinson’s disease in older adults after traumatic brain injury: a nationwide cohort study",
+        "authors": [
+          "Meng-Wei Tsai",
+          "Yung-De Kuo",
+          "Tee-Tau Eric Nyam",
+          "Kuan-Chi Tu",
+          "Jhi-Joung Wang",
+          "Chung-Han Ho",
+          "Jinn-Rung Kuo"
+        ],
+        "abstract": "Abstract                                        Background                     Traumatic brain injury (TBI) in older adults is associated with long-term neurological vulnerability, including increased risks of dementia and Parkinson’s disease. Long-acting benzodiazepines (BZD) are frequently prescribed for sleep and neuropsychiatric symptoms, but the association between sustained use after TBI and subsequent neurodegenerative outcomes remains unclear. This study examined the association between continuous long-acting BZD use and subsequent dementia or Parkinson’s disease among older adults after TBI.                                                           Methods                     Using Taiwan’s National Health Insurance Research Database, we conducted a nationwide retrospective cohort study of patients aged 60 years or older with TBI during 2017–2021. Patients with pre-existing dementia or Parkinson’s disease were excluded. A 1-year landmark design was adopted, with long-acting BZD use assessed during the first year after TBI and outcome follow-up beginning at the landmark among patients who remained alive and free of dementia or Parkinson’s disease. Continuous use was defined as at least 28 consecutive days of treatment or cumulative use of at least 28 days with prescription gaps of no more than 7 days. Cox proportional hazards models estimated the association between continuous use and incident dementia or Parkinson’s disease, adjusting for demographic, socioeconomic, Charlson Comorbidity Index, vascular and neuropsychiatric comorbidities, sleep disorder and pre-injury BZD use.                                                           Results                     Among 15,951 long-acting BZD users, 4,524 were continuous users and 11,427 were non-continuous users. During a mean follow-up of 3.23 years, dementia or Parkinson’s disease occurred in 649 continuous users (14.35%) and 1,162 non-continuous users (10.17%). Continuous use was associated with a higher risk of the composite outcome (adjusted hazard ratio [AHR]: 1.44, 95% confidence interval [CI] 1.30–1.59). The association was also observed for dementia (AHR: 1.41, 95% CI 1.27–1.56) and Parkinson’s disease (AHR: 1.59, 95% CI 1.25–2.03) analysed separately.                                                           Conclusions                     Among older adults with TBI who remained alive and free of dementia or Parkinson’s disease at the 1-year landmark, continuous long-acting BZD use during the first post-injury year was associated with subsequent neurodegenerative diagnoses. However, residual confounding by injury severity and treatment indication, as well as reverse causation, cannot be excluded. These observational findings do not establish a causal relationship or a TBI-specific effect.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08854-0",
+        "doi": "10.1186/s12877-026-08854-0",
+        "url": "https://doi.org/10.1186/s12877-026-08854-0",
+        "title": "Prediction of 12-month post-discharge falls among hospitalised older adults with frailty or pre-frailty: a prospective two-centre development and independent external evaluation study",
+        "authors": [
+          "Haifang Zhou",
+          "Yudong Dong",
+          "Mengchi Li",
+          "Mingna Fan",
+          "Lumeng Lu",
+          "Rui Sun",
+          "Meihong Zhao",
+          "Yuxia Chen",
+          "Naicui Xu",
+          "Danni Yu",
+          "Xueyan Huang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag263",
+        "doi": "10.1093/aje/kwag263",
+        "url": "https://doi.org/10.1093/aje/kwag263",
+        "title": "Epidemic Forecasting: Lessons Learned from the SARS-CoV-2 Pandemic to Balance Accuracy, Feasibility, and Impact",
+        "authors": [
+          "Thomas Ferté",
+          "Vincent Thevenet",
+          "Xavier Hinaut",
+          "Pierrick Legrand",
+          "Dan Dutartre",
+          "Romain Griffier",
+          "Vianney Jouhet",
+          "Boris P Hejblum",
+          "Rodolphe Thiébaut"
+        ],
+        "abstract": "Abstract                   The COVID-19 pandemic highlighted the importance of reliable, real-time hospital forecasting. At Bordeaux University Hospital, we developed models to predict SARS-CoV-2-related hospitalizations 14 days in advance using integrated data sources. We identified six key lessons to guide future epidemic response: (1) Multimodal data improves accuracy; (2) Simple baseline models are essential for benchmarking and building trust; (3) Model and metric choices must align with decision goals which often means prioritizing absolute over relative metrics and beginning with simple models; (4) Prediction intervals should be provided to communicate the uncertainty associated with forecasts; (5) Real-world constraints such as computational cost, maintainability, and required expertise should guide model selection; (6) Forecasts must be contextualized and communicated carefully to policymakers. We advocate for a systems-level forecasting approach that balances accuracy, feasibility, and impact.",
+        "source": "American Journal of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag315",
+        "doi": "10.1093/aje/kwag315",
+        "url": "https://doi.org/10.1093/aje/kwag315",
+        "title": "Homicide in pregnant and postpartum versus nonpregnant and nonpostpartum populations 2020-2023: estimation of a rate ratio using a person-time framework",
+        "authors": [
+          "Claire R McNellan",
+          "Neal Marquez",
+          "Monica Alexander"
+        ],
+        "abstract": "Abstract                   We estimate the national homicide rate ratio between pregnant/postpartum and nonpregnant/nonpostpartum women accounting for person-time exposure, which prior studies overlooked. Applying a framework for descriptive epidemiology, we complete a retrospective analysis to estimate the pregnancy-associated homicide rate and estimate the national homicide rate ratio between pregnant/postpartum and nonpregnant/nonpostpartum populations for the period 2020-2023. We use National Vital Statistics System death, fetal death, birth, and Census Bureau data to identify the population at risk. We compare mortality rates and 95% confidence intervals overall and stratified by race, ethnicity, and age. Among the 20 913 273 pregnancies contributing person-time, there were 715 homicides. The relative homicide rate was 42% higher among nonpregnant/nonpostpartum compared to pregnant/postpartum populations. Pregnant/postpartum individuals aged 10–19 experienced higher homicide rates than their nonpregnant/nonpostpartum peers (homicide rate ratio 4.00; 95% CI 3.21-4.92). Homicide rate ratios between nonpregnant/nonpostpartum and pregnant/postpartum women calculated accounting for exposure time contradict previous estimates. Accurate comparison of mortality rates is essential to develop strategies protective against maternal mortality.",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag322",
+        "doi": "10.1093/aje/kwag322",
+        "url": "https://doi.org/10.1093/aje/kwag322",
+        "title": "On the Scale of Truncation in Inverse Probability of Treatment Weighting",
+        "authors": [
+          "Janie Coulombe"
+        ],
+        "abstract": "",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261515091",
+        "doi": "10.1177/13872877261515091",
+        "url": "https://doi.org/10.1177/13872877261515091",
+        "title": "Dementia with Lewy bodies from a gerontological perspective: A review of frailty, decision-making capacity, and care management",
+        "authors": [
+          "Hatice Selin Irmak",
+          "Şimal Taşkıran"
+        ],
+        "abstract": "Dementia with Lewy bodies (DLB) is the second most common neurodegenerative dementia after Alzheimer's disease (AD), yet it remains underrecognized and is frequently misdiagnosed as AD. Its heterogeneous presentation, clinical overlap with AD, and frequent coexistence with AD pathology contribute to delayed diagnosis, inappropriate treatment, and adverse outcomes in older adults. This narrative review synthesizes current evidence on the neuropathology, clinical and neuropsychological features, and differential diagnosis of DLB, with particular emphasis on its distinction from AD, including electroencephalographic findings that may serve as supportive biomarkers. It further examines the gerontological dimensions of DLB, including frailty, functional decline, falls, caregiver burden, quality of life, and decision-making capacity. Fluctuating cognition, early executive and visuospatial dysfunction, recurrent visual hallucinations, REM sleep behavior disorder, parkinsonism, and autonomic dysfunction have been associated with greater frailty, functional dependency, earlier institutionalization, higher caregiver burden, and reduced quality of life compared with AD. Marked neuroleptic sensitivity and diagnostic delay may further contribute to avoidable iatrogenic harm. Based on this evidence, a Gerontological Frailty and Systemic Model of DLB is proposed as a conceptual framework illustrating hypothesized pathways linking neuropathology, clinical manifestations, and gerontological outcomes. Recognizing DLB as a multidimensional gerontological syndrome, rather than solely a neurodegenerative dementia, may support earlier differentiation from AD, comprehensive geriatric assessment, individualized care planning, and future research on frailty trajectories and decision-making capacity in older adults.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261515115",
+        "doi": "10.1177/13872877261515115",
+        "url": "https://doi.org/10.1177/13872877261515115",
+        "title": "Sex, race, and ethnicity differences in the results and safety of FDA-approved anti-amyloid beta immunotherapies for Alzheimer's disease: A systematic review",
+        "authors": [
+          "Matias Cattani",
+          "Kristofer Harris",
+          "Livia Merrill",
+          "Eileen Whalen",
+          "Amanda Falk-Vargas",
+          "Harshali Patel",
+          "Maria Paula Maziero",
+          "Paul E. Schulz"
+        ],
+        "abstract": "Background                     Anti-amyloid-β (Aβ) immunotherapies, including donanemab, aducanumab, and lecanemab, slow cognitive decline in Alzheimer's disease (AD). However, treatment outcomes and adverse events stratified by sex, race, and ethnicity remain poorly understood. This systematic review examines the available evidence regarding differences between these demographics.                                                           Objective                     To describe sex-, race-, and ethnicity-specific differences in outcomes, results, and safety profiles reported in clinical trials and secondary analyses of FDA-approved anti-Aβ immunotherapies.                                                           Methods                     A systematic literature search conducted on September 23, 2025, identified 19 eligible studies.                                                           Results                     Donanemab demonstrated statistically significant cognitive efficacy trends in both men and women, whereas aducanumab and lecanemab showed statistically significant cognitive trends in men; however, it is unclear whether subgroup differences reflect true treatment effects or limited statistical power. Pharmacokinetic and amyloid clearance findings were generally consistent with cognitive outcomes. Adverse events, primarily amyloid-related imaging abnormalities, showed similar patterns in males and females. Analyses by race and ethnicity were limited, with most data derived from Japanese and Asian subgroups, for which evidence suggests generally comparable efficacy and safety outcomes relative to global trial populations.                                                           Conclusions                     Evidence regarding the influence of sex, race, and ethnicity on the efficacy and safety of anti-Aβ immunotherapies in early symptomatic AD remains limited. Thus, definitive conclusions are constrained by underrepresentation and limited statistical power. Future trials should enroll more diverse populations and incorporate prespecified subgroup analyses to better characterize demographic influences on treatment outcomes and to determine whether treatment strategies should be tailored for specific patient populations.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261515093",
+        "doi": "10.1177/13872877261515093",
+        "url": "https://doi.org/10.1177/13872877261515093",
+        "title": "SARS-CoV-2 infection and the risk of incident dementia: Epidemiological evidence and underlying mechanistic pathways",
+        "authors": [
+          "Sasha Mukhija",
+          "Arkansh Sharma",
+          "Priyanka Sinha",
+          "Rohan Bhukar",
+          "Benoît Jobin",
+          "Mark W. Albers"
+        ],
+        "abstract": "Background                     SARS-CoV-2 infection has been associated with persistent neurological sequelae, but the magnitude and modifiers of subsequent dementia risk remain uncertain.                                                           Objective                     To quantify the association between SARS-CoV-2 infection and incident dementia and examine differences by disease severity and age.                                                           Methods                     We systematically searched PubMed, Embase, Web of Science, Scopus, and medRxiv/bioRxiv for longitudinal studies published between January 2020 and October 2025. Eligible studies included adults without dementia at baseline, confirmed SARS-CoV-2 infection, a comparison group comprising uninfected individuals or patients with other respiratory infections, and incident dementia outcomes. Random-effects meta-analyses pooled risk ratios (RRs) and hazard ratios (HRs) separately, with subgroup analyses by hospitalization status and age (≥60/≥65 years).                                                           Results                     Twenty-four studies involving over 4 million patients met inclusion criteria. COVID-19 was associated with increased incident dementia risk (pooled HR 1.48, 95% CI 1.30–1.68; pooled RR 1.45, 95% CI 1.03–2.05). Hospitalized COVID-19 patients had higher risk than non-hospitalized patients (HR 1.89, 95% CI 1.28–2.81). An elevated risk was also observed among older adults (HR 1.64, 95% CI 1.43–1.89). Substantial heterogeneity across analyses reflected variability in study populations, outcome ascertainment, and follow-up duration.                                                           Conclusions                     COVID-19 is associated with increased incident dementia risk, particularly among older adults and hospitalized patients. These findings support long-term cognitive surveillance in high-risk populations and further research to clarify causality and identify effective preventive strategies.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261515293",
+        "doi": "10.1177/13872877261515293",
+        "url": "https://doi.org/10.1177/13872877261515293",
+        "title": "Linking saccadic dynamics to cognitive decline: Shortened saccades are related to impairment in CERAD delayed recall",
+        "authors": [
+          "Sanna Hannonen",
+          "Sami Andberg",
+          "Virve Kärkkäinen",
+          "Juha-Matti Lehtola",
+          "Toni Saari",
+          "Tuomo Hänninen",
+          "Laura Hokkanen",
+          "Minna Rusanen",
+          "Merja Hallikainen",
+          "Ville Leinonen",
+          "Kai Kaarniranta",
+          "Roman Bednarik",
+          "Anne M. Koivisto"
+        ],
+        "abstract": "Background                     A range of functional impairments in eye movements has been documented in Alzheimer's disease (AD) and other neurodegenerative disorders. Cognitive deficits associated with AD and mild cognitive impairment (MCI) are commonly reflected in neuropsychological tests measuring delayed memory, learning, verbal fluency, visuoconstructive abilities, and executive function.                                                           Objective                     This study aimed to validate eye-tracking (ET) parameters and examine their correlations with cognitive performance using the Consortium to Establish a Registry for Alzheimer's Disease Neuropsychological test Battery (CERAD-NB).                                                           Methods                     We recruited 34 cognitively healthy controls and 33 participants with MCI or AD. All underwent a neurological examination, the CERAD-NB, and a Clinical Dementia Rating interview. Fixation durations, saccade durations, and amplitudes were recorded using a Tobii TX300 display integrated with an ET unit during the computer-based King–Devick (KD) reading test. These parameters were then correlated with CERAD-NB subtest scores.                                                           Results                                            The key finding was that saccade duration showed significant correlations with several memory-related CERAD subtests, reflecting the amnestic deficits commonly observed in AD and MCI. Significant associations were found for Word List Delayed Recall (                       p                        = 0.028), Word List Delayed Recall % (                       p                        = 0.034), Visuoconstructional Recall % (                       p                        = 0.030), and the CERAD Global Memory Score (                       p                        = 0.049). No correlations were found with verbal fluency, naming, visuoconstruction or Mini-Mental State Examination scores.                                                                                Conclusions                     ET shows promise as a rapid and easy-to-use screening tool. Shortened saccades during the KD test correlate with the most sensitive CERAD subtests for detecting amnestic impairment.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261515294",
+        "doi": "10.1177/13872877261515294",
+        "url": "https://doi.org/10.1177/13872877261515294",
+        "title": "EEG power and connectivity in Alzheimer's and Parkinson's diseases: Parallel observations from independent public datasets",
+        "authors": [
+          "Hadi Jones",
+          "Chi Chung Alan Fung"
+        ],
+        "abstract": "Background                     Resting-state electroencephalography (EEG) has been extensively examined in Alzheimer's disease (AD) and Parkinson's disease (PD), yet side-by-side comparisons of disease-related patterns across independent public datasets remain constrained by differences in acquisition systems, reference montages, and preprocessing.                                                           Objective                     To perform a parallel re-analysis of two publicly available EEG datasets under a matched processing pipeline and to compare within-cohort patient–control patterns with residual differences between healthy control groups.                                                           Methods                     Two public EEG datasets were processed with selection of 14 common electrodes, identical artifact handling, and cohort-wise z-score normalization. Band power, pairwise correlation, and coherence were quantified. Conventional patient–control contrasts were supplemented by a direct comparison of the two healthy control groups and Cohen's d effect-size estimates for all three contrasts.                                                           Results                     Within each cohort, characteristic frequency- and region-specific differences between patients and their own controls were observed. However, residual differences between the two control groups were substantially larger than the corresponding patient–control effects for nearly all features (mean |d| ratios typically much less than 1; in almost no electrode or channel pair did the disease contrast exceed the control–control contrast).                                                           Conclusions                     These within-cohort patterns are retained as exploratory observations, while the magnitude of residual dataset effects indicates that cross-cohort interpretation and claims of transferable disease-specific EEG signatures are not supported. Fully harmonized multi-site recordings will be required before such markers can be evaluated for differential diagnosis of AD and PD.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261515380",
+        "doi": "10.1177/13872877261515380",
+        "url": "https://doi.org/10.1177/13872877261515380",
+        "title": "Patients with severe Alzheimer's disease display immediate cognitive gains and depressive symptom reduction following surgical lymphatic-venous anastomoses",
+        "authors": [
+          "Xinyu Gong",
+          "Renpeng Fang",
+          "Hongrui Lu",
+          "Ziying Wang",
+          "Bruno Hamish Unger",
+          "Lei Jin",
+          "Nils Otto",
+          "Maximilian Kueckelhaus",
+          "Jun Fang",
+          "Xiaodong Liu",
+          "Qingping Xie",
+          "Sheng Zhang",
+          "Jie Wang",
+          "Xiaodong Yang"
+        ],
+        "abstract": "Background                     Effective treatment options for Alzheimer's disease (AD) remain limited. Lymphatic-venous anastomosis (LVA) is a surgical approach aiming at cerebral waste clearance enhancement. Initial reports have hinted at a possible immediate effect of this surgical intervention.                                                           Objective                     This single-arm pre-post observational study aimed to evaluate the immediate effect of deep cervical LVA on clinical outcomes and biomarkers in 73 AD patients.                                                           Methods                                            This is a single-arm, pre-post observational study involving 73 AD patients who underwent LVA. A separate cohort of 78 non-surgical AD patients was included solely as a cross-sectional baseline reference to characterize the disease severity of the interventional group; these patients were not followed longitudinally and do not constitute a parallel control arm. Assessments were performed at baseline and immediately post-surgery (within 3 days), including cognitive-emotional scales [Mini-Mental State Examination (MMSE), Montreal Cognitive Assessment (MoCA), aggression, depression] and plasma biomarkers (pTau217, pTau181, Aβ                       42/40                       ratio).                                                                                Results                                            MMSE scores improved significantly from baseline to within 3 days post-LVA (                       p                        &lt; 0.001). MoCA scores also increased within 3 days (                       p                        = 0.002). Depressive symptoms decreased significantly immediately post-LVA (                       p                        = 0.002). Aggression scores were unchanged immediately post-LVA (                       p                        = 0.702). These findings represent exploratory observations requiring confirmation in controlled trials. For blood biomarkers, pTau217 showed no immediate change (                       p                        = 0.732); pTau181 showed no significant changes (immediate change                       p                        = 0.449); Aβ                       42/40                       showed no significant change immediately (                       p                        = 0.434). Post-operative pTau217 correlated negatively with both MMSE (                       r                        = −0.458,                       p                        = 0.008) and MoCA (                       r                        = −0.430,                       p                        = 0.014).                                                                                Conclusions                     LVA appeared safe in severe AD with short-term cognitive improvements, but findings are exploratory and require validation in sham-controlled trials.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261515382",
+        "doi": "10.1177/13872877261515382",
+        "url": "https://doi.org/10.1177/13872877261515382",
+        "title": "Carotid endothelial dysfunction in early Alzheimer's disease: Evidence and implications",
+        "authors": [
+          "Philippe Bonnin",
+          "Matthieu Piccoli",
+          "Jean-Sebastien Vidal",
+          "Tatiana Merkoulova Rainon",
+          "Samira Touahri",
+          "Nathalie Kubis",
+          "Olivier Hanon",
+          "Bernard I. Levy"
+        ],
+        "abstract": "Background                     Early detection of Alzheimer's disease (AD) remains critical as pathological changes precede symptom onset by years; reliable early biomarkers are still lacking. Experimental evidence highlights endothelial dysfunction as an early contributor to AD, preceding overt cognitive decline or amyloid-β accumulation.                                                           Objective                     To test whether endothelial dysfunction of the internal carotid artery (ICA) would serve as a prodromal indicator of AD.                                                           Methods                     In a clinical pilot study, we compared normoxic CO2-induced cerebrovascular reactivity (CO2-CVR)—a noninvasive index of cerebral endothelial function—in patients with biomarker-confirmed prodromal AD (age 80.4 ± 5.8 years, N = 21) versus age-matched patients with subjective cognitive impairment (age 78.6 ± 5.6 years, N = 18) reporting memory complaints without objective deficits (SCI). Assessments included neuropsychological testing, blood and cerebrospinal fluid biomarkers, and ultrasound-based CO2–CVR.                                                           Results                     Despite similar age and vascular risk profiles, AD patients showed impaired CO2-CVR, whereas SCI controls exhibited preserved reactivity (p &lt; 0.001). Endothelium-independent dilation after glyceryl trinitrate administration was similar in both groups, indicating preserved vascular smooth muscle function. Plasma endothelin and asymmetric dimethylarginine (ADMA), systemic endothelial markers, did not differ significantly.                                                           Conclusions                     Although certain of our SCI participants (who did not undergo lumbar puncture) may harbor preclinical AD, our findings implicate ICA endothelial dysfunction as a potential prodromal indicator and support CO2-CVR as a candidate early vascular biomarker. Larger, longitudinal studies are needed to establish the diagnostic and prognostic utility of carotid endothelial reactivity in at-risk populations and to evaluate its incorporation into AD risk stratification and prevention.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261515746",
+        "doi": "10.1177/13872877261515746",
+        "url": "https://doi.org/10.1177/13872877261515746",
+        "title": "Evaluating dementia risk reduction in the mindfulness-based blood pressure reduction randomized controlled trial using the LIBRA Index",
+        "authors": [
+          "Virginia Cafferky",
+          "Matthew M. Scarpaci",
+          "William C. Heindel",
+          "Eric B. Loucks"
+        ],
+        "abstract": "Background                     In the absence of a cure for Alzheimer's disease and related dementias, researchers are investigating prevention via modifiable risk factors. The Lifestyle for BRAin Health (LIBRA) index quantifies individuals’ preventive potential for dementia. Given its preliminary success, the Mindfulness-Based Blood Pressure Reduction program (MB-BP) could reduce dementia risk as quantified by the LIBRA index.                                                           Objective                     To evaluate the impact of MB-BP on cognitive function and dementia risk, as quantified by specific versions of the LIBRA index.                                                           Methods                     This is a secondary analysis of a randomized clinical trial with 201 participants randomized to receive either the MB-BP intervention (n = 101) or enhanced usual care control (n = 100) and then followed for 6 months. The primary outcome, an adapted LIBRA index score, is calculated using weighted continuous predictors, with higher scores corresponding to higher dementia risk.                                                           Results                                            At 6 months follow-up, MB-BP participants had modestly greater reduction in primary outcome LIBRA index scores than the control group (β = −0.15; p = 0.0979; Cohen's                       d                        = −0.46). Several secondary outcomes, specifically the individual LIBRA components, showed significant differences at 6 months for reductions in systolic blood pressure (β = −4.57, p = 0.0437; Cohen's                       d                        = −0.33), depression symptoms (β = −2.21, p = 0.0245; Cohen's                       d                        = −0.28), and sedentary behavior (β = −376.23, p = 0.0108; Cohen's                       d                        = −0.52) in MB-BP versus control.                                                                                Conclusions                     MB-BP may reduce dementia risk, as quantified by the LIBRA index score, via modifiable risk factors such as blood pressure, depression symptoms, and sedentary behavior.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261516442",
+        "doi": "10.1177/13872877261516442",
+        "url": "https://doi.org/10.1177/13872877261516442",
+        "title": "Defining regional tau-PET positivity cut points in atypical Alzheimer's disease",
+        "authors": [
+          "Neha Singh-Reilly",
+          "Amanda L. Tapia",
+          "Ryota Satoh",
+          "Jonathan Graff-Radford",
+          "Mary M. Machulda",
+          "Val J. Lowe",
+          "Keith A. Josephs",
+          "Jennifer L. Whitwell"
+        ],
+        "abstract": "Background                     Atypical clinical presentations of Alzheimer's disease (AD) are associated with heterogeneous patterns of cortical tau-PET uptake. However, current tau-PET positivity methods only quantify burden in the temporal lobe.                                                           Objective                     In this study, we aimed to develop a method to define tau-PET positivity based on the number of regions with abnormal tau uptake to allow us to account for regional heterogeneity and correctly classify cases with very focal patterns of tau uptake in atypical AD patients.                                                           Methods                                            In a cohort of 127 atypical AD (visual=68, language=39, motor=15, others=5) and 62 cognitively unimpaired (CU) individuals recruited by the Neurodegenerative Research Group, Mayo Clinic, we analyzed the median, 90                       th                       (P90) and 95                       th                       (P95) percentiles of tau-PET standard uptake value ratios to determine region-level cut-points across 65 regions using area under receiver operating characteristic (AUROC) analysis. We summed tau-PET positive regions within-person and used ROC analysis to determine how many tau-PET positive regions best differentiated atypical AD and CU.                                                                                Results                     Within-region cut-points to define tau-PET positivity yielded excellent AUROC (&gt;0.90), sensitivity (≥80%), and specificity (≥95%) for the P95 metric and better matched the gold standard visual reads. A cut point of &gt;3 tau + regions defined using the P95 metric did well at discriminating atypical AD from CU individuals and matched with visual inspection.                                                           Conclusions                     Hence, this method has the potential to aid patient diagnosis and help select tau-PET positive atypical AD patients for inclusion in clinical treatment trials as it allows determination of tau status regardless of uptake pattern.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261511201",
+        "doi": "10.1177/13872877261511201",
+        "url": "https://doi.org/10.1177/13872877261511201",
+        "title": "Exercise interventions and cognitive outcomes in dementia: A systematic review of randomized controlled trials",
+        "authors": [
+          "Yicheng Hu",
+          "Caroline Kilty",
+          "Jiaqi Guo"
+        ],
+        "abstract": "Background                     Physical exercise has been widely investigated as a non-pharmacological intervention that influences cognitive outcomes in people with dementia, particularly Alzheimer's disease, but the findings from randomized controlled trials (RCTs) remain inconsistent.                                                           Objective                     To systematically review RCT evidence on structured exercise interventions and cognitive outcomes in adults with dementia.                                                           Methods                     PubMed, CINAHL, and the Cochrane Library were searched for English-language RCTs published between January 2015 and May 2025. Trials evaluating supervised exercise interventions and validated cognitive outcomes in individuals with dementia were included. Risk of bias was assessed using RoB 2, and findings were synthesized narratively due to substantial heterogeneity.                                                           Results                     Eleven RCTs were included, with sample sizes ranging from 31 to 494 participants and intervention durations from 6 weeks to 12 months. Aerobic, strength-based, and multicomponent interventions did not show consistent improvements in global cognition when assessed using the MMSE, MoCA, and ADAS-Cog. Favorable effects on selected cognitive outcomes were nevertheless observed in several trials, including those evaluating Tai Chi, exergaming, balance-based exercise, and selected multicomponent programs.                                                           Conclusions                     Structured exercise interventions did not demonstrate consistent improvements in global cognition, although favorable effects were observed for selected cognitive outcomes. The overall findings suggest heterogeneous cognitive responses across exercise modalities and participants. Further studies using sensitive, domain-specific, and clinically meaningful outcomes are needed to clarify the cognitive effects of exercise in dementia.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08830-8",
         "doi": "10.1186/s12877-026-08830-8",
         "url": "https://doi.org/10.1186/s12877-026-08830-8",
@@ -117779,6 +118470,202 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1111/jgs.70892",
+        "doi": "10.1111/jgs.70892",
+        "url": "https://doi.org/10.1111/jgs.70892",
+        "title": "A Roadmap to Guide Planning and Implementing Deprescribing Using an N‐of‐1 Approach",
+        "authors": [
+          "Nagham J. Ailabouni",
+          "Christopher R. Freeman",
+          "Parag Goyal"
+        ],
+        "abstract": "ABSTRACT                   With populations aging worldwide, the prevalence of multimorbidity and polypharmacy is on the rise. Deprescribing has emerged as a strategy to address the risks associated with polypharmacy. Uptake of deprescribing into clinical practice remains limited due to various complex patient, prescriber, and system‐level barriers. N‐of‐1 trials, a type of within‐patient multiple crossover clinical trial designed to generate individualized evidence on treatment effects, could serve as a useful deprescribing implementation strategy. This strategy allows clinicians and patients to compare the continuation versus deprescribing of a medicine within an individual patient, generating real‐world patient‐centered data to inform shared decision‐making and therapeutic precision within the context of individual health priorities. Despite their potential promise, practical guidance on how to conduct deprescribing N‐of‐1 trials in clinical practice is limited to date. In this special article, we provide a rationale for deprescribing N‐of‐1 trials and a step‐by‐step roadmap using a hypothetical patient case. By facilitating personalized data‐driven shared‐decision making, N‐of‐1 trials could promote deprescribing and potentially improve health outcomes.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70891",
+        "doi": "10.1111/jgs.70891",
+        "url": "https://doi.org/10.1111/jgs.70891",
+        "title": "Meeting Trainees Where They Are: Leveraging Social Media for Geriatric Medicine Education and Recruitment",
+        "authors": [
+          "Kelly Cheung",
+          "Hayoung Ahn",
+          "Audrey Lam",
+          "Angela Yeh",
+          "Stephanie E. Rogers",
+          "Anita Chandra"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70878",
+        "doi": "10.1111/jgs.70878",
+        "url": "https://doi.org/10.1111/jgs.70878",
+        "title": "Improving Older Adults' Cognition During Active Breast Cancer Treatment: Pilot Phase\n                    <scp>II</scp>\n                    Randomized Trial",
+        "authors": [
+          "Allison Magnuson",
+          "Jeremy MacLaren Kelly",
+          "Heidi D'Aurizio",
+          "Robert J. Ferguson",
+          "Oscar Y. Franco‐Rocha",
+          "Jessica Bauer",
+          "Jessica Mortimer",
+          "Lucia Berkhof",
+          "Sofiia Hryniv",
+          "Grace DiGiovanni",
+          "Michael B. Sohn",
+          "Lu Wang",
+          "Lewis Mustian",
+          "Valerie Targia",
+          "Gary Morrow",
+          "Heidi Klepin",
+          "Feng Vankee Lin",
+          "Marsha Wittink",
+          "Lauren DeCaporale‐Ryan",
+          "Kassandra Scioli",
+          "Giselle Gomez Fuentes",
+          "Kimberly Parkhurst",
+          "Alissa Huston",
+          "Jason Zittel",
+          "Ajay Dhakal",
+          "Kah Poh Loh",
+          "Supriya Mohile",
+          "Michelle Janelsins"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Cancer‐related cognitive dysfunction (CRCD) is a common problem for older adults with breast cancer. However, interventions addressing CRCD in this population are scarce. We conducted a pilot Phase II randomized trial evaluating Memory and Attention Adaptation Training‐Geriatrics (MAAT‐G), a behavioral CRCD intervention for older adults, versus supportive therapy (ST), a reflective listening condition.                                                           Methods                     Eligible patients were aged 65+ and receiving systemic breast cancer treatment (e.g., chemotherapy, targeted therapies, or cyclin‐dependent kinase inhibitors). Patients were randomized to MAAT‐G or ST, both delivered over 10 individualized weekly sessions via videoconferencing by a trained clinician. For each intervention, we examined pre‐post changes in FACT‐Cog (primary outcome), COWA, HVLT‐R, BTACT, and CANTAB. We tested group differences via linear regression models with the arm as the main factor and relevant covariates. Participants also completed an exit interview to explore perceived cognitive benefits.                                                           Results                                            MAAT‐G maintained FACT‐Cog (pre = 89.9, post = 90.7,                       p                        = 0.711) and improved COWA (pre = 10.8, post = 11.9,                       p                        = 0.022) and CANTAB (pre = 18.3, post = 14.5,                       p                        = 0.037) scores. ST improved FACT‐Cog (pre = 91.3, post = 94.8,                       p                        = 0.096), COWA (pre = 11.5, post = 12.6,                       p                        = 0.008), and CANTAB (pre = 21.6, post = 15.6,                       p                        = 0.015) scores. Group comparisons were not statistically significant across outcomes (                       p                        &gt; 0.1), suggesting that intervention effects were similar for both MAAT‐G and ST. However, a greater proportion of MAAT‐G participants (96.6%) qualitatively expressed perceived cognitive benefit from the intervention, as compared to ST (55.2%,                       p                        = 0.002).                                                                                Conclusions                     Both interventions addressed CRCD by maintaining or improving cognitive function in older adults receiving systemic breast cancer treatment. In mixed‐methods analyses, a greater proportion of MAAT‐G patients described cognitive benefits.                                                           Trial Registration                                            The study was registered in                       ClinicalTrials.gov                       (NCT04230941)",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70883",
+        "doi": "10.1111/jgs.70883",
+        "url": "https://doi.org/10.1111/jgs.70883",
+        "title": "Use of High‐Quality Hospice Care Among Medicare Beneficiaries With Dementia: Association With Home Health Agency Quality",
+        "authors": [
+          "Ruonan Ding",
+          "Ming‐Ting Yang",
+          "Helena Temkin‐Greener",
+          "Shubing Cai"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Patients with dementia account for nearly half of hospice enrollments. However, hospice use and quality differ by race, ethnicity, and dual eligibility. Prior research has linked home health use to hospice enrollment, but little is known about whether home health agency (HHA) quality is associated with the quality of the hospice that patients subsequently enter, or whether differences in the use of higher‐quality hospices remain during this transition.                                                           Methods                     This cohort study linked 2021–2022 Medicare claims to publicly available datasets to assess the association between HHA and hospice quality among 70,290 Medicare fee‐for‐service beneficiaries with Alzheimer's disease and related dementias (ADRD) who transitioned from home health care to hospice in 2022. The outcome was hospice quality, measured by the average Consumer Assessment of Healthcare Providers and Systems (CAHPS) Hospice Survey score (higher quality if ≥ 82.5 [national median]). The independent variable was HHA quality, defined as whether the Patient Survey Star Rating was ≥ 3.5 stars. We estimated linear probability models with HHA random effects, adjusting for individual‐, agency‐, and county‐level covariates.                                                           Results                                            Beneficiaries receiving care from higher‐quality HHAs had an 18.9 percentage point higher adjusted probability of entering a higher‐quality hospice than those from lower‐quality HHAs (53.5% vs. 34.6%;                       p                        &lt; 0.01). The association was smaller with county fixed effects but remained significant across sensitivity analyses. Black, Hispanic, Asian, and dual‐eligible beneficiaries were less likely to enter higher‐quality hospices.                                                                                Conclusions                     Higher HHA quality was associated with entry into higher‐quality hospices among beneficiaries with ADRD. Improving HHA quality and addressing racial and socioeconomic differences may increase the use of higher‐quality hospice care for this population.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261515139",
+        "doi": "10.1177/13872877261515139",
+        "url": "https://doi.org/10.1177/13872877261515139",
+        "title": "Sex differences in the clinical efficacy of anti-amyloid monoclonal antibodies: A meta-analysis of phase III trials in Alzheimer's disease",
+        "authors": [
+          "Alberto Ferrari",
+          "Julie Novakova Martinkova",
+          "Helene Karcher",
+          "Laura Castro Aldrete",
+          "Mariapaola Barbato",
+          "Roberta Marongiu",
+          "Antonella Santuccione Chadha"
+        ],
+        "abstract": "We conducted a meta-analysis to determine whether male and female patients with Alzheimer's disease (AD) differ in their clinical response to anti-amyloid monoclonal antibodies (mAbs). We found that treatment benefit was consistently smaller in females across all endpoints. Female sex significantly moderated treatment response for Alzheimer's Disease Assessment Scale–Cognitive Subscale and Alzheimer's Disease Cooperative Study–Activities of Daily Living, with a similar trend for Clinical Dementia Rating-Sum of Boxes. This first meta-analysis of sex-disaggregated phase III immunotherapy data indicates that females derive less clinical benefit from anti-amyloid mAbs than males. These results highlight the need for the development of sex-specific therapeutic strategies for AD.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261507950",
+        "doi": "10.1177/13872877261507950",
+        "url": "https://doi.org/10.1177/13872877261507950",
+        "title": "Deriving harmonized global cognitive scores in the Dementia Risk Prediction Project: An application of multiple group item response theory alignment",
+        "authors": [
+          "Maxwell Mansolf",
+          "Elizabeth A. Peterson",
+          "Yaojie Wang",
+          "Rachel Zmora",
+          "Joanne M. Li",
+          "John J. Stephen",
+          "Denise Scholtens",
+          "Ciaran Kohli-Lynch",
+          "Sanaz Sedaghat",
+          "Katherine Giorgio",
+          "Alden L. Gross",
+          "Emily M. Briceño",
+          "Deborah A. Levine",
+          "Catherine Helmer",
+          "Stéphanie Debette",
+          "Aïcha Soumaré",
+          "M. Arfan Ikram",
+          "Sudha Seshadri",
+          "Claudia L. Satizabal",
+          "Jayandra J. Himali",
+          "Donald M. Lloyd-Jones",
+          "Lenore J. Launer",
+          "Zhiguang Li",
+          "Djass Mbangdadji",
+          "Farzaneh A. Sorond",
+          "Lihui Zhao",
+          "Oscar L. Lopez",
+          "Suzanne E. Judd",
+          "Jennifer J. Manly",
+          "Timothy M. Hughes",
+          "Vilmundur Gudnason",
+          "Allison E. Aiello",
+          "Alison Fohner",
+          "Archana Singh-Manoux",
+          "Michael Griswold",
+          "Norrina B. Allen"
+        ],
+        "abstract": "Background                     Pooling cognitive data across longitudinal cohorts to study Alzheimer's disease and related dementias (AD/ADRD) requires extensive harmonization to allow proper comparison across cohorts. However, cognitive ability is often measured differently across cohorts, complicating pooled analysis and harmonization efforts.                                            Objective:                       To derive global cognitive scores across the Dementia Risk Prediction Project (DRPP) consortium on a common metric.                                                                                Methods                     Cognitive data from 14 diverse DRPP cohorts were rigorously harmonized and calibrated to derive global cognitive scores that are comparable across the consortium. Scores were derived using item response theory alignment, allowing us to include all test types administered in the DRPP, including tests shared across studies and tests unique to each cohort. Alignment, external validity, and differential item functioning (DIF) analyses were used to evaluate score comparability across cohorts.                                                           Results                     We derived global cognitive scores for 572,013 participants using 1,114,281 cognitive testing records.                                                           Conclusions                     Global cognitive scores tended to decrease with age and advanced cardiovascular disease states, and increased with education, demonstrating initial evidence of external validity. Most scores consistently scaled across samples and overtime within the DRPP consortium. Follow-up analyses revealed some exceptions where scores did not appear to scale consistently, which may be due to DIF and/or construct drift. The global cognitive scores derived from this work are promising variables for use in future dementia risk prediction analyses.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1111/jgs.70880",
         "doi": "10.1111/jgs.70880",
         "url": "https://doi.org/10.1111/jgs.70880",
@@ -117939,6 +118826,60 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1186/s12877-026-08190-3",
+        "doi": "10.1186/s12877-026-08190-3",
+        "url": "https://doi.org/10.1186/s12877-026-08190-3",
+        "title": "Sleep disturbances in Taiwanese people with dementia: a nationwide survey of community-dwelling older adults",
+        "authors": [
+          "Hsin-Miao Wang",
+          "Sun-Wung Hsieh",
+          "Ling-Chun Huang",
+          "Ping-Song Chou",
+          "Hsiang-Ju Chung",
+          "Hui-Yi Liao",
+          "Chih-Cheng Hsu",
+          "Yuan-Han Yang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08746-3",
+        "doi": "10.1186/s12877-026-08746-3",
+        "url": "https://doi.org/10.1186/s12877-026-08746-3",
+        "title": "Effectiveness of an online empowerment-oriented psychoeducation program for family caregivers of community-dwelling older adults (PP-E): a randomized controlled trial",
+        "authors": [
+          "Marcus Yu Lung Chiu",
+          "Edwin Ka Hung Chung",
+          "Kin-Kit Li",
+          "Dannii Y. Yeung",
+          "Alice M. L. Chong",
+          "Jeffrey Sheung Yu Shing",
+          "Jeffrey Shu Ho Lui",
+          "Tit Wing Lo"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-14",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/aje/kwag318",
         "doi": "10.1093/aje/kwag318",
         "url": "https://doi.org/10.1093/aje/kwag318",
@@ -118063,60 +119004,6 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-14",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1186/s12877-026-08190-3",
-        "doi": "10.1186/s12877-026-08190-3",
-        "url": "https://doi.org/10.1186/s12877-026-08190-3",
-        "title": "Sleep disturbances in Taiwanese people with dementia: a nationwide survey of community-dwelling older adults",
-        "authors": [
-          "Hsin-Miao Wang",
-          "Sun-Wung Hsieh",
-          "Ling-Chun Huang",
-          "Ping-Song Chou",
-          "Hsiang-Ju Chung",
-          "Hui-Yi Liao",
-          "Chih-Cheng Hsu",
-          "Yuan-Han Yang"
-        ],
-        "abstract": "",
-        "source": "BMC Geriatrics",
-        "issn": "1471-2318",
-        "date": "2026-12-14",
-        "subjects": [],
-        "domains": [
-          "elderCare",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-15",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1186/s12877-026-08746-3",
-        "doi": "10.1186/s12877-026-08746-3",
-        "url": "https://doi.org/10.1186/s12877-026-08746-3",
-        "title": "Effectiveness of an online empowerment-oriented psychoeducation program for family caregivers of community-dwelling older adults (PP-E): a randomized controlled trial",
-        "authors": [
-          "Marcus Yu Lung Chiu",
-          "Edwin Ka Hung Chung",
-          "Kin-Kit Li",
-          "Dannii Y. Yeung",
-          "Alice M. L. Chong",
-          "Jeffrey Sheung Yu Shing",
-          "Jeffrey Shu Ho Lui",
-          "Tit Wing Lo"
-        ],
-        "abstract": "",
-        "source": "BMC Geriatrics",
-        "issn": "1471-2318",
-        "date": "2026-12-14",
-        "subjects": [],
-        "domains": [
-          "elderCare",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-15",
         "fetched_from": "crossref"
       },
       {
@@ -198424,6 +199311,138 @@
     ],
     "socialWork": [
       {
+        "id": "doi:10.1007/s10896-026-01214-x",
+        "doi": "10.1007/s10896-026-01214-x",
+        "url": "https://doi.org/10.1007/s10896-026-01214-x",
+        "title": "Surveil, Sanction, Repeat? Urban Families’ Intertwining Contacts with Child Welfare and the Criminal Legal System (A Brief Report)",
+        "authors": [
+          "Tasseli McKay",
+          "Gianna Campa"
+        ],
+        "abstract": "",
+        "source": "Journal of Family Violence",
+        "issn": "0885-7482",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1007/s10896-026-01212-z",
+        "doi": "10.1007/s10896-026-01212-z",
+        "url": "https://doi.org/10.1007/s10896-026-01212-z",
+        "title": "Circumstances of Suicides Involving Intimate Partner Problems: An Analysis of Gender Differences Among Immigrants in the United States",
+        "authors": [
+          "Jeongsuk Kim",
+          "Yein Yoon",
+          "Woojong Kim",
+          "Y. Joon Choi"
+        ],
+        "abstract": "",
+        "source": "Journal of Family Violence",
+        "issn": "0885-7482",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1007/s10896-026-01213-y",
+        "doi": "10.1007/s10896-026-01213-y",
+        "url": "https://doi.org/10.1007/s10896-026-01213-y",
+        "title": "Discursive Constructions of Male Victimhood in Intimate Partner Violence against Husbands in Pakistan",
+        "authors": [
+          "Umair Munir Hashmi",
+          "Wasan Khalid Ahmed",
+          "Mohammed Abdulgalil Abugohar",
+          "Hassam Ahmad Hashmi",
+          "Muhammad Yasir Malik",
+          "Muhammad Shahzad"
+        ],
+        "abstract": "",
+        "source": "Journal of Family Violence",
+        "issn": "0885-7482",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/10497315261515282",
+        "doi": "10.1177/10497315261515282",
+        "url": "https://doi.org/10.1177/10497315261515282",
+        "title": "General Digital Competence: Conceptualizing Health Social Workers’ Service Performance and Ethical Suitability",
+        "authors": [
+          "Ye'An Wang",
+          "Yixin Wu",
+          "Na Qin",
+          "Guanghuai Zheng"
+        ],
+        "abstract": "Purpose:                     This study psychometrically validated a DigComp-based scale of general digital competence among Chinese health social workers, evaluating criterion validity using service performance and ethical suitability.                     Method:                     Data from 1,735 licensed frontline practitioners in the China Social Work Longitudinal Study underwent split-sample factor analyses and covariate-adjusted criterion analyses.                     Results:                     The 11-item scale comprised critical information processing, digital social participation, technology-enabled collaborative intervention, and digital safety and protection, with acceptable fit (CFI = .934, RMSEA = .079). Information processing was positively associated with casework change and social participation with volunteer mobilization. Higher ethical suitability corresponded to higher competence, particularly digital safety.                     Discussion:                     By integrating technical and ethical perspectives, general digital competence can be understood as a multidimensional, ethically embedded practice capacity aligned with task contexts and professional goals, meriting continued item optimization across settings.",
+        "source": "Research on Social Work Practice",
+        "issn": "1049-7315",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/10497315261516758",
+        "doi": "10.1177/10497315261516758",
+        "url": "https://doi.org/10.1177/10497315261516758",
+        "title": "Barriers to Smart Hospital Outpatient Access Among Older Adults in China",
+        "authors": [
+          "Zheng Wang",
+          "Jing Feng",
+          "Yun Le",
+          "Siqi Luo",
+          "Xiaonan Feng"
+        ],
+        "abstract": "Purpose                     This study aims to examine accessibility barriers among older adult outpatients in digital-first smart hospital settings in China and derive conditional implications for medical social work practice.                                                           Method                     Semi-structured interviews with 76 outpatients aged 60 and older in tertiary hospitals across Shanghai, Jiangxi, and Inner Mongolia were analyzed using three-level thematic coding and cross-group comparison.                                                           Results                     Four barriers emerged: postarrival digital access, body–technology mismatch, hidden costs, and absent structured support. Cross-group comparison showed that a single advantage did not offset other disadvantages, that mismatch took different forms, that hidden costs were distributed differently, and that structured support was absent across age, education, and household registration.                                                           Discussion                     Accessibility frameworks require extension with regard to in-hospital digital accessibility, technology–capability fit, and hidden costs. These extensions inform social work assessment and point to conditional roles in psychosocial assessment, empowerment-oriented training, family coordination, and institutional feedback within a multiactor response.",
+        "source": "Research on Social Work Practice",
+        "issn": "1049-7315",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/10497315261515283",
+        "doi": "10.1177/10497315261515283",
+        "url": "https://doi.org/10.1177/10497315261515283",
+        "title": "Implementation Determinants of Community-Based Informal Dementia Caregiver Interventions: A Systematic Review",
+        "authors": [
+          "Xiaoyue Hu",
+          "Shijie Jing",
+          "Honglin Chen"
+        ],
+        "abstract": "Purpose:                     To synthesize implementation determinants of community-based interventions for informal caregivers of people with dementia and inform the translation of evidence-based caregiver support into routine community care.                     Method:                     Following PRISMA 2020, PubMed, CINAHL, Scopus, Web of Science Core Collection, and CENTRAL were searched from inception to May 2026. Thirty-five reports representing 23 trial families were included. Implementation findings were synthesized using the Consolidated Framework for Implementation Research (CFIR).                     Results:                     Facilitators included staff training and guidance, adaptable intervention design, interorganizational collaboration, and deliverers’ expertise. Barriers included competing caregiving responsibilities, limited engagement capacity, workload pressures, staffing shortages and turnover, and gaps in service provision.                     Discussion:                     Successful implementation depends on the fit between intervention demands, caregiver capacity, and available service resources. Understanding these determinants may support the translation of trial-tested interventions into sustainable community-based support for dementia caregivers. The findings provide guidance for adapting evidence-based caregiver interventions to routine community and social care settings.",
+        "source": "Research on Social Work Practice",
+        "issn": "1049-7315",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/bjsw/bcag317",
         "doi": "10.1093/bjsw/bcag317",
         "url": "https://doi.org/10.1093/bjsw/bcag317",
@@ -215282,10 +216301,10 @@
   },
   "totals": {
     "socialSecurity": 1660,
-    "elderCare": 1419,
-    "healthReform": 2075,
-    "agingHealth": 3128,
-    "socialWork": 730
+    "elderCare": 1426,
+    "healthReform": 2079,
+    "agingHealth": 3150,
+    "socialWork": 736
   },
   "feeds_ok": 41
 }
