@@ -1,8 +1,28 @@
 {
-  "date": "2026-12-16",
-  "fetched": "2026-12-16T12:40:51+00:00",
+  "date": "2026-12-17",
+  "fetched": "2026-12-17T07:31:30+00:00",
   "domains": {
     "socialSecurity": [
+      {
+        "id": "doi:10.1111/1468-0009.70155",
+        "doi": "10.1111/1468-0009.70155",
+        "url": "https://doi.org/10.1111/1468-0009.70155",
+        "title": "A New Hope",
+        "authors": [
+          "ALAN B. COHEN"
+        ],
+        "abstract": "",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1111/1468-0009.70150",
         "doi": "10.1111/1468-0009.70150",
@@ -26306,6 +26326,113 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag284",
+        "doi": "10.1093/gerona/glag284",
+        "url": "https://doi.org/10.1093/gerona/glag284",
+        "title": "Associations Between Circulating Metabolomic and Proteomic Biomarkers with Sarcopenia",
+        "authors": [
+          "Yanheng Zhang",
+          "Wenjing Sun",
+          "Jie Ding",
+          "Fengling Shao",
+          "Yu Zou",
+          "Jiantao Lin",
+          "Lei Sun",
+          "Guo-Liang Huang"
+        ],
+        "abstract": "Abstract                                        Background                     Sarcopenia is a growing public health concern. Identifying reliable blood-based biomarkers could facilitate risk screening, early diagnosis and intervention. This study aimed to investigate associations between plasma metabolomics and Olink proteomics markers with sarcopenia in Chinese adults.                                                           Methods                     This study was conducted with the China Kadoorie Biobank (CKB). Participants with metabolomics data and Olink proteomics data were analyzed using baseline survey data. Sarcopenia, based on the second resurvey data, was defined according to the Asian Working Group for Sarcopenia (AWGS) 2025 criteria. Logistic regression models were used to assess associations. Receiver operating characteristic (ROC) curves evaluated diagnostic and predictive performance.                                                           Results                     Circulating albumin, lactate, VEGFR-2, MCP-3, and ANGPT2 were identified as biomarkers associated with sarcopenia. Higher levels of albumin were associated with decreased risk of sarcopenia (OR = 0.73, 95%CI: 0.61-0.89, p = 0.002), while higher plasma levels of lactate were significantly associated with increased risk (OR = 1.29, 95%CI: 1.06-1.55, p = 0.01). Among Olink markers, VEGFR-2 and ANGPT2 were inversely associated with sarcopenia (OR = 0.62, 95%CI: 0.42-0.91, p = 0.014 for VEGFR-2, and OR = 0.54, 95%CI 0.33-0.86, p = 0.012 for ANGPT2), whereas MCP-3 demonstrated positive associations (OR = 1.70, 95%CI: 1.23-2.35, p &amp;lt; 0.001). ROC analysis revealed moderate diagnostic accuracy for the proteomic markers (AUC=0.869, 95%CI: 0.809-0.929) or the combination of metabolomic and proteomic markers (AUC=0.825, 95%CI: 0.748-0.901).                                                           Conclusions                     This study identified novel circulating biomarkers, particularly VEGFR-2 and ANGPT2, associated with sarcopenia in a large Chinese population. These findings provide novel insights into sarcopenia pathophysiology and highlight the potential of metabolomic and proteomic markers for sarcopenia screening and diagnosis.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08500-9",
+        "doi": "10.1186/s12877-026-08500-9",
+        "url": "https://doi.org/10.1186/s12877-026-08500-9",
+        "title": "Phenotypic aging of the muscle-fat-bone axis and reduced left ventricular mass in hospitalized older adults: a retrospective cohort study and a discriminative model",
+        "authors": [
+          "Shixian Zhou",
+          "Xinxiu Zhao",
+          "Liqian Xu",
+          "Jing Chen",
+          "ShunMei Huang",
+          "Xia Zhang",
+          "Yunmei Yang",
+          "Qin Zhang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08754-3",
+        "doi": "10.1186/s12877-026-08754-3",
+        "url": "https://doi.org/10.1186/s12877-026-08754-3",
+        "title": "Independent effects of tinnitus severity on cognitive, emotional, and sleep outcomes in older adults with controlled age-related hearing loss",
+        "authors": [
+          "Gurbet İpek ŞAHİN KAMIŞLI",
+          "Songül AKSOY"
+        ],
+        "abstract": "Abstract                                        Background                     Tinnitus is common among older adults with age-related hearing loss (ARHL) and has been linked to impaired sleep quality, depressive symptoms, and cognitive decline. However, whether tinnitus severity independently affects these outcomes, beyond age, hearing threshold, and educational level, remains unclear. This study examined the effects of tinnitus severity on cognitive, emotional, and sleep-related outcomes in older adults with controlled ARHL.                                                           Methods                                            In the final analysis a total of 144 older adults with ARHL were included the analysis and classified into mild (                       n                        = 66) and severe (                       n                        = 78) tinnitus groups based on Tinnitus Handicap Inventory (THI) scores. Cognitive function, depressive symptoms, and sleep quality were assessed using the Montreal Cognitive Assessment (MoCA), Beck Depression Inventory (BDI), and Pittsburgh Sleep Quality Index (PSQI). Between-group comparisons were performed using the Mann-Whitney U test with rank-biserial effect sizes (r). Rank-based ANCOVA (Quade’s method) was used to determine whether tinnitus severity independently affected each outcome after adjusting for age, pure tone audiometry, and educational level.                                                                                Results                                            The severe tinnitus group showed significantly higher PSQI (                       r                        = 0.30) and BDI scores (                       r                        = 0.71) and lower MoCA scores (                       r                        = 0.18); better-ear PTA did not differ between groups. After adjustment, tinnitus severity remained independently associated with BDI (F(1,139) = 139.71,                       p                       &lt;0.001, η²=0.501), PSQI (F(1,138) = 15.79,                       p                       &lt;0.001, η²=0.103), and MoCA scores (F(1,139) = 4.11,                       p                       =0.045, η²=0.029), with the tinnitus-sleep association further moderated by PTA (                       p                       =0.006). Educational level was the strongest predictor of MoCA scores (η²=0.284). Severe tinnitus was associated with poorer Delayed Recall and Memory Index scores after Bonferroni correction (both                       p                       &lt;0.01).                                                                                Conclusions                     Tinnitus severity independently predicts poorer emotional, sleep-related, and, to a lesser extent, cognitive outcomes in older adults with ARHL, beyond the influence of age, hearing threshold, and education—most strongly for depression, followed by sleep quality and memory-selective cognitive performance. These findings support tinnitus severity as a clinically meaningful, independent contributor to psychosocial burden in geriatric populations.                                                           Clinical trial number                     Not applicable",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08863-z",
+        "doi": "10.1186/s12877-026-08863-z",
+        "url": "https://doi.org/10.1186/s12877-026-08863-z",
+        "title": "A digitalised simple segmentation tool-informed discharge-planning pathway to improve coordinated service initiation among hospitalised older adults with frailty: protocol for a mixed-methods hybrid type 2 effectiveness-implementation study",
+        "authors": [
+          "Shenglin Zheng",
+          "Barbara Helen Rosario",
+          "Sean Shao Wei Lam",
+          "Ronald Wen Li Cheong",
+          "Ting-Yan Wang",
+          "Lin Cheng",
+          "Mihir Gandhi",
+          "Christopher Lien",
+          "Humaira’ Raihanah Binte Alfie Fadzil",
+          "Kok Yang Tan",
+          "Loong Mun Wong",
+          "David Bruce Matchar",
+          "Angelique Wei-Ming Chan"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-17",
         "fetched_from": "crossref"
       },
       {
@@ -62237,6 +62364,373 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1056/nejmoa2603021",
+        "doi": "10.1056/nejmoa2603021",
+        "url": "https://doi.org/10.1056/nejmoa2603021",
+        "title": "Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy",
+        "authors": [
+          "Ahmad Masri",
+          "Martin S. Maron",
+          "Ankit Bhatia",
+          "Maria Luisa Peña-Peña",
+          "Mark V. Sherrid",
+          "Estevao Lanna Figueiredo",
+          "Michael Arad",
+          "Roberto Barriales-Villa",
+          "Lubna Choudhury",
+          "Brian L. Claggett",
+          "Caroline J. Coats",
+          "Edileide de Barros Correia",
+          "Juan Pablo Costabel",
+          "Perry M. Elliott",
+          "Jorge E. Silva Enciso",
+          "Pablo Garcia-Pavia",
+          "Junbo Ge",
+          "Sheila M. Hegde",
+          "Gregory D. Lewis",
+          "Renato D. Lopes",
+          "Matthew W. Martinez",
+          "Mathew S. Maurer",
+          "Zi Michael Miao",
+          "Michelle Michels",
+          "Sumeet S. Mitter",
+          "Jesus E. Pino Moreno",
+          "Iacopo Olivotto",
+          "Anjali T. Owens",
+          "Steen H. Poulsen",
+          "Florian Rader",
+          "Ethan J. Rowin",
+          "P. Christian Schulze",
+          "Robert Sepp",
+          "Nikhil Sikand",
+          "Scott D. Solomon",
+          "John A. Spertus",
+          "Charles Teale",
+          "Xiaoyan Zhao",
+          "Punag H. Divanji",
+          "Stephen B. Heitner",
+          "Daniel L. Jacoby",
+          "Stuart Kupfer",
+          "Fady I. Malik",
+          "Joel Salazar-Mendiguchía",
+          "Amy Wohltman",
+          "Shu Zhuo",
+          "Carolyn Y. Ho"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmc2609139",
+        "doi": "10.1056/nejmc2609139",
+        "url": "https://doi.org/10.1056/nejmc2609139",
+        "title": "Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease",
+        "authors": [
+          "Abdoul Habib Beavogui",
+          "Seydou Doumbia",
+          "Mark Kieh",
+          "Bailah Leigh",
+          "Samba Sow",
+          "Edouard Lhomme",
+          "Safaa Ben-Farhat",
+          "Natasha Dubois-Cauwelaert",
+          "Céline Roy",
+          "Waly Diouf",
+          "Sesay Idrissa",
+          "Samba Diarra",
+          "Niouma Pascal Millimouno",
+          "Fatoumata Abdoulaye Diallo",
+          "Michael Kamara",
+          "Ilo Dicko",
+          "Stephen B. Kennedy",
+          "Hélène Espérou",
+          "Edward M. Choi",
+          "Ange-Marie D. Kpetigo",
+          "Eric D’Ortenzio",
+          "Alpha Diallo",
+          "Solange Lancrey-Javal",
+          "Benjamin Hamzé",
+          "Christine Schwimmer",
+          "Aurélie Wiedemann",
+          "Ahidjo Ayouba",
+          "Martine Peeters",
+          "H. Clifford Lane",
+          "Elisabeth Higgs",
+          "Deborah Watson-Jones",
+          "Yazdan Yazdanpanah",
+          "Brian Greenwood",
+          "Laura Richert",
+          "Yves Levy"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmc2610882",
+        "doi": "10.1056/nejmc2610882",
+        "url": "https://doi.org/10.1056/nejmc2610882",
+        "title": "Hepatopathic Brain Arteriovenous Malformations",
+        "authors": [
+          "Kevin Akeret",
+          "Benjamin Beyersdorf",
+          "Eric M. Cohen",
+          "Mohammad Hassan A. Noureldine",
+          "Faizan Kareem",
+          "Maxim Mokin",
+          "Zsolt Kulcsar",
+          "Waldo R. Guerrero",
+          "Menno R. Germans",
+          "Kunal Vakharia",
+          "Harry van Loveren",
+          "Luca Regli",
+          "Siviero Agazzi"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmc2612076",
+        "doi": "10.1056/nejmc2612076",
+        "url": "https://doi.org/10.1056/nejmc2612076",
+        "title": "Finerenone in Persons with Chronic Kidney Disease without Diabetes",
+        "authors": [],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmc2612296",
+        "doi": "10.1056/nejmc2612296",
+        "url": "https://doi.org/10.1056/nejmc2612296",
+        "title": "Weekly Survodutide Treatment of Adults with Obesity",
+        "authors": [],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmc2613618",
+        "doi": "10.1056/nejmc2613618",
+        "url": "https://doi.org/10.1056/nejmc2613618",
+        "title": "Blinatumomab in Pediatric Acute Lymphoblastic Leukemia",
+        "authors": [],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmcp2609888",
+        "doi": "10.1056/nejmcp2609888",
+        "url": "https://doi.org/10.1056/nejmcp2609888",
+        "title": "Polyendocrine Metabolic Ovarian Syndrome",
+        "authors": [
+          "Helena J. Teede"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmcpc2603187",
+        "doi": "10.1056/nejmcpc2603187",
+        "url": "https://doi.org/10.1056/nejmcpc2603187",
+        "title": "Case 36-2026: A 70-Year-Old Man with Hypertension and Acute Kidney Injury",
+        "authors": [
+          "David W. Goldstein",
+          "Nicole M. Wilson",
+          "Petra Simic",
+          "Flavia V. Castelino"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejme2610380",
+        "doi": "10.1056/nejme2610380",
+        "url": "https://doi.org/10.1056/nejme2610380",
+        "title": "Interpreting Aficamten in Nonobstructive Hypertrophic Cardiomyopathy — Should the “P” in P Value Stand for “Patient”?",
+        "authors": [
+          "Milind Y. Desai"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejme2613049",
+        "doi": "10.1056/nejme2613049",
+        "url": "https://doi.org/10.1056/nejme2613049",
+        "title": "Personal Neoantigens and Cancer",
+        "authors": [
+          "Edward F. Fritsch",
+          "Catherine J. Wu"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmicm2607708",
+        "doi": "10.1056/nejmicm2607708",
+        "url": "https://doi.org/10.1056/nejmicm2607708",
+        "title": "Skin Findings in Classic Ehlers–Danlos Syndrome",
+        "authors": [
+          "Yanyan Niu",
+          "Yan Lu"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmicm2608494",
+        "doi": "10.1056/nejmicm2608494",
+        "url": "https://doi.org/10.1056/nejmicm2608494",
+        "title": "Phyllodes Tumor of the Breast",
+        "authors": [
+          "Qianrui Xu",
+          "Xiangyun Zong"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmoa2612603",
+        "doi": "10.1056/nejmoa2612603",
+        "url": "https://doi.org/10.1056/nejmoa2612603",
+        "title": "Sevabertinib and Acquired Resistance in\n                    <i>HER2</i>\n                    -Mutant Non–Small-Cell Lung Cancer",
+        "authors": [
+          "Xiuning Le",
+          "Lin Wu",
+          "Gennaro Daniele",
+          "Tsung-Ying Yang",
+          "Shun Lu",
+          "Herbert Loong",
+          "Yuki Shinno",
+          "Lin Li",
+          "Silvia Novello",
+          "Yong Fang",
+          "Xiaorong Dong",
+          "Gerrina Ruiter",
+          "Jun Zhao",
+          "Nicolas Girard",
+          "Liyun Miao",
+          "Seigo Katakura",
+          "Kazumi Nishino",
+          "Ingel Demedts",
+          "Pasi A. Jänne",
+          "Koichi Goto",
+          "Hye Ryun Kim",
+          "Boon Cher Goh",
+          "Daniel S.W. Tan",
+          "Rui Li",
+          "Andreas Schlicker",
+          "Vadim Bernard-Gauthier",
+          "Paolo Grassi",
+          "Tae Min Kim",
+          "Arsela Prelaj"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1007/s40273-026-01696-z",
         "doi": "10.1007/s40273-026-01696-z",
         "url": "https://doi.org/10.1007/s40273-026-01696-z",
@@ -62328,6 +62822,249 @@
           "healthReform"
         ],
         "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.25119",
+        "doi": "10.1001/jama.2026.25119",
+        "url": "https://doi.org/10.1001/jama.2026.25119",
+        "title": "Evaluations for Asylum Seekers",
+        "authors": [
+          "George F. Longstreth"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.25122",
+        "doi": "10.1001/jama.2026.25122",
+        "url": "https://doi.org/10.1001/jama.2026.25122",
+        "title": "Evaluations for Asylum Seekers—Reply",
+        "authors": [
+          "Sondra S. Crosby",
+          "Karen B. Musalo",
+          "Michele Heisler"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26163",
+        "doi": "10.1001/jama.2026.26163",
+        "url": "https://doi.org/10.1001/jama.2026.26163",
+        "title": "<i>Healthy Dialogue</i>\n                    —Looking Back on Year 1 of the JAMA Network’s New Podcast",
+        "authors": [
+          "Derek C. Angus",
+          "Matthew B. O’Connor"
+        ],
+        "abstract": "The first year of the JAMA Network’s latest podcast is discussed by                     JAMA                     Senior Editor Derek C. Angus, MD, MPH, and                     JAMA                     and JAMA Network Editor in Chief Kirsten Bibbins-Domingo, PhD, MD, MAS, for this episode of the                     Healthy Dialogue                     podcast.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24542",
+        "doi": "10.1001/jama.2026.24542",
+        "url": "https://doi.org/10.1001/jama.2026.24542",
+        "title": "Kratom-Related Product Sales in Convenience Stores",
+        "authors": [
+          "Amy Mann",
+          "Holly Elser",
+          "Anna Lembke",
+          "Keith Humphreys",
+          "Mathew V. Kiang"
+        ],
+        "abstract": "This study describes kratom-related sales in US convenience stores between 2016 and 2026.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.20334",
+        "doi": "10.1001/jama.2026.20334",
+        "url": "https://doi.org/10.1001/jama.2026.20334",
+        "title": "Heavy Metal",
+        "authors": [
+          "Ted McMahon"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.22556",
+        "doi": "10.1001/jama.2026.22556",
+        "url": "https://doi.org/10.1001/jama.2026.22556",
+        "title": "Duffy Null–Associated Neutrophil Count",
+        "authors": [
+          "Lauren E. Merz",
+          "Nancy Berliner"
+        ],
+        "abstract": "This JAMA Insights discusses the Duffy null phenotype, a benign genetic variant associated with lower white blood cell and absolute neutrophil counts, and Duffy null–associated neutrophil count, including its reference ranges and management.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.20337",
+        "doi": "10.1001/jama.2026.20337",
+        "url": "https://doi.org/10.1001/jama.2026.20337",
+        "title": "“Heavy Metal”: Poetry and Healing the Toxicity of Trauma",
+        "authors": [
+          "Rafael Campo"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.25950",
+        "doi": "10.1001/jama.2026.25950",
+        "url": "https://doi.org/10.1001/jama.2026.25950",
+        "title": "Beyond Genetic Privacy—Illinois Leads the Way With Biomarker Information Protections",
+        "authors": [
+          "Jalayne J. Arias",
+          "Emily A. Largent",
+          "Rachel F. Buckley",
+          "Anya E. R. Prince"
+        ],
+        "abstract": "This Perspective discusses Illinois’ passage of an amendment to protect biomarker information, outlining how it ensures patient privacy and antidiscrimination protections from third parties as well as acknowledging its limitations.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26582",
+        "doi": "10.1001/jama.2026.26582",
+        "url": "https://doi.org/10.1001/jama.2026.26582",
+        "title": "Shame on Us",
+        "authors": [
+          "Arjun Gupta"
+        ],
+        "abstract": "In this narrative medicine essay, an oncologist describes a patient’s experience to highlight some of the limitations of the medical system, including the financial and logistic burdens thrust onto patients.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.28272",
+        "doi": "10.1001/jama.2026.28272",
+        "url": "https://doi.org/10.1001/jama.2026.28272",
+        "title": "What to Know About the New Cardiovascular Disease Prevention Guidelines",
+        "authors": [
+          "Jennifer Abbasi"
+        ],
+        "abstract": "This Medical News article discusses newly released guidelines on the primary prevention of atherosclerotic cardiovascular disease from the American College of Cardiology (ACC) and the American Heart Association (AHA).",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1377/hlthaff.2026.01637",
+        "doi": "10.1377/hlthaff.2026.01637",
+        "url": "https://doi.org/10.1377/hlthaff.2026.01637",
+        "title": "Growth In National Health Spending Continued At High Rates, Pushed Share Of GDP Higher In 2025",
+        "authors": [
+          "Anne B. Martin",
+          "Micah Hartman",
+          "Benjamin Washington",
+          "Aaron Catlin"
+        ],
+        "abstract": "",
+        "source": "Health Affairs",
+        "issn": "0278-2715",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70155",
+        "doi": "10.1111/1468-0009.70155",
+        "url": "https://doi.org/10.1111/1468-0009.70155",
+        "title": "A New Hope",
+        "authors": [
+          "ALAN B. COHEN"
+        ],
+        "abstract": "",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-17",
         "fetched_from": "crossref"
       },
       {
@@ -118209,6 +118946,161 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1093/gerona/glag284",
+        "doi": "10.1093/gerona/glag284",
+        "url": "https://doi.org/10.1093/gerona/glag284",
+        "title": "Associations Between Circulating Metabolomic and Proteomic Biomarkers with Sarcopenia",
+        "authors": [
+          "Yanheng Zhang",
+          "Wenjing Sun",
+          "Jie Ding",
+          "Fengling Shao",
+          "Yu Zou",
+          "Jiantao Lin",
+          "Lei Sun",
+          "Guo-Liang Huang"
+        ],
+        "abstract": "Abstract                                        Background                     Sarcopenia is a growing public health concern. Identifying reliable blood-based biomarkers could facilitate risk screening, early diagnosis and intervention. This study aimed to investigate associations between plasma metabolomics and Olink proteomics markers with sarcopenia in Chinese adults.                                                           Methods                     This study was conducted with the China Kadoorie Biobank (CKB). Participants with metabolomics data and Olink proteomics data were analyzed using baseline survey data. Sarcopenia, based on the second resurvey data, was defined according to the Asian Working Group for Sarcopenia (AWGS) 2025 criteria. Logistic regression models were used to assess associations. Receiver operating characteristic (ROC) curves evaluated diagnostic and predictive performance.                                                           Results                     Circulating albumin, lactate, VEGFR-2, MCP-3, and ANGPT2 were identified as biomarkers associated with sarcopenia. Higher levels of albumin were associated with decreased risk of sarcopenia (OR = 0.73, 95%CI: 0.61-0.89, p = 0.002), while higher plasma levels of lactate were significantly associated with increased risk (OR = 1.29, 95%CI: 1.06-1.55, p = 0.01). Among Olink markers, VEGFR-2 and ANGPT2 were inversely associated with sarcopenia (OR = 0.62, 95%CI: 0.42-0.91, p = 0.014 for VEGFR-2, and OR = 0.54, 95%CI 0.33-0.86, p = 0.012 for ANGPT2), whereas MCP-3 demonstrated positive associations (OR = 1.70, 95%CI: 1.23-2.35, p &amp;lt; 0.001). ROC analysis revealed moderate diagnostic accuracy for the proteomic markers (AUC=0.869, 95%CI: 0.809-0.929) or the combination of metabolomic and proteomic markers (AUC=0.825, 95%CI: 0.748-0.901).                                                           Conclusions                     This study identified novel circulating biomarkers, particularly VEGFR-2 and ANGPT2, associated with sarcopenia in a large Chinese population. These findings provide novel insights into sarcopenia pathophysiology and highlight the potential of metabolomic and proteomic markers for sarcopenia screening and diagnosis.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08500-9",
+        "doi": "10.1186/s12877-026-08500-9",
+        "url": "https://doi.org/10.1186/s12877-026-08500-9",
+        "title": "Phenotypic aging of the muscle-fat-bone axis and reduced left ventricular mass in hospitalized older adults: a retrospective cohort study and a discriminative model",
+        "authors": [
+          "Shixian Zhou",
+          "Xinxiu Zhao",
+          "Liqian Xu",
+          "Jing Chen",
+          "ShunMei Huang",
+          "Xia Zhang",
+          "Yunmei Yang",
+          "Qin Zhang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08754-3",
+        "doi": "10.1186/s12877-026-08754-3",
+        "url": "https://doi.org/10.1186/s12877-026-08754-3",
+        "title": "Independent effects of tinnitus severity on cognitive, emotional, and sleep outcomes in older adults with controlled age-related hearing loss",
+        "authors": [
+          "Gurbet İpek ŞAHİN KAMIŞLI",
+          "Songül AKSOY"
+        ],
+        "abstract": "Abstract                                        Background                     Tinnitus is common among older adults with age-related hearing loss (ARHL) and has been linked to impaired sleep quality, depressive symptoms, and cognitive decline. However, whether tinnitus severity independently affects these outcomes, beyond age, hearing threshold, and educational level, remains unclear. This study examined the effects of tinnitus severity on cognitive, emotional, and sleep-related outcomes in older adults with controlled ARHL.                                                           Methods                                            In the final analysis a total of 144 older adults with ARHL were included the analysis and classified into mild (                       n                        = 66) and severe (                       n                        = 78) tinnitus groups based on Tinnitus Handicap Inventory (THI) scores. Cognitive function, depressive symptoms, and sleep quality were assessed using the Montreal Cognitive Assessment (MoCA), Beck Depression Inventory (BDI), and Pittsburgh Sleep Quality Index (PSQI). Between-group comparisons were performed using the Mann-Whitney U test with rank-biserial effect sizes (r). Rank-based ANCOVA (Quade’s method) was used to determine whether tinnitus severity independently affected each outcome after adjusting for age, pure tone audiometry, and educational level.                                                                                Results                                            The severe tinnitus group showed significantly higher PSQI (                       r                        = 0.30) and BDI scores (                       r                        = 0.71) and lower MoCA scores (                       r                        = 0.18); better-ear PTA did not differ between groups. After adjustment, tinnitus severity remained independently associated with BDI (F(1,139) = 139.71,                       p                       &lt;0.001, η²=0.501), PSQI (F(1,138) = 15.79,                       p                       &lt;0.001, η²=0.103), and MoCA scores (F(1,139) = 4.11,                       p                       =0.045, η²=0.029), with the tinnitus-sleep association further moderated by PTA (                       p                       =0.006). Educational level was the strongest predictor of MoCA scores (η²=0.284). Severe tinnitus was associated with poorer Delayed Recall and Memory Index scores after Bonferroni correction (both                       p                       &lt;0.01).                                                                                Conclusions                     Tinnitus severity independently predicts poorer emotional, sleep-related, and, to a lesser extent, cognitive outcomes in older adults with ARHL, beyond the influence of age, hearing threshold, and education—most strongly for depression, followed by sleep quality and memory-selective cognitive performance. These findings support tinnitus severity as a clinically meaningful, independent contributor to psychosocial burden in geriatric populations.                                                           Clinical trial number                     Not applicable",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08863-z",
+        "doi": "10.1186/s12877-026-08863-z",
+        "url": "https://doi.org/10.1186/s12877-026-08863-z",
+        "title": "A digitalised simple segmentation tool-informed discharge-planning pathway to improve coordinated service initiation among hospitalised older adults with frailty: protocol for a mixed-methods hybrid type 2 effectiveness-implementation study",
+        "authors": [
+          "Shenglin Zheng",
+          "Barbara Helen Rosario",
+          "Sean Shao Wei Lam",
+          "Ronald Wen Li Cheong",
+          "Ting-Yan Wang",
+          "Lin Cheng",
+          "Mihir Gandhi",
+          "Christopher Lien",
+          "Humaira’ Raihanah Binte Alfie Fadzil",
+          "Kok Yang Tan",
+          "Loong Mun Wong",
+          "David Bruce Matchar",
+          "Angelique Wei-Ming Chan"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261514797",
+        "doi": "10.1177/13872877261514797",
+        "url": "https://doi.org/10.1177/13872877261514797",
+        "title": "Molecular mechanisms of osteopontin in Alzheimer's disease: A literature review",
+        "authors": [
+          "Jin-Ke Lv",
+          "Khemayanto Hidayat",
+          "Qian He",
+          "Hong-Zhen Du",
+          "Zhong-Xiao Wan",
+          "Jia-Ying Xu",
+          "Zeng-Ning Li",
+          "Li-Qiang Qin"
+        ],
+        "abstract": "Osteopontin (OPN), encoded by SPP1, is recurrently upregulated in plaque-associated myeloid populations in Alzheimer's disease (AD), but its biological significance remains incompletely understood. This review integrates evidence from human biomarker and postmortem studies, human-derived experimental systems, transgenic mouse models, and other cellular models to examine the involvement of OPN in AD-related processes. OPN is associated with heterogeneous plaque-associated microglial states, including CD11c                     +                     OPN                     +                     populations, and can signal through established receptors such as CD44 variants and integrins. OPN-associated cellular states also intersect functionally with broader microglial pathways involving TREM2, the TAM receptors Axl and MerTK, and CSF1R, although these proteins have not been established as direct OPN receptors. Proteolytic processing by thrombin, matrix metalloproteinases, proteasomes, and caspases generates structurally distinct OPN products with differing receptor-binding and biological properties, providing a possible basis for context-dependent effects. Experimental studies link OPN to phagocytic and inflammatory responses, complement-associated synaptic injury, neuronal stress, axonal growth, and metabolic regulation; however, many of these findings derive from non-human or non-AD systems, and direct causal relationships in human AD remain uncertain. Cerebrospinal fluid, plasma, and brain studies further associate altered OPN levels with cognitive impairment, amyloid and tau biomarker abnormalities, cerebrovascular pathology, and treatment-responsive myeloid states. Overall, OPN is best regarded as a context-dependent marker and possible modulator of immune, vascular, metabolic, and synaptic processes rather than a uniformly protective or pathogenic factor. Longitudinal human studies and proteoform-specific analytical methods are needed to establish its causal roles, incremental biomarker value, and whether particular OPN proteoforms or receptor interactions warrant therapeutic investigation.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261516445",
+        "doi": "10.1177/13872877261516445",
+        "url": "https://doi.org/10.1177/13872877261516445",
+        "title": "Antimicrobials inhibit cholinesterases associated with Alzheimer's disease pathology",
+        "authors": [
+          "Meghan K. Cash",
+          "Katrina Forrestall",
+          "Ian R. Pottie",
+          "Sultan Darvesh"
+        ],
+        "abstract": "Background                     Alzheimer's disease (AD) is marked by dementia, amyloid-β (Aβ) and tau neuropathology, and cholinergic dysfunction, with neuroinflammation and chronic infection also implicated. Acetylcholinesterase (AChE) and butyrylcholinesterase (BChE) exhibit altered biochemical properties, including inhibitor sensitivities, when associated with Aβ plaques in AD.                                                           Objective                     We investigated whether structurally diverse antimicrobials could inhibit brain cholinesterases associated with Aβ plaques or normal neural elements in AD.                                                           Methods                                            Histochemistry evaluated acyclovir (                       1                       ), oseltamivir (                       2                       ), amoxicillin (                       3                       ), nalidixic acid (                       4                       ), erythromycin (                       5                       ), dapsone (                       6                       ), fluconazole (                       11                       ), and rapamycin (                       12                       ) against cholinesterases in human AD brain tissues.                       In silico                       modeling of                       1–6                       ,                       11                       , and                       12                       , as well as antibiotics previously identified to inhibit plaque-bound cholinesterases (doxycycline (                       7                       ), minocycline (                       8                       ), rifampicin (                       9                       ), and bacitracin (                       10                       )), evaluated interactions with BChE and AChE.                                                                                Results                                            Compounds                       3                       ,                       4                       ,                       6                       , and                       11                       inhibited plaque-associated BChE and partially inhibited plaque-associated AChE with case-specific variability. Only                       6                       modestly inhibited normal neural BChE.                       1                       ,                       2                       ,                       5                       , and                       12                       did not inhibit brain cholinesterases.                       In silico                       studies suggested a potential binding region within the C-terminal oligomerization interface of both cholinesterases for antimicrobials                       3                       ,                       4                       , and                       6                       –                       11,                       which inhibited cholinesterases associated with plaques, as well as                       1                       and                       12,                       which did not inhibit cholinesterases.                                                                                Conclusions                     Several antimicrobials differentially inhibit cholinesterases associated with Aβ plaques and normal neural elements in brain tissues, supporting altered pharmacological properties of plaque-associated cholinesterases. Predicted allosteric sites within cholinesterase oligomerization interfaces may contribute to this differential inhibition. This property requires further exploration to develop next-generation AD therapies targeting cholinesterase allosteric sites.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08830-8",
         "doi": "10.1186/s12877-026-08830-8",
         "url": "https://doi.org/10.1186/s12877-026-08830-8",
@@ -118377,99 +119269,6 @@
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1177/13872877261511296",
-        "doi": "10.1177/13872877261511296",
-        "url": "https://doi.org/10.1177/13872877261511296",
-        "title": "Story-based long-term forgetting and pathology in autosomal dominant Alzheimer's disease",
-        "authors": [
-          "Isabel Solis",
-          "Ana Baena",
-          "Daisy T. Noriega-Makarskyy",
-          "Jason C. You",
-          "Averi Giudessi",
-          "Jairo E. Martinez",
-          "Meredith Rowe",
-          "Jorge Alcina",
-          "Catarina Tristão-Pereira",
-          "Vincent Malotaux",
-          "Bing He",
-          "Vivian Ku",
-          "Amanda Gonzalez",
-          "Lusiana Martinez",
-          "Nadeshka Ramirez Perez",
-          "Liliana Ramirez-Gomez",
-          "Marta Gonzalez Catalan",
-          "Daniel G. Saldana",
-          "Alice D. Lam",
-          "David Aguillon",
-          "Yakeel T. Quiroz"
-        ],
-        "abstract": "Identifying presymptomatic cognitive changes in Alzheimer's disease (AD) is essential. Long-term forgetting (LTF), the accelerated loss across delays, may reflect medial temporal lobe disruption. We examined LTF in cognitively unimpaired                     PSEN1                     E280A carriers (28 mutation carriers [MC], 24 non-carriers [NC]) using Logical Memory recall at Day 1 (20-min delay), Day 2, and Day 7. A subsample underwent amyloid and tau PET imaging. MC showed greater forgetting than NC across delays. Greater amyloid and entorhinal tau burden were associated with increased forgetting across delays in MC, with tau showing the strongest association; these associations were not observed in NC. These findings suggest that extended delay memory performance may help characterize subtle early memory dysfunction associated with emerging AD pathology in preclinical autosomal dominant AD.",
-        "source": "Journal of Alzheimer’s Disease",
-        "issn": "1387-2877",
-        "date": "2026-12-15",
-        "subjects": [],
-        "domains": [
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-15",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1177/13872877261511984",
-        "doi": "10.1177/13872877261511984",
-        "url": "https://doi.org/10.1177/13872877261511984",
-        "title": "Understanding social determinants of health and cognitive impairment risk in representative populations using machine learning: A HABS-HD study",
-        "authors": [
-          "Ibshar Khandakar",
-          "Kai Zhang",
-          "Leigh A. Johnson",
-          "Edna Patricia Mendoza",
-          "Lubnaa B. Abdullah",
-          "James Hall",
-          "Sid E. O'Bryant",
-          "Rajesh Nandy",
-          "Shanshan Wang",
-          "Nicole Phillips",
-          "Robert Barber",
-          "Zhengyang Zhou"
-        ],
-        "abstract": "Background                     This study examines the contributions of social determinants of health (SDoH)-related risk factors to cognitive impairment among Black/African Americans (B/AA), Mexican Americans (MA), and Non-Hispanic Whites (NHW) using machine learning.                                                           Objective                     To identify and compare the relative importance of SDoH-related risk factors associated with cognitive impairment among B/AA, MA, and NWH adults using eXtreme Gradient Boosting machine learning.                                                           Methods                     This study assessed 22 SDoH factors among 3838 participants from the Health and Aging Brain Study – Health Disparities (HABS-HD). A machine learning approach, eXtreme Gradient Boosting, was used to assess the importance of these risk factors on predicting cognitive impairment diagnosis.                                                           Results                     Household income was consistently among the top factors across all three groups, with lower household income associated with greater cognitive impairment. For the B/AA group, other leading factors included lower educational attainment, greater neighborhood disadvantage, and higher levels of worry, all of which were associated with cognitive impairment. For the MA group, the strongest factors were higher depressive symptoms, lower educational attainment, and fewer years living in the United States, each associated with cognitive impairment. For the NHW group, higher depressive symptoms and greater worry emerged as the most important factors associated with greater cognitive impairment.                                                           Conclusions                     Distinct patterns of important SDoH-related predictors associated with cognitive impairment were identified across the representative populations. The findings suggested varying levels of importance across the SDoH-related factors for cognitive impairment in the B/AA, MA, and NHW populations.",
-        "source": "Journal of Alzheimer’s Disease",
-        "issn": "1387-2877",
-        "date": "2026-12-15",
-        "subjects": [],
-        "domains": [
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-15",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1177/13872877261517378",
-        "doi": "10.1177/13872877261517378",
-        "url": "https://doi.org/10.1177/13872877261517378",
-        "title": "Machine learning and single-nucleus transcriptomics identify cell-type-specific expression alterations of a neuroinflammatory gene triad in Alzheimer's disease",
-        "authors": [
-          "Zhifei Wang",
-          "Xiangyu Jing",
-          "Aiguo Xue",
-          "Haiyu Mu",
-          "Jinlian Song",
-          "Linhao Zong"
-        ],
-        "abstract": "Background                     Alzheimer's disease (AD) is a prevalent neurodegenerative disorder, and neuroinflammation is increasingly recognized as a core driver of its pathogenesis. However, neuroinflammation-related expression markers associated with AD and their cell-type-specific roles remain incompletely characterized.                                                           Objective                     This study aimed to identify a robust neuroinflammation-related brain-tissue expression signature associated with AD and elucidate its potential roles in AD pathogenesis.                                                           Methods                     We analyzed transcriptomic datasets from AD patients and healthy controls to identify differentially expressed neuroinflammation-related genes (DENIGs). A nested cross-validation framework with feature selection confined within each fold was employed to screen candidate marker genes. Then, we constructed a nomogram for classification, performed single-nucleus transcriptome analyses, and examined gene expression by real-time quantitative PCR (qPCR) experiments in the cortex and hippocampus of AD model mice.                                                           Results                     Three candidate marker genes were identified: ADCYAP1, GFAP, and NPTX2. The nested cross-validation workflow achieved a mean AUC of 0.884, and the three-gene combined model showed high classification performance with AUC values of 0.901 in the training set and 0.825 and 0.864 in two external test sets. Single-nucleus transcriptomics revealed cell-type expression: NPTX2 in oligodendrocytes and excitatory neurons, GFAP in astrocytes, and ADCYAP1 in excitatory neurons. Subcluster analysis identified AD-associated subpopulations with altered expression of these genes. Mouse qPCR results were consistent with the direction of expression changes observed in the transcriptomic datasets.                                                           Conclusions                     This study identifies an AD-associated brain-tissue expression signature comprising ADCYAP1, GFAP, and NPTX2 and characterizes their cell-type-specific expression alterations, providing a basis for further mechanistic investigation and independent validation.",
-        "source": "Journal of Alzheimer’s Disease",
-        "issn": "1387-2877",
-        "date": "2026-12-15",
-        "subjects": [],
-        "domains": [
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-15",
-        "fetched_from": "crossref"
-      },
-      {
         "id": "doi:10.1111/jgs.70892",
         "doi": "10.1111/jgs.70892",
         "url": "https://doi.org/10.1111/jgs.70892",
@@ -118584,6 +119383,99 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261511296",
+        "doi": "10.1177/13872877261511296",
+        "url": "https://doi.org/10.1177/13872877261511296",
+        "title": "Story-based long-term forgetting and pathology in autosomal dominant Alzheimer's disease",
+        "authors": [
+          "Isabel Solis",
+          "Ana Baena",
+          "Daisy T. Noriega-Makarskyy",
+          "Jason C. You",
+          "Averi Giudessi",
+          "Jairo E. Martinez",
+          "Meredith Rowe",
+          "Jorge Alcina",
+          "Catarina Tristão-Pereira",
+          "Vincent Malotaux",
+          "Bing He",
+          "Vivian Ku",
+          "Amanda Gonzalez",
+          "Lusiana Martinez",
+          "Nadeshka Ramirez Perez",
+          "Liliana Ramirez-Gomez",
+          "Marta Gonzalez Catalan",
+          "Daniel G. Saldana",
+          "Alice D. Lam",
+          "David Aguillon",
+          "Yakeel T. Quiroz"
+        ],
+        "abstract": "Identifying presymptomatic cognitive changes in Alzheimer's disease (AD) is essential. Long-term forgetting (LTF), the accelerated loss across delays, may reflect medial temporal lobe disruption. We examined LTF in cognitively unimpaired                     PSEN1                     E280A carriers (28 mutation carriers [MC], 24 non-carriers [NC]) using Logical Memory recall at Day 1 (20-min delay), Day 2, and Day 7. A subsample underwent amyloid and tau PET imaging. MC showed greater forgetting than NC across delays. Greater amyloid and entorhinal tau burden were associated with increased forgetting across delays in MC, with tau showing the strongest association; these associations were not observed in NC. These findings suggest that extended delay memory performance may help characterize subtle early memory dysfunction associated with emerging AD pathology in preclinical autosomal dominant AD.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261511984",
+        "doi": "10.1177/13872877261511984",
+        "url": "https://doi.org/10.1177/13872877261511984",
+        "title": "Understanding social determinants of health and cognitive impairment risk in representative populations using machine learning: A HABS-HD study",
+        "authors": [
+          "Ibshar Khandakar",
+          "Kai Zhang",
+          "Leigh A. Johnson",
+          "Edna Patricia Mendoza",
+          "Lubnaa B. Abdullah",
+          "James Hall",
+          "Sid E. O'Bryant",
+          "Rajesh Nandy",
+          "Shanshan Wang",
+          "Nicole Phillips",
+          "Robert Barber",
+          "Zhengyang Zhou"
+        ],
+        "abstract": "Background                     This study examines the contributions of social determinants of health (SDoH)-related risk factors to cognitive impairment among Black/African Americans (B/AA), Mexican Americans (MA), and Non-Hispanic Whites (NHW) using machine learning.                                                           Objective                     To identify and compare the relative importance of SDoH-related risk factors associated with cognitive impairment among B/AA, MA, and NWH adults using eXtreme Gradient Boosting machine learning.                                                           Methods                     This study assessed 22 SDoH factors among 3838 participants from the Health and Aging Brain Study – Health Disparities (HABS-HD). A machine learning approach, eXtreme Gradient Boosting, was used to assess the importance of these risk factors on predicting cognitive impairment diagnosis.                                                           Results                     Household income was consistently among the top factors across all three groups, with lower household income associated with greater cognitive impairment. For the B/AA group, other leading factors included lower educational attainment, greater neighborhood disadvantage, and higher levels of worry, all of which were associated with cognitive impairment. For the MA group, the strongest factors were higher depressive symptoms, lower educational attainment, and fewer years living in the United States, each associated with cognitive impairment. For the NHW group, higher depressive symptoms and greater worry emerged as the most important factors associated with greater cognitive impairment.                                                           Conclusions                     Distinct patterns of important SDoH-related predictors associated with cognitive impairment were identified across the representative populations. The findings suggested varying levels of importance across the SDoH-related factors for cognitive impairment in the B/AA, MA, and NHW populations.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261517378",
+        "doi": "10.1177/13872877261517378",
+        "url": "https://doi.org/10.1177/13872877261517378",
+        "title": "Machine learning and single-nucleus transcriptomics identify cell-type-specific expression alterations of a neuroinflammatory gene triad in Alzheimer's disease",
+        "authors": [
+          "Zhifei Wang",
+          "Xiangyu Jing",
+          "Aiguo Xue",
+          "Haiyu Mu",
+          "Jinlian Song",
+          "Linhao Zong"
+        ],
+        "abstract": "Background                     Alzheimer's disease (AD) is a prevalent neurodegenerative disorder, and neuroinflammation is increasingly recognized as a core driver of its pathogenesis. However, neuroinflammation-related expression markers associated with AD and their cell-type-specific roles remain incompletely characterized.                                                           Objective                     This study aimed to identify a robust neuroinflammation-related brain-tissue expression signature associated with AD and elucidate its potential roles in AD pathogenesis.                                                           Methods                     We analyzed transcriptomic datasets from AD patients and healthy controls to identify differentially expressed neuroinflammation-related genes (DENIGs). A nested cross-validation framework with feature selection confined within each fold was employed to screen candidate marker genes. Then, we constructed a nomogram for classification, performed single-nucleus transcriptome analyses, and examined gene expression by real-time quantitative PCR (qPCR) experiments in the cortex and hippocampus of AD model mice.                                                           Results                     Three candidate marker genes were identified: ADCYAP1, GFAP, and NPTX2. The nested cross-validation workflow achieved a mean AUC of 0.884, and the three-gene combined model showed high classification performance with AUC values of 0.901 in the training set and 0.825 and 0.864 in two external test sets. Single-nucleus transcriptomics revealed cell-type expression: NPTX2 in oligodendrocytes and excitatory neurons, GFAP in astrocytes, and ADCYAP1 in excitatory neurons. Subcluster analysis identified AD-associated subpopulations with altered expression of these genes. Mouse qPCR results were consistent with the direction of expression changes observed in the transcriptomic datasets.                                                           Conclusions                     This study identifies an AD-associated brain-tissue expression signature comprising ADCYAP1, GFAP, and NPTX2 and characterizes their cell-type-specific expression alterations, providing a basis for further mechanistic investigation and independent validation.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-15",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-15",
         "fetched_from": "crossref"
       },
       {
@@ -216300,10 +217192,10 @@
     ]
   },
   "totals": {
-    "socialSecurity": 1660,
-    "elderCare": 1426,
-    "healthReform": 2079,
-    "agingHealth": 3150,
+    "socialSecurity": 1661,
+    "elderCare": 1430,
+    "healthReform": 2104,
+    "agingHealth": 3156,
     "socialWork": 736
   },
   "feeds_ok": 41
