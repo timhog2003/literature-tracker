@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "fetched": "2026-12-17T07:31:30+00:00",
+  "date": "2026-12-18",
+  "fetched": "2026-12-18T06:54:19+00:00",
   "domains": {
     "socialSecurity": [
       {
@@ -26248,6 +26248,239 @@
     ],
     "elderCare": [
       {
+        "id": "doi:10.1186/s12877-026-08855-z",
+        "doi": "10.1186/s12877-026-08855-z",
+        "url": "https://doi.org/10.1186/s12877-026-08855-z",
+        "title": "Validation and update of a checklist for identifying acute precipitating factors of delirium in older patients in acute care: a cross-sectional study",
+        "authors": [
+          "Yasmina Sekkat",
+          "Laura Arfaoui",
+          "Quentin Delannoy",
+          "Yonathan Freund",
+          "Prabakar Siva Vaittinada Ayar",
+          "Hélène Goulet",
+          "Florence Canouï-Poitrine",
+          "Carmelo Lafuente-Lafuente"
+        ],
+        "abstract": "Abstract                                        Background                     Conditions precipitating delirium in older people are often multiple. The IMDO checklist was developed to help clinicians systematically identify these precipitating factors during the initial assessment. The aim of this study was to assess its validity.                                                           Methods                     In this cross-sectional study, we enrolled patients aged &gt; 75 years who were admitted with delirium to several emergency departments and geriatric units. Each patient was initially assessed by two independent physicians using the IMDO checklist. A committee of three blinded geriatricians established a reference diagnosis of all precipitating factors for each patient. For each of the five categories of conditions included in the checklist, we assessed interrater reliability, as well as sensitivity and specificity for identifying precipitating factors. Finally, we assessed the feasibility of using the checklist in real-world clinical settings.                                                           Results                     A total of 79 patients were included (mean age 82.7 years, 50.6% women, median of 2 precipitating factors (range 0 to 5)). They were assessed by 104 physicians (55.8% emergency physicians, 28.9% hospitalists, 12.5% geriatricians). Interrater agreement ranged from 78 to 87%, and Kappa values varied between 0.53 (for a mixed group of “other acute diseases”) and 0.69 (for acute neurological disorders). Sensitivity for detecting infections (84%) and fluid and electrolyte disorders (85%) was good, although specificity was low (33% and 48%, respectively). Sensitivity was moderate for identifying acute neurological disorders (75%, specificity 77%) and low for drugs (50%) and “other diseases” (55%). Physicians reported that completing the checklist took an average of 5.3 min. Overall, 90% considered it easy to use, 27% felt that it had prompted them to consider precipitants they had not spontaneously thought of, and 50% stated that they would use it regularly. Following a detailed item-by-item analysis of the results, three checklist items were modified.                                                           Conclusions                     The IMDO checklist is reliable and easy to use, with good sensitivity for identifying frequent delirium precipitating factors during the initial assessment of older patients in acute care settings. Several items in the checklist have been updated.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08856-y",
+        "doi": "10.1186/s12877-026-08856-y",
+        "url": "https://doi.org/10.1186/s12877-026-08856-y",
+        "title": "Determinants of implementing social participation interventions for community-dwelling older adults with mild cognitive impairment: an exploratory qualitative study",
+        "authors": [
+          "Chi Zhang",
+          "Mengmeng Chen",
+          "Xiaoyang Li",
+          "Yinan Zhao",
+          "Hui Feng"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70887",
+        "doi": "10.1111/jgs.70887",
+        "url": "https://doi.org/10.1111/jgs.70887",
+        "title": "Fraud Enforcement, Care Continuity, and Health Equity in Medicare and Medicaid",
+        "authors": [
+          "Darren Liu"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08801-z",
+        "doi": "10.1186/s12877-026-08801-z",
+        "url": "https://doi.org/10.1186/s12877-026-08801-z",
+        "title": "Association between the C-reactive protein-to-hemoglobin ratio and all-cause mortality in older Japanese patients with dysphagia receiving long-term percutaneous endoscopic gastrostomy feeding or total parenteral nutrition: a retrospective cohort study",
+        "authors": [
+          "Qiukai Chen",
+          "Huibao Lyu",
+          "Yiting Zhang",
+          "Renzhe Lin",
+          "Zitian Luo",
+          "Sen Li",
+          "Huankai Zhang",
+          "Duo Yang",
+          "Longsheng Zhang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08847-z",
+        "doi": "10.1186/s12877-026-08847-z",
+        "url": "https://doi.org/10.1186/s12877-026-08847-z",
+        "title": "Can improved social health insurance reduce old-age poverty? an analysis of China’s supplementary high-cost illness insurance",
+        "authors": [
+          "Shiju Dong",
+          "Siqian Zhang",
+          "Jiajia Li"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08745-4",
+        "doi": "10.1186/s12877-026-08745-4",
+        "url": "https://doi.org/10.1186/s12877-026-08745-4",
+        "title": "Comparative associations of muscle mass, handgrip strength, and muscle quality indices with activity limitation and injury-related outcomes in older Korean adults: a nationally representative cross-sectional study",
+        "authors": [
+          "Sung-yeon Oh",
+          "Seo-ha Jeong",
+          "Jun-hyun Park",
+          "Jeong-woo Jeon",
+          "Yeon-gyo Nam"
+        ],
+        "abstract": "Abstract                                        Background                     Muscle mass and strength do not decline in parallel in older adults, and recent consensus statements have added muscle-specific strength (strength per unit of muscle mass) as a component of sarcopenia. Few studies have compared muscle mass, handgrip strength, and strength-per-mass muscle quality indices within one nationally representative sample. We compared their associations with activity limitation and injury in older Korean adults.                                                           Methods                                            This cross-sectional study used Korea National Health and Nutrition Examination Survey 2022–2024 data on adults aged ≥ 65 years (                       n                        = 4,085 for activity limitation; 3,965 for injury). Appendicular skeletal muscle mass (ASMM), its height-adjusted index (ASMI), maximum handgrip strength, and two muscle quality indices (handgrip strength relative to ASMM [MQI-ASMM] and to ASMI [MQI-ASMI]) were divided into sex-specific quartiles (Q4 as reference). Multivariable design-based logistic regression estimated odds ratios (ORs); discrimination was compared with survey-weighted areas under the curve (AUCs) and jackknife 95% CIs. Sensitivity analyses addressed missing covariates (multiple imputation), body-size adjustment, and stature.                                                                                Results                                            Neither ASMM nor ASMI was associated with either outcome, whereas lower handgrip strength and lower muscle quality indices were associated with higher odds of both (P for trend &lt; 0.001 to 0.036), mainly in the lowest quartiles. The lowest quartile of MQI-ASMM was associated with any injury (OR 2.23, 95% CI 1.47–3.39) and that of MQI-ASMI with activity limitation (OR 1.48, 95% CI 1.11–1.97); both were robust to multiple imputation and alternative body-size adjustment. No index improved discrimination of activity limitation (ΔAUC ≤ 0.009); for injury, MQI-ASMM (ΔAUC 0.038,                       P                        = 0.012), MQI-ASMI (0.028,                       P                        = 0.037), and handgrip strength (0.021,                       P                        = 0.039) improved on the covariate-only model, but the muscle quality indices did not differ from handgrip strength (                       P                        ≥ 0.14).                                                                                Conclusions                     Lower handgrip strength and lower strength-per-mass muscle quality indices, but not muscle mass, were associated with activity limitation and recent injury. The muscle quality indices showed the most consistent associations but did not discriminate either outcome better than handgrip strength, and part of their signal reflected the muscle mass denominator. These cross-sectional findings do not establish incremental value over handgrip strength; prospective validation is required before screening use.                                                           Clinical trial number                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08872-y",
+        "doi": "10.1186/s12877-026-08872-y",
+        "url": "https://doi.org/10.1186/s12877-026-08872-y",
+        "title": "Development and initial evaluation of an organizational health literacy instrument for older adults from client and provider perspectives",
+        "authors": [
+          "Yingge Tong",
+          "Huaxing Qin",
+          "Zhiqing Han",
+          "Jinwei Qian",
+          "Haolan Li",
+          "Fang Ye",
+          "Hangyan Du",
+          "Liyan Wu",
+          "Yixue Wu",
+          "Deqin Huang",
+          "Wenqian Cheng"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08878-6",
+        "doi": "10.1186/s12877-026-08878-6",
+        "url": "https://doi.org/10.1186/s12877-026-08878-6",
+        "title": "Neopterin-indexed immune activation and cognitive and functional impairment in older adults: a cross-sectional study",
+        "authors": [
+          "Kosuke Maehara",
+          "Yasuyuki Kakihana",
+          "Chinatsu Kamikokuryo",
+          "Kurumi Maehara",
+          "Mitsuhito Sato",
+          "Kenshin Shimono",
+          "Hirofumi Nakaoka",
+          "Hiroshi Ichinose",
+          "Shuhei Niiyama"
+        ],
+        "abstract": "Abstract                                        Background                     In older adults, poorer cognitive performance and dementia-related functional status have been associated with systemic immune activation. Neopterin, a marker of interferon-γ-mediated immune activation, has been linked to inflammation-related ageing processes; however, its relationship with both cognitive performance and dementia-related functional status remains incompletely understood. This study investigated the associations of neopterin-indexed immune activation with cognitive performance and dementia-related functional status in older adults.                                                           Methods                     In this cross-sectional study, global cognitive performance was assessed using the Hasegawa Dementia Scale–Revised (HDS-R), and dementia-related functional status was assessed using the Dementia Composite Score (DCS). Plasma neopterin and biopterin derivatives were measured, and the neopterin-to-total biopterin ratio (NP/tBP) was calculated as an index of immune activation. Multivariable linear regression models adjusted for age, sex, renal function, and systemic inflammation were used to examine associations between biomarkers and clinical outcomes.                                                           Results                     Higher NP levels were independently associated with greater dementia-related functional impairment and poorer global cognitive performance after adjustment for confounders. NP/tBP showed associations in the same direction in sensitivity analyses. Additional analyses restricted to long-term care facility residents yielded similar effect estimates for the primary NP associations.                                                           Conclusions                     Higher NP levels were independently associated with poorer cognitive performance and greater dementia-related functional impairment in older adults. These cross-sectional findings identify neopterin-related measures as candidate biomarkers warranting further prospective evaluation in relation to cognitive and functional status. Longitudinal studies are needed to determine temporality, predictive performance, and potential clinical utility.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08881-x",
+        "doi": "10.1186/s12877-026-08881-x",
+        "url": "https://doi.org/10.1186/s12877-026-08881-x",
+        "title": "Population pharmacokinetics and model-informed dosing strategy of teicoplanin in elderly patients: a multicenter, prospective study",
+        "authors": [
+          "Tingting Liu",
+          "Jionghe Wu",
+          "Yaping Yuan",
+          "Xiaomin Chen",
+          "Zeyang Li",
+          "Xueli Chen",
+          "Hongyun Zhang",
+          "Ximing Liang",
+          "Xiangqun Fang",
+          "Yun Cai",
+          "Hongxia Li"
+        ],
+        "abstract": "Abstract                                        Background                     Subtherapeutic exposures to teicoplanin are common in elderly patients, often resulting from inadequate dosing. This study aimed to establish a population pharmacokinetic (PopPK) model to guide dose optimization.                                                           Methods                     Elderly patients receiving teicoplanin from four medical centers were enrolled. A PopPK model was developed using NONMEM, and the probability of target attainment was evaluated via Monte Carlo simulations. The target trough concentration was set at ≥ 10 mg/L for mild/moderate infections and ≥ 20 mg/L for severe infections. A clinical set of elderly patients was enrolled for validation.                                                           Results                                            A total of 513 concentrations from 175 patients were included. The pharmacokinetics (PK) of teicoplanin were well described by a two-compartment model. The estimated parameters were a CL of 0.35 L/h, a central volume of distribution (Vc) of 95 L, and a peripheral volume of distribution (Vp) of 54.3 L. Simulation-based dosing recommendations are as follows: for mild/moderate infections, a loading dose of 10–12 mg/kg (q12h, 3 doses) followed by a maintenance dose of 5–8 mg/kg for the first 7 days and 4–6 mg/kg thereafter; for severe infections, a loading dose of 14–16 mg/kg (q12h, 3 doses) followed by a maintenance dose of 6–10 mg/kg for the first 7 days and 5–6 mg/kg thereafter. In the prospective validation cohort (                       n                        = 20), observed target attainment rates were 80%, 90%, and 95% on Days 3, 7, and 14, respectively.                                                                                Conclusions                     This study established a PopPK model and proposed a stepwise dosing strategy for teicoplanin in elderly patients. The strategy showed initial prospective support in patients with mild-to-moderate infections, whereas recommendations for severe infections remain simulation-based and require further prospective validation. Trial registration: Chinese Clinical Trial Registry, ChiCTR2100046811; registered on 28 May 2021.                                                           Clinical trial registration number                     ChiCTR2100046811; 28/5/2021.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08769-w",
         "doi": "10.1186/s12877-026-08769-w",
         "url": "https://doi.org/10.1186/s12877-026-08769-w",
@@ -26433,6 +26666,26 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70888",
+        "doi": "10.1111/jgs.70888",
+        "url": "https://doi.org/10.1111/jgs.70888",
+        "title": "Preparing Physicians for Medical Aid in Dying: An Opportunity for the Medical Profession",
+        "authors": [
+          "Carly Zapata"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
         "fetched_from": "crossref"
       },
       {
@@ -62731,6 +62984,284 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1001/jama.2026.20879",
+        "doi": "10.1001/jama.2026.20879",
+        "url": "https://doi.org/10.1001/jama.2026.20879",
+        "title": "Evolution of Medicine",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.27598",
+        "doi": "10.1001/jama.2026.27598",
+        "url": "https://doi.org/10.1001/jama.2026.27598",
+        "title": "Errors in Figure 3",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26080",
+        "doi": "10.1001/jama.2026.26080",
+        "url": "https://doi.org/10.1001/jama.2026.26080",
+        "title": "Cardiovascular Magnetic Resonance to Guide Defibrillator Implantation for LVEF",
+        "authors": [
+          "Christoph Gräni"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24162",
+        "doi": "10.1001/jama.2026.24162",
+        "url": "https://doi.org/10.1001/jama.2026.24162",
+        "title": "What Is Hypertrophic Cardiomyopathy?",
+        "authors": [
+          "Kristin L. Walter"
+        ],
+        "abstract": "This JAMA Patient Page describes the risk factors, symptoms, diagnosis, and treatment of hypertrophic cardiomyopathy.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26083",
+        "doi": "10.1001/jama.2026.26083",
+        "url": "https://doi.org/10.1001/jama.2026.26083",
+        "title": "Cardiovascular Magnetic Resonance to Guide Defibrillator Implantation for LVEF—Reply",
+        "authors": [
+          "Joseph B. Selvanayagam",
+          "Anand Ganesan",
+          "Graham S. Hillis"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.25944",
+        "doi": "10.1001/jama.2026.25944",
+        "url": "https://doi.org/10.1001/jama.2026.25944",
+        "title": "The Inflation Reduction Act’s Part D Cost-Sharing Changes and Oral Anticancer Drug Utilization",
+        "authors": [
+          "John K. Lin",
+          "Pengxiang Li",
+          "Xiudong Lei",
+          "Sunita M. Desai",
+          "Vrushabh P. Ladage",
+          "Jalpa A. Doshi"
+        ],
+        "abstract": "This study compares fill rates of insurer-approved prescriptions in 2025 with 2023 among Medicare beneficiaries with a new specialty oral anticancer prescription for solid tumors.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26036",
+        "doi": "10.1001/jama.2026.26036",
+        "url": "https://doi.org/10.1001/jama.2026.26036",
+        "title": "Policy Forcing Immigrants to Choose Health Care or a Green Card",
+        "authors": [
+          "Koeun Choi",
+          "Francesca Gany"
+        ],
+        "abstract": "This Viewpoint discusses the 2026 Public Charge Ground of Inadmissibility final rule that affects the health of immigrants and their access to health care.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26077",
+        "doi": "10.1001/jama.2026.26077",
+        "url": "https://doi.org/10.1001/jama.2026.26077",
+        "title": "Cardiovascular Magnetic Resonance to Guide Defibrillator Implantation for LVEF",
+        "authors": [
+          "Daniele Muser",
+          "David S. Frankel",
+          "Francis E. Marchlinski"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24620",
+        "doi": "10.1001/jama.2026.24620",
+        "url": "https://doi.org/10.1001/jama.2026.24620",
+        "title": "What Internet Surveys Can Tell Us About Health, Trust, and the Verification Gap",
+        "authors": [
+          "Roy Perlis"
+        ],
+        "abstract": "How people use and trust AI based on national surveys and chatbot conversations is discussed by JAMA+ AI Editor in Chief Roy Perlis, MD, MSc, and Katherine Ognyanova, PhD, a professor at the School of Communication and Information at Rutgers University, for this episode of the                     JAMA+ AI Conversations                     podcast.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag299",
+        "doi": "10.1093/aje/kwag299",
+        "url": "https://doi.org/10.1093/aje/kwag299",
+        "title": "Response to invited commentary: \"bringing spatial confounding into the causal inferential fold\"",
+        "authors": [
+          "Danyang Li",
+          "Maricela Cruz",
+          "Stephen J Mooney",
+          "Andrea J Cook",
+          "Jennifer F Bobb"
+        ],
+        "abstract": "",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag310",
+        "doi": "10.1093/aje/kwag310",
+        "url": "https://doi.org/10.1093/aje/kwag310",
+        "title": "Incidence of physician-diagnosed depression attributable to psychosocial stressors at work",
+        "authors": [
+          "Ana Paula Bruno Pena-Gralle",
+          "Mathilde Lavigne-Robichaud",
+          "Mahée Gilbert-Ouimet",
+          "Chantal Brisson",
+          "Flore Konan",
+          "Hélène Sultan-Taïeb",
+          "Caroline Biron",
+          "Clermont E Dionne",
+          "Sophie Lauzier",
+          "Alain Lesage",
+          "Elizabeth Maunsell",
+          "Isabelle Niedhammer",
+          "Michel Vézina",
+          "Alain Milot",
+          "Denis Talbot",
+          "Xavier Trudel"
+        ],
+        "abstract": "Abstract                   Psychosocial stressors at work from the job strain and effort-reward imbalance (ERI) models are associated with the risk of depression in prospective studies and meta-analyses. However, no previous prospective cohort study has estimated the fraction of incident physician-diagnosed depression events attributable to these stressors. This prospective cohort study included 6523 white-collar workers free of depression at baseline. Psychosocial stressors at work were assessed using validated measures of job strain and ERI. Incident depression events over 3 years were identified in health administrative databases with universal coverage. Attributable fractions (AFs) were estimated using the Kaplan–Meier method and adjusted for age, sex, household income, marital status, presence of children in the household, personality type, and stressful life events. Adjusted AFs of physician-diagnosed depression were 19.9% (95% CI 7.6–32.3) for job strain and 20.7% (95% CI 6.3–35.1) for ERI. Combined exposure to both stressors accounted for 24.0% (95% CI 4.4–43.7) of incident depression events. Our findings suggest that a substantial proportion of incident depression events is attributable to psychosocial stressors at work. Workplace interventions targeting both job strain and ERI may contribute to reducing the burden of depression.",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/hsw/hlag054",
+        "doi": "10.1093/hsw/hlag054",
+        "url": "https://doi.org/10.1093/hsw/hlag054",
+        "title": "Cultural Humility as an Equity Framework: A Call to Action for Social Work Practice with Latino/a/x Communities",
+        "authors": [
+          "Damaris Santiago",
+          "Monica L Woodard",
+          "Portia L Cole"
+        ],
+        "abstract": "",
+        "source": "Health &amp; Social Work",
+        "issn": "0360-7283",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "socialWork",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70155",
+        "doi": "10.1111/1468-0009.70155",
+        "url": "https://doi.org/10.1111/1468-0009.70155",
+        "title": "A New Hope",
+        "authors": [
+          "ALAN B. COHEN"
+        ],
+        "abstract": "",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1007/s40273-026-01696-z",
         "doi": "10.1007/s40273-026-01696-z",
         "url": "https://doi.org/10.1007/s40273-026-01696-z",
@@ -63043,26 +63574,6 @@
         "subjects": [],
         "domains": [
           "healthReform"
-        ],
-        "firstSeen": "2026-12-17",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1111/1468-0009.70155",
-        "doi": "10.1111/1468-0009.70155",
-        "url": "https://doi.org/10.1111/1468-0009.70155",
-        "title": "A New Hope",
-        "authors": [
-          "ALAN B. COHEN"
-        ],
-        "abstract": "",
-        "source": "The Milbank Quarterly",
-        "issn": "0887-378X",
-        "date": "2026-12-16",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "socialSecurity"
         ],
         "firstSeen": "2026-12-17",
         "fetched_from": "crossref"
@@ -118547,6 +119058,298 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1186/s12877-026-08855-z",
+        "doi": "10.1186/s12877-026-08855-z",
+        "url": "https://doi.org/10.1186/s12877-026-08855-z",
+        "title": "Validation and update of a checklist for identifying acute precipitating factors of delirium in older patients in acute care: a cross-sectional study",
+        "authors": [
+          "Yasmina Sekkat",
+          "Laura Arfaoui",
+          "Quentin Delannoy",
+          "Yonathan Freund",
+          "Prabakar Siva Vaittinada Ayar",
+          "Hélène Goulet",
+          "Florence Canouï-Poitrine",
+          "Carmelo Lafuente-Lafuente"
+        ],
+        "abstract": "Abstract                                        Background                     Conditions precipitating delirium in older people are often multiple. The IMDO checklist was developed to help clinicians systematically identify these precipitating factors during the initial assessment. The aim of this study was to assess its validity.                                                           Methods                     In this cross-sectional study, we enrolled patients aged &gt; 75 years who were admitted with delirium to several emergency departments and geriatric units. Each patient was initially assessed by two independent physicians using the IMDO checklist. A committee of three blinded geriatricians established a reference diagnosis of all precipitating factors for each patient. For each of the five categories of conditions included in the checklist, we assessed interrater reliability, as well as sensitivity and specificity for identifying precipitating factors. Finally, we assessed the feasibility of using the checklist in real-world clinical settings.                                                           Results                     A total of 79 patients were included (mean age 82.7 years, 50.6% women, median of 2 precipitating factors (range 0 to 5)). They were assessed by 104 physicians (55.8% emergency physicians, 28.9% hospitalists, 12.5% geriatricians). Interrater agreement ranged from 78 to 87%, and Kappa values varied between 0.53 (for a mixed group of “other acute diseases”) and 0.69 (for acute neurological disorders). Sensitivity for detecting infections (84%) and fluid and electrolyte disorders (85%) was good, although specificity was low (33% and 48%, respectively). Sensitivity was moderate for identifying acute neurological disorders (75%, specificity 77%) and low for drugs (50%) and “other diseases” (55%). Physicians reported that completing the checklist took an average of 5.3 min. Overall, 90% considered it easy to use, 27% felt that it had prompted them to consider precipitants they had not spontaneously thought of, and 50% stated that they would use it regularly. Following a detailed item-by-item analysis of the results, three checklist items were modified.                                                           Conclusions                     The IMDO checklist is reliable and easy to use, with good sensitivity for identifying frequent delirium precipitating factors during the initial assessment of older patients in acute care settings. Several items in the checklist have been updated.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08856-y",
+        "doi": "10.1186/s12877-026-08856-y",
+        "url": "https://doi.org/10.1186/s12877-026-08856-y",
+        "title": "Determinants of implementing social participation interventions for community-dwelling older adults with mild cognitive impairment: an exploratory qualitative study",
+        "authors": [
+          "Chi Zhang",
+          "Mengmeng Chen",
+          "Xiaoyang Li",
+          "Yinan Zhao",
+          "Hui Feng"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70887",
+        "doi": "10.1111/jgs.70887",
+        "url": "https://doi.org/10.1111/jgs.70887",
+        "title": "Fraud Enforcement, Care Continuity, and Health Equity in Medicare and Medicaid",
+        "authors": [
+          "Darren Liu"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08801-z",
+        "doi": "10.1186/s12877-026-08801-z",
+        "url": "https://doi.org/10.1186/s12877-026-08801-z",
+        "title": "Association between the C-reactive protein-to-hemoglobin ratio and all-cause mortality in older Japanese patients with dysphagia receiving long-term percutaneous endoscopic gastrostomy feeding or total parenteral nutrition: a retrospective cohort study",
+        "authors": [
+          "Qiukai Chen",
+          "Huibao Lyu",
+          "Yiting Zhang",
+          "Renzhe Lin",
+          "Zitian Luo",
+          "Sen Li",
+          "Huankai Zhang",
+          "Duo Yang",
+          "Longsheng Zhang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08847-z",
+        "doi": "10.1186/s12877-026-08847-z",
+        "url": "https://doi.org/10.1186/s12877-026-08847-z",
+        "title": "Can improved social health insurance reduce old-age poverty? an analysis of China’s supplementary high-cost illness insurance",
+        "authors": [
+          "Shiju Dong",
+          "Siqian Zhang",
+          "Jiajia Li"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08745-4",
+        "doi": "10.1186/s12877-026-08745-4",
+        "url": "https://doi.org/10.1186/s12877-026-08745-4",
+        "title": "Comparative associations of muscle mass, handgrip strength, and muscle quality indices with activity limitation and injury-related outcomes in older Korean adults: a nationally representative cross-sectional study",
+        "authors": [
+          "Sung-yeon Oh",
+          "Seo-ha Jeong",
+          "Jun-hyun Park",
+          "Jeong-woo Jeon",
+          "Yeon-gyo Nam"
+        ],
+        "abstract": "Abstract                                        Background                     Muscle mass and strength do not decline in parallel in older adults, and recent consensus statements have added muscle-specific strength (strength per unit of muscle mass) as a component of sarcopenia. Few studies have compared muscle mass, handgrip strength, and strength-per-mass muscle quality indices within one nationally representative sample. We compared their associations with activity limitation and injury in older Korean adults.                                                           Methods                                            This cross-sectional study used Korea National Health and Nutrition Examination Survey 2022–2024 data on adults aged ≥ 65 years (                       n                        = 4,085 for activity limitation; 3,965 for injury). Appendicular skeletal muscle mass (ASMM), its height-adjusted index (ASMI), maximum handgrip strength, and two muscle quality indices (handgrip strength relative to ASMM [MQI-ASMM] and to ASMI [MQI-ASMI]) were divided into sex-specific quartiles (Q4 as reference). Multivariable design-based logistic regression estimated odds ratios (ORs); discrimination was compared with survey-weighted areas under the curve (AUCs) and jackknife 95% CIs. Sensitivity analyses addressed missing covariates (multiple imputation), body-size adjustment, and stature.                                                                                Results                                            Neither ASMM nor ASMI was associated with either outcome, whereas lower handgrip strength and lower muscle quality indices were associated with higher odds of both (P for trend &lt; 0.001 to 0.036), mainly in the lowest quartiles. The lowest quartile of MQI-ASMM was associated with any injury (OR 2.23, 95% CI 1.47–3.39) and that of MQI-ASMI with activity limitation (OR 1.48, 95% CI 1.11–1.97); both were robust to multiple imputation and alternative body-size adjustment. No index improved discrimination of activity limitation (ΔAUC ≤ 0.009); for injury, MQI-ASMM (ΔAUC 0.038,                       P                        = 0.012), MQI-ASMI (0.028,                       P                        = 0.037), and handgrip strength (0.021,                       P                        = 0.039) improved on the covariate-only model, but the muscle quality indices did not differ from handgrip strength (                       P                        ≥ 0.14).                                                                                Conclusions                     Lower handgrip strength and lower strength-per-mass muscle quality indices, but not muscle mass, were associated with activity limitation and recent injury. The muscle quality indices showed the most consistent associations but did not discriminate either outcome better than handgrip strength, and part of their signal reflected the muscle mass denominator. These cross-sectional findings do not establish incremental value over handgrip strength; prospective validation is required before screening use.                                                           Clinical trial number                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08872-y",
+        "doi": "10.1186/s12877-026-08872-y",
+        "url": "https://doi.org/10.1186/s12877-026-08872-y",
+        "title": "Development and initial evaluation of an organizational health literacy instrument for older adults from client and provider perspectives",
+        "authors": [
+          "Yingge Tong",
+          "Huaxing Qin",
+          "Zhiqing Han",
+          "Jinwei Qian",
+          "Haolan Li",
+          "Fang Ye",
+          "Hangyan Du",
+          "Liyan Wu",
+          "Yixue Wu",
+          "Deqin Huang",
+          "Wenqian Cheng"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08878-6",
+        "doi": "10.1186/s12877-026-08878-6",
+        "url": "https://doi.org/10.1186/s12877-026-08878-6",
+        "title": "Neopterin-indexed immune activation and cognitive and functional impairment in older adults: a cross-sectional study",
+        "authors": [
+          "Kosuke Maehara",
+          "Yasuyuki Kakihana",
+          "Chinatsu Kamikokuryo",
+          "Kurumi Maehara",
+          "Mitsuhito Sato",
+          "Kenshin Shimono",
+          "Hirofumi Nakaoka",
+          "Hiroshi Ichinose",
+          "Shuhei Niiyama"
+        ],
+        "abstract": "Abstract                                        Background                     In older adults, poorer cognitive performance and dementia-related functional status have been associated with systemic immune activation. Neopterin, a marker of interferon-γ-mediated immune activation, has been linked to inflammation-related ageing processes; however, its relationship with both cognitive performance and dementia-related functional status remains incompletely understood. This study investigated the associations of neopterin-indexed immune activation with cognitive performance and dementia-related functional status in older adults.                                                           Methods                     In this cross-sectional study, global cognitive performance was assessed using the Hasegawa Dementia Scale–Revised (HDS-R), and dementia-related functional status was assessed using the Dementia Composite Score (DCS). Plasma neopterin and biopterin derivatives were measured, and the neopterin-to-total biopterin ratio (NP/tBP) was calculated as an index of immune activation. Multivariable linear regression models adjusted for age, sex, renal function, and systemic inflammation were used to examine associations between biomarkers and clinical outcomes.                                                           Results                     Higher NP levels were independently associated with greater dementia-related functional impairment and poorer global cognitive performance after adjustment for confounders. NP/tBP showed associations in the same direction in sensitivity analyses. Additional analyses restricted to long-term care facility residents yielded similar effect estimates for the primary NP associations.                                                           Conclusions                     Higher NP levels were independently associated with poorer cognitive performance and greater dementia-related functional impairment in older adults. These cross-sectional findings identify neopterin-related measures as candidate biomarkers warranting further prospective evaluation in relation to cognitive and functional status. Longitudinal studies are needed to determine temporality, predictive performance, and potential clinical utility.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08881-x",
+        "doi": "10.1186/s12877-026-08881-x",
+        "url": "https://doi.org/10.1186/s12877-026-08881-x",
+        "title": "Population pharmacokinetics and model-informed dosing strategy of teicoplanin in elderly patients: a multicenter, prospective study",
+        "authors": [
+          "Tingting Liu",
+          "Jionghe Wu",
+          "Yaping Yuan",
+          "Xiaomin Chen",
+          "Zeyang Li",
+          "Xueli Chen",
+          "Hongyun Zhang",
+          "Ximing Liang",
+          "Xiangqun Fang",
+          "Yun Cai",
+          "Hongxia Li"
+        ],
+        "abstract": "Abstract                                        Background                     Subtherapeutic exposures to teicoplanin are common in elderly patients, often resulting from inadequate dosing. This study aimed to establish a population pharmacokinetic (PopPK) model to guide dose optimization.                                                           Methods                     Elderly patients receiving teicoplanin from four medical centers were enrolled. A PopPK model was developed using NONMEM, and the probability of target attainment was evaluated via Monte Carlo simulations. The target trough concentration was set at ≥ 10 mg/L for mild/moderate infections and ≥ 20 mg/L for severe infections. A clinical set of elderly patients was enrolled for validation.                                                           Results                                            A total of 513 concentrations from 175 patients were included. The pharmacokinetics (PK) of teicoplanin were well described by a two-compartment model. The estimated parameters were a CL of 0.35 L/h, a central volume of distribution (Vc) of 95 L, and a peripheral volume of distribution (Vp) of 54.3 L. Simulation-based dosing recommendations are as follows: for mild/moderate infections, a loading dose of 10–12 mg/kg (q12h, 3 doses) followed by a maintenance dose of 5–8 mg/kg for the first 7 days and 4–6 mg/kg thereafter; for severe infections, a loading dose of 14–16 mg/kg (q12h, 3 doses) followed by a maintenance dose of 6–10 mg/kg for the first 7 days and 5–6 mg/kg thereafter. In the prospective validation cohort (                       n                        = 20), observed target attainment rates were 80%, 90%, and 95% on Days 3, 7, and 14, respectively.                                                                                Conclusions                     This study established a PopPK model and proposed a stepwise dosing strategy for teicoplanin in elderly patients. The strategy showed initial prospective support in patients with mild-to-moderate infections, whereas recommendations for severe infections remain simulation-based and require further prospective validation. Trial registration: Chinese Clinical Trial Registry, ChiCTR2100046811; registered on 28 May 2021.                                                           Clinical trial registration number                     ChiCTR2100046811; 28/5/2021.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag299",
+        "doi": "10.1093/aje/kwag299",
+        "url": "https://doi.org/10.1093/aje/kwag299",
+        "title": "Response to invited commentary: \"bringing spatial confounding into the causal inferential fold\"",
+        "authors": [
+          "Danyang Li",
+          "Maricela Cruz",
+          "Stephen J Mooney",
+          "Andrea J Cook",
+          "Jennifer F Bobb"
+        ],
+        "abstract": "",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag310",
+        "doi": "10.1093/aje/kwag310",
+        "url": "https://doi.org/10.1093/aje/kwag310",
+        "title": "Incidence of physician-diagnosed depression attributable to psychosocial stressors at work",
+        "authors": [
+          "Ana Paula Bruno Pena-Gralle",
+          "Mathilde Lavigne-Robichaud",
+          "Mahée Gilbert-Ouimet",
+          "Chantal Brisson",
+          "Flore Konan",
+          "Hélène Sultan-Taïeb",
+          "Caroline Biron",
+          "Clermont E Dionne",
+          "Sophie Lauzier",
+          "Alain Lesage",
+          "Elizabeth Maunsell",
+          "Isabelle Niedhammer",
+          "Michel Vézina",
+          "Alain Milot",
+          "Denis Talbot",
+          "Xavier Trudel"
+        ],
+        "abstract": "Abstract                   Psychosocial stressors at work from the job strain and effort-reward imbalance (ERI) models are associated with the risk of depression in prospective studies and meta-analyses. However, no previous prospective cohort study has estimated the fraction of incident physician-diagnosed depression events attributable to these stressors. This prospective cohort study included 6523 white-collar workers free of depression at baseline. Psychosocial stressors at work were assessed using validated measures of job strain and ERI. Incident depression events over 3 years were identified in health administrative databases with universal coverage. Attributable fractions (AFs) were estimated using the Kaplan–Meier method and adjusted for age, sex, household income, marital status, presence of children in the household, personality type, and stressful life events. Adjusted AFs of physician-diagnosed depression were 19.9% (95% CI 7.6–32.3) for job strain and 20.7% (95% CI 6.3–35.1) for ERI. Combined exposure to both stressors accounted for 24.0% (95% CI 4.4–43.7) of incident depression events. Our findings suggest that a substantial proportion of incident depression events is attributable to psychosocial stressors at work. Workplace interventions targeting both job strain and ERI may contribute to reducing the burden of depression.",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08769-w",
         "doi": "10.1186/s12877-026-08769-w",
         "url": "https://doi.org/10.1186/s12877-026-08769-w",
@@ -118625,6 +119428,113 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-16",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag284",
+        "doi": "10.1093/gerona/glag284",
+        "url": "https://doi.org/10.1093/gerona/glag284",
+        "title": "Associations Between Circulating Metabolomic and Proteomic Biomarkers with Sarcopenia",
+        "authors": [
+          "Yanheng Zhang",
+          "Wenjing Sun",
+          "Jie Ding",
+          "Fengling Shao",
+          "Yu Zou",
+          "Jiantao Lin",
+          "Lei Sun",
+          "Guo-Liang Huang"
+        ],
+        "abstract": "Abstract                                        Background                     Sarcopenia is a growing public health concern. Identifying reliable blood-based biomarkers could facilitate risk screening, early diagnosis and intervention. This study aimed to investigate associations between plasma metabolomics and Olink proteomics markers with sarcopenia in Chinese adults.                                                           Methods                     This study was conducted with the China Kadoorie Biobank (CKB). Participants with metabolomics data and Olink proteomics data were analyzed using baseline survey data. Sarcopenia, based on the second resurvey data, was defined according to the Asian Working Group for Sarcopenia (AWGS) 2025 criteria. Logistic regression models were used to assess associations. Receiver operating characteristic (ROC) curves evaluated diagnostic and predictive performance.                                                           Results                     Circulating albumin, lactate, VEGFR-2, MCP-3, and ANGPT2 were identified as biomarkers associated with sarcopenia. Higher levels of albumin were associated with decreased risk of sarcopenia (OR = 0.73, 95%CI: 0.61-0.89, p = 0.002), while higher plasma levels of lactate were significantly associated with increased risk (OR = 1.29, 95%CI: 1.06-1.55, p = 0.01). Among Olink markers, VEGFR-2 and ANGPT2 were inversely associated with sarcopenia (OR = 0.62, 95%CI: 0.42-0.91, p = 0.014 for VEGFR-2, and OR = 0.54, 95%CI 0.33-0.86, p = 0.012 for ANGPT2), whereas MCP-3 demonstrated positive associations (OR = 1.70, 95%CI: 1.23-2.35, p &amp;lt; 0.001). ROC analysis revealed moderate diagnostic accuracy for the proteomic markers (AUC=0.869, 95%CI: 0.809-0.929) or the combination of metabolomic and proteomic markers (AUC=0.825, 95%CI: 0.748-0.901).                                                           Conclusions                     This study identified novel circulating biomarkers, particularly VEGFR-2 and ANGPT2, associated with sarcopenia in a large Chinese population. These findings provide novel insights into sarcopenia pathophysiology and highlight the potential of metabolomic and proteomic markers for sarcopenia screening and diagnosis.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08500-9",
+        "doi": "10.1186/s12877-026-08500-9",
+        "url": "https://doi.org/10.1186/s12877-026-08500-9",
+        "title": "Phenotypic aging of the muscle-fat-bone axis and reduced left ventricular mass in hospitalized older adults: a retrospective cohort study and a discriminative model",
+        "authors": [
+          "Shixian Zhou",
+          "Xinxiu Zhao",
+          "Liqian Xu",
+          "Jing Chen",
+          "ShunMei Huang",
+          "Xia Zhang",
+          "Yunmei Yang",
+          "Qin Zhang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08754-3",
+        "doi": "10.1186/s12877-026-08754-3",
+        "url": "https://doi.org/10.1186/s12877-026-08754-3",
+        "title": "Independent effects of tinnitus severity on cognitive, emotional, and sleep outcomes in older adults with controlled age-related hearing loss",
+        "authors": [
+          "Gurbet İpek ŞAHİN KAMIŞLI",
+          "Songül AKSOY"
+        ],
+        "abstract": "Abstract                                        Background                     Tinnitus is common among older adults with age-related hearing loss (ARHL) and has been linked to impaired sleep quality, depressive symptoms, and cognitive decline. However, whether tinnitus severity independently affects these outcomes, beyond age, hearing threshold, and educational level, remains unclear. This study examined the effects of tinnitus severity on cognitive, emotional, and sleep-related outcomes in older adults with controlled ARHL.                                                           Methods                                            In the final analysis a total of 144 older adults with ARHL were included the analysis and classified into mild (                       n                        = 66) and severe (                       n                        = 78) tinnitus groups based on Tinnitus Handicap Inventory (THI) scores. Cognitive function, depressive symptoms, and sleep quality were assessed using the Montreal Cognitive Assessment (MoCA), Beck Depression Inventory (BDI), and Pittsburgh Sleep Quality Index (PSQI). Between-group comparisons were performed using the Mann-Whitney U test with rank-biserial effect sizes (r). Rank-based ANCOVA (Quade’s method) was used to determine whether tinnitus severity independently affected each outcome after adjusting for age, pure tone audiometry, and educational level.                                                                                Results                                            The severe tinnitus group showed significantly higher PSQI (                       r                        = 0.30) and BDI scores (                       r                        = 0.71) and lower MoCA scores (                       r                        = 0.18); better-ear PTA did not differ between groups. After adjustment, tinnitus severity remained independently associated with BDI (F(1,139) = 139.71,                       p                       &lt;0.001, η²=0.501), PSQI (F(1,138) = 15.79,                       p                       &lt;0.001, η²=0.103), and MoCA scores (F(1,139) = 4.11,                       p                       =0.045, η²=0.029), with the tinnitus-sleep association further moderated by PTA (                       p                       =0.006). Educational level was the strongest predictor of MoCA scores (η²=0.284). Severe tinnitus was associated with poorer Delayed Recall and Memory Index scores after Bonferroni correction (both                       p                       &lt;0.01).                                                                                Conclusions                     Tinnitus severity independently predicts poorer emotional, sleep-related, and, to a lesser extent, cognitive outcomes in older adults with ARHL, beyond the influence of age, hearing threshold, and education—most strongly for depression, followed by sleep quality and memory-selective cognitive performance. These findings support tinnitus severity as a clinically meaningful, independent contributor to psychosocial burden in geriatric populations.                                                           Clinical trial number                     Not applicable",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08863-z",
+        "doi": "10.1186/s12877-026-08863-z",
+        "url": "https://doi.org/10.1186/s12877-026-08863-z",
+        "title": "A digitalised simple segmentation tool-informed discharge-planning pathway to improve coordinated service initiation among hospitalised older adults with frailty: protocol for a mixed-methods hybrid type 2 effectiveness-implementation study",
+        "authors": [
+          "Shenglin Zheng",
+          "Barbara Helen Rosario",
+          "Sean Shao Wei Lam",
+          "Ronald Wen Li Cheong",
+          "Ting-Yan Wang",
+          "Lin Cheng",
+          "Mihir Gandhi",
+          "Christopher Lien",
+          "Humaira’ Raihanah Binte Alfie Fadzil",
+          "Kok Yang Tan",
+          "Loong Mun Wong",
+          "David Bruce Matchar",
+          "Angelique Wei-Ming Chan"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-17",
         "fetched_from": "crossref"
       },
       {
@@ -118946,113 +119856,6 @@
         "fetched_from": "crossref"
       },
       {
-        "id": "doi:10.1093/gerona/glag284",
-        "doi": "10.1093/gerona/glag284",
-        "url": "https://doi.org/10.1093/gerona/glag284",
-        "title": "Associations Between Circulating Metabolomic and Proteomic Biomarkers with Sarcopenia",
-        "authors": [
-          "Yanheng Zhang",
-          "Wenjing Sun",
-          "Jie Ding",
-          "Fengling Shao",
-          "Yu Zou",
-          "Jiantao Lin",
-          "Lei Sun",
-          "Guo-Liang Huang"
-        ],
-        "abstract": "Abstract                                        Background                     Sarcopenia is a growing public health concern. Identifying reliable blood-based biomarkers could facilitate risk screening, early diagnosis and intervention. This study aimed to investigate associations between plasma metabolomics and Olink proteomics markers with sarcopenia in Chinese adults.                                                           Methods                     This study was conducted with the China Kadoorie Biobank (CKB). Participants with metabolomics data and Olink proteomics data were analyzed using baseline survey data. Sarcopenia, based on the second resurvey data, was defined according to the Asian Working Group for Sarcopenia (AWGS) 2025 criteria. Logistic regression models were used to assess associations. Receiver operating characteristic (ROC) curves evaluated diagnostic and predictive performance.                                                           Results                     Circulating albumin, lactate, VEGFR-2, MCP-3, and ANGPT2 were identified as biomarkers associated with sarcopenia. Higher levels of albumin were associated with decreased risk of sarcopenia (OR = 0.73, 95%CI: 0.61-0.89, p = 0.002), while higher plasma levels of lactate were significantly associated with increased risk (OR = 1.29, 95%CI: 1.06-1.55, p = 0.01). Among Olink markers, VEGFR-2 and ANGPT2 were inversely associated with sarcopenia (OR = 0.62, 95%CI: 0.42-0.91, p = 0.014 for VEGFR-2, and OR = 0.54, 95%CI 0.33-0.86, p = 0.012 for ANGPT2), whereas MCP-3 demonstrated positive associations (OR = 1.70, 95%CI: 1.23-2.35, p &amp;lt; 0.001). ROC analysis revealed moderate diagnostic accuracy for the proteomic markers (AUC=0.869, 95%CI: 0.809-0.929) or the combination of metabolomic and proteomic markers (AUC=0.825, 95%CI: 0.748-0.901).                                                           Conclusions                     This study identified novel circulating biomarkers, particularly VEGFR-2 and ANGPT2, associated with sarcopenia in a large Chinese population. These findings provide novel insights into sarcopenia pathophysiology and highlight the potential of metabolomic and proteomic markers for sarcopenia screening and diagnosis.",
-        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
-        "issn": "1079-5006",
-        "date": "2026-12-16",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "elderCare"
-        ],
-        "firstSeen": "2026-12-17",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1186/s12877-026-08500-9",
-        "doi": "10.1186/s12877-026-08500-9",
-        "url": "https://doi.org/10.1186/s12877-026-08500-9",
-        "title": "Phenotypic aging of the muscle-fat-bone axis and reduced left ventricular mass in hospitalized older adults: a retrospective cohort study and a discriminative model",
-        "authors": [
-          "Shixian Zhou",
-          "Xinxiu Zhao",
-          "Liqian Xu",
-          "Jing Chen",
-          "ShunMei Huang",
-          "Xia Zhang",
-          "Yunmei Yang",
-          "Qin Zhang"
-        ],
-        "abstract": "",
-        "source": "BMC Geriatrics",
-        "issn": "1471-2318",
-        "date": "2026-12-16",
-        "subjects": [],
-        "domains": [
-          "elderCare",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-17",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1186/s12877-026-08754-3",
-        "doi": "10.1186/s12877-026-08754-3",
-        "url": "https://doi.org/10.1186/s12877-026-08754-3",
-        "title": "Independent effects of tinnitus severity on cognitive, emotional, and sleep outcomes in older adults with controlled age-related hearing loss",
-        "authors": [
-          "Gurbet İpek ŞAHİN KAMIŞLI",
-          "Songül AKSOY"
-        ],
-        "abstract": "Abstract                                        Background                     Tinnitus is common among older adults with age-related hearing loss (ARHL) and has been linked to impaired sleep quality, depressive symptoms, and cognitive decline. However, whether tinnitus severity independently affects these outcomes, beyond age, hearing threshold, and educational level, remains unclear. This study examined the effects of tinnitus severity on cognitive, emotional, and sleep-related outcomes in older adults with controlled ARHL.                                                           Methods                                            In the final analysis a total of 144 older adults with ARHL were included the analysis and classified into mild (                       n                        = 66) and severe (                       n                        = 78) tinnitus groups based on Tinnitus Handicap Inventory (THI) scores. Cognitive function, depressive symptoms, and sleep quality were assessed using the Montreal Cognitive Assessment (MoCA), Beck Depression Inventory (BDI), and Pittsburgh Sleep Quality Index (PSQI). Between-group comparisons were performed using the Mann-Whitney U test with rank-biserial effect sizes (r). Rank-based ANCOVA (Quade’s method) was used to determine whether tinnitus severity independently affected each outcome after adjusting for age, pure tone audiometry, and educational level.                                                                                Results                                            The severe tinnitus group showed significantly higher PSQI (                       r                        = 0.30) and BDI scores (                       r                        = 0.71) and lower MoCA scores (                       r                        = 0.18); better-ear PTA did not differ between groups. After adjustment, tinnitus severity remained independently associated with BDI (F(1,139) = 139.71,                       p                       &lt;0.001, η²=0.501), PSQI (F(1,138) = 15.79,                       p                       &lt;0.001, η²=0.103), and MoCA scores (F(1,139) = 4.11,                       p                       =0.045, η²=0.029), with the tinnitus-sleep association further moderated by PTA (                       p                       =0.006). Educational level was the strongest predictor of MoCA scores (η²=0.284). Severe tinnitus was associated with poorer Delayed Recall and Memory Index scores after Bonferroni correction (both                       p                       &lt;0.01).                                                                                Conclusions                     Tinnitus severity independently predicts poorer emotional, sleep-related, and, to a lesser extent, cognitive outcomes in older adults with ARHL, beyond the influence of age, hearing threshold, and education—most strongly for depression, followed by sleep quality and memory-selective cognitive performance. These findings support tinnitus severity as a clinically meaningful, independent contributor to psychosocial burden in geriatric populations.                                                           Clinical trial number                     Not applicable",
-        "source": "BMC Geriatrics",
-        "issn": "1471-2318",
-        "date": "2026-12-16",
-        "subjects": [],
-        "domains": [
-          "elderCare",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-17",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1186/s12877-026-08863-z",
-        "doi": "10.1186/s12877-026-08863-z",
-        "url": "https://doi.org/10.1186/s12877-026-08863-z",
-        "title": "A digitalised simple segmentation tool-informed discharge-planning pathway to improve coordinated service initiation among hospitalised older adults with frailty: protocol for a mixed-methods hybrid type 2 effectiveness-implementation study",
-        "authors": [
-          "Shenglin Zheng",
-          "Barbara Helen Rosario",
-          "Sean Shao Wei Lam",
-          "Ronald Wen Li Cheong",
-          "Ting-Yan Wang",
-          "Lin Cheng",
-          "Mihir Gandhi",
-          "Christopher Lien",
-          "Humaira’ Raihanah Binte Alfie Fadzil",
-          "Kok Yang Tan",
-          "Loong Mun Wong",
-          "David Bruce Matchar",
-          "Angelique Wei-Ming Chan"
-        ],
-        "abstract": "",
-        "source": "BMC Geriatrics",
-        "issn": "1471-2318",
-        "date": "2026-12-16",
-        "subjects": [],
-        "domains": [
-          "elderCare",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-17",
-        "fetched_from": "crossref"
-      },
-      {
         "id": "doi:10.1177/13872877261514797",
         "doi": "10.1177/13872877261514797",
         "url": "https://doi.org/10.1177/13872877261514797",
@@ -119098,6 +119901,26 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-17",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70888",
+        "doi": "10.1111/jgs.70888",
+        "url": "https://doi.org/10.1111/jgs.70888",
+        "title": "Preparing Physicians for Medical Aid in Dying: An Opportunity for the Medical Profession",
+        "authors": [
+          "Carly Zapata"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
         "fetched_from": "crossref"
       },
       {
@@ -200203,6 +201026,71 @@
     ],
     "socialWork": [
       {
+        "id": "doi:10.1093/bjsw/bcag321",
+        "doi": "10.1093/bjsw/bcag321",
+        "url": "https://doi.org/10.1093/bjsw/bcag321",
+        "title": "Precarious bubbles: Social work with LGBTQ+ separated young migrants",
+        "authors": [
+          "Rachel Larkin"
+        ],
+        "abstract": "Abstract                   This article explores the experiences of LGBTQ+ separated young migrants within social work, highlighting critical gaps in research, policy, and practice. Drawing on a UK-based ‘seed-corn’ study, it examines how LGBTQ+ identities intersect with migration, ethnicity, and age for young people aged sixteen to twenty-five seeking international protection. Qualitative data was collected in focus groups and individual interviews with six participants. Findings highlight how LGBTQ+ young migrants are rendered invisible in social work services by limited data, heteronormative assumptions, and a lack of inclusive policy and practice guidance. Using a queer geographies framework, the paper emphasizes the fluid, situated nature of sexuality, and gender identity, and considers the significance of local and transnational relational networks for LGBTQ+ separated young migrants. It calls for more research, training, and policy development to support good practice. Finally, the article argues for the use of a queer geographies theoretical framework to consider practice in relation to social work’s ethical and human rights obligations.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/bjsw/bcag328",
+        "doi": "10.1093/bjsw/bcag328",
+        "url": "https://doi.org/10.1093/bjsw/bcag328",
+        "title": "From isolation to recovery: Lived experiences of young adults seeking recovery from cannabis use in Türkiye and implications for social work intervention",
+        "authors": [
+          "Mehmet Zafer Danış",
+          "Yunus Bayram",
+          "Aykut Can Demirel",
+          "Bülent Şen",
+          "Gülbaşak Diktaş Yerli",
+          "Dicle Gökhan"
+        ],
+        "abstract": "Abstract                   Research on young adults and cannabis has examined stigma, family, and recovery mostly separately, and qualitative social work research on young adults’ own experiences in Türkiye remains very limited. This study examines how stigma, family responses and support interlock for young adults seeking change from cannabis use. Using an ecological lens, we interviewed twenty young adults aged eighteen to twenty-seven, recruited through a Narcotics Anonymous community in Sakarya, Türkiye, some of whom also had contact with specialized treatment centres. Reflexive thematic analysis generated four themes: (1) use often began through curiosity, peer and partner relationships and sleep difficulties; (2) sustained use brought physical, psychological and economic costs; (3) fear of being labelled an ‘addict’ and divergent family responses, from violence to acceptance, narrowed social worlds and made disclosure risky; and (4) when participants sought change, the support they expected from family and peers was often missing. The study shows how stigma, family responses and the support gap reinforce one another, a process existing research has examined mostly in isolation. For social work practice, the findings suggest disclosure-safe entry, work with families on their responses, help rebuilding supportive networks, and attention to finances in assessment and discharge planning.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/hsw/hlag054",
+        "doi": "10.1093/hsw/hlag054",
+        "url": "https://doi.org/10.1093/hsw/hlag054",
+        "title": "Cultural Humility as an Equity Framework: A Call to Action for Social Work Practice with Latino/a/x Communities",
+        "authors": [
+          "Damaris Santiago",
+          "Monica L Woodard",
+          "Portia L Cole"
+        ],
+        "abstract": "",
+        "source": "Health &amp; Social Work",
+        "issn": "0360-7283",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "socialWork",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1007/s10896-026-01214-x",
         "doi": "10.1007/s10896-026-01214-x",
         "url": "https://doi.org/10.1007/s10896-026-01214-x",
@@ -217193,10 +218081,10 @@
   },
   "totals": {
     "socialSecurity": 1661,
-    "elderCare": 1430,
-    "healthReform": 2104,
-    "agingHealth": 3156,
-    "socialWork": 736
+    "elderCare": 1440,
+    "healthReform": 2116,
+    "agingHealth": 3168,
+    "socialWork": 739
   },
   "feeds_ok": 41
 }
