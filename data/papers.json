@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "fetched": "2026-12-18T06:54:19+00:00",
+  "date": "2026-12-19",
+  "fetched": "2026-12-19T06:38:40+00:00",
   "domains": {
     "socialSecurity": [
       {
@@ -26248,6 +26248,56 @@
     ],
     "elderCare": [
       {
+        "id": "doi:10.1186/s12877-026-08808-6",
+        "doi": "10.1186/s12877-026-08808-6",
+        "url": "https://doi.org/10.1186/s12877-026-08808-6",
+        "title": "Uncertainty in illness, rehabilitation self-efficacy, psychological resilience, and readiness for hospital discharge in older adults with ischemic stroke: A structural equation modeling study",
+        "authors": [
+          "Wenhua Yu",
+          "Ying Liu",
+          "Yujie Peng",
+          "Lingchun Li",
+          "Jia He",
+          "Yachun Tian"
+        ],
+        "abstract": "Abstract                                        Background                     Readiness for hospital discharge (RHD) is essential for older adults with ischemic stroke (IS). However, this outcome has received limited research attention in this population. Furthermore, the structural relationships among uncertainty in illness (UI), rehabilitation self-efficacy (RES), psychological resilience (PR), and RHD have not been examined within a single hypothesized model.                                                           Methods                     A total of 330 older adults diagnosed with IS were recruited through convenience sampling from a tertiary hospital in Liaoning Province, China, between January and May 2026. Data were collected using a sociodemographic questionnaire and four standardized instruments: the Readiness for Hospital Discharge Scale (RHDS), Mishel’s Uncertainty in Illness Scale for Adults (MUIS-A), Stroke Self-Efficacy Questionnaire (SSEQ), and Connor-Davidson Resilience Scale (CD-RISC). Structural equation modeling was used to test the proposed hypotheses. This cross-sectional study was reported in accordance with the STROBE guidelines.                                                           Results                     UI was negatively associated with RSE, PR, and RHD and exerted an indirect effect on RHD through RSE and PR. RSE was positively associated with both RHD and PR and also had an indirect effect on RHD through PR. PR was positively correlated with RHD.                                                           Conclusion                     The findings revealed structural relationships among UI, RSE, PR, and RHD, with RSE and PR mediating the association between UI and RHD.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08796-7",
+        "doi": "10.1186/s12877-026-08796-7",
+        "url": "https://doi.org/10.1186/s12877-026-08796-7",
+        "title": "Added sugar intake and sleep problems in older adults: a prospective cohort study",
+        "authors": [
+          "Alessia Placanica",
+          "Francisco Félix Caballero",
+          "Lucía Fernández-Arce",
+          "Tiziana Montalcini",
+          "Fernando Rodríguez-Artalejo",
+          "Alberto Lana"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08855-z",
         "doi": "10.1186/s12877-026-08855-z",
         "url": "https://doi.org/10.1186/s12877-026-08855-z",
@@ -26296,6 +26346,201 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag287",
+        "doi": "10.1093/gerona/glag287",
+        "url": "https://doi.org/10.1093/gerona/glag287",
+        "title": "Nut-Based Dietary Supplementation Attenuates Aging-Relevant Decline in Neurological and Physiological Biomarkers in a Preventive Rat Model",
+        "authors": [
+          "Muhammad Arham Rauf",
+          "Mian Kamran Sharif",
+          "Moazzam Rafiq Khan",
+          "Muhammad Imran Arshad"
+        ],
+        "abstract": "Abstract                   Early-life nutrition patterns critically determine the trajectory of age-related neurological and physiological decline. Nuts and seeds, rich in essential nutrients and bioactives, present a promising option as preventive nutritional dietary strategy, however, their in vivo effectiveness in attenuating the aging-relevant biomarker remains less explored. This study evaluated role of novel nut-based dietary supplements as an early-life preventive nutritional strategy to attenuate age-related decline in neurological and physiological biomarkers compared to conventional basal diet in a rat model. Fifty Sprague Dawley rats were divided into five groups, fed on iso-nutrient diets i.e., basal control (Go) and four iso-nutrient nut-based supplemented diet groups (G1-G4), evaluated over six weeks for neurological, biochemical, growth, behavioral and histopathological outcomes. The combined-nut formulation diet group (G4) showed most pronounced reduction in total tau (75.27-55.48pg/mL) and beta-amyloid (89.03-66.02pg/mL), key neurodegeneration biomarkers. Reduction in total cholesterol (174.28 to 126.57mg/dL), triglycerides (133.65 to 96.24mg/dL) and LDL (106.31 to 75.26mg/dL) while better HDL (29.76-45.62mg/dL) indicated improvements in lipid profile. A consistent improvement in weight gain (17%), body length (53.38%) and sensory and motor function through hot plate assay (6.22sec) was noted in G4. There was improved RBCs count (21.86%), albumin level (38%) and A/G ratio (1.46). Blood creatinine and uric acid reduction (37.4%) showed ameliorative effect on renal function. The histopathological examination confirmed protective tissue effect. These findings support nut-based dietary supplementation as potential preventive early-life dietary strategy for attenuating age-related neurological and physiological decline with translational implications for human preventive nutrition and healthy aging.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag290",
+        "doi": "10.1093/gerona/glag290",
+        "url": "https://doi.org/10.1093/gerona/glag290",
+        "title": "Validation of the Fall Injury Risk from Medications (FIRM-Rx) Index to Capture the Medication Burden Associated with Fall-Related Injuries in Nursing Home Residents",
+        "authors": [
+          "Jimmie E Roberts",
+          "Andrew R Zullo",
+          "Derrick Lo",
+          "Lori A Daiello",
+          "Cara L McDermott",
+          "Douglas P Kiel",
+          "Sarah D Berry"
+        ],
+        "abstract": "Abstract                                        Background                     Fall-related injuries (FRIs) are major concerns in nursing home (NH) residents, and medications are a common, modifiable risk factor for FRIs. We developed and validated a novel Fall Injury Risk from Medications (FIRM-Rx) Index to quantify the burden of medications related to FRIs.                                                           Methods                     We reviewed 47 studies published from 1/1/1980-9/30/2024 and identified 18 medication classes associated with FRIs that were included in the FIRM-Rx Index. Estimates were bias-corrected and pooled to generate a subscore for each class. A continuous score was created by summing all subscores and categorized as zero, low-moderate (1-9.07), and high (≥9.08). Subjects included NH residents enrolled in Medicare fee-for-service and Part D (1/1/2017-12/31/2022). FRIs were identified using hospitalization claims. Fine-Gray sub-distribution hazards regression models estimated 6-month FRI hazards adjusting for demographic and clinical covariates. Calibration compared the predicted and observed FRI rates. Development occurred in a two-third sample (n = 792,073) and validation in the remaining sample (n = 396,605).                                                           Results                     In the development cohort, mean age was 82 years (range=65-114 years); 66.2% were female. Of FIRM-Rx scores 45.0% were low-moderate and 22.8% high. Mean follow-up was 125.6 days, and 13,073 (1.7%) experienced ≥1 FRI. Residents with a high score had an increased hazard of FRIs vs. residents with a score of zero (HR = 1.40; 95% CI:1.33-1.47). Discrimination was modest (C-index=0.67, 95% CI:0.66-0.68). Calibration was excellent. Results were robust in the validation sample.                                                           Conclusions                     Our novel validated FIRM-Rx Index may help target NH residents for medication review and could be used as a process measure in deprescribing trials.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08868-8",
+        "doi": "10.1186/s12877-026-08868-8",
+        "url": "https://doi.org/10.1186/s12877-026-08868-8",
+        "title": "Baseline gastrointestinal diseases and intrinsic capacity trajectories among older Chinese adults: a longitudinal CHARLS study",
+        "authors": [
+          "Xin Wang",
+          "Qi Zhao",
+          "Zeqin Wang",
+          "Yulin Song"
+        ],
+        "abstract": "Abstract                                        Background                     Gastrointestinal diseases (GID) commonly coexist with psychological and physical limitations, but their association with multidimensional intrinsic capacity (IC) over time is unclear. We examined baseline GID in relation to IC level and change among older Chinese adults.                                                           Methods                     We analysed 7,565 adults aged ≥ 60 years from CHARLS 2011–2015, including 1,667 with self-reported physician-diagnosed GID. Sex-specific bifactor models generated general IC scores. Boundary-constrained growth models used full-information maximum likelihood, and piecewise models estimated GID effects for 2011–2013 and 2013–2015. Sensitivity analyses addressed scoring, missing data, selection, and confounding.                                                           Results                                            Baseline GID was associated with lower IC (b = − 0.153 SD, 95% CI − 0.198 to − 0.107;                       p                        &lt; 0.001) and a less negative slope (+ 0.016 SD/year, 95% CI 0.003 to 0.030;                       p                        = 0.017). Piecewise contrasts were + 0.061 SD in 2011–2013 (                       p                        = 0.019) and + 0.002 SD in 2013–2015 (                       p                        = 0.928); their difference was not significant (+ 0.059 SD, 95% CI − 0.027 to 0.145;                       p                        = 0.179). Fixed-composition baseline associations were concentrated in psychological (− 0.240 SD) and self-rated sensory (− 0.143 SD) scores, with null estimates for locomotion, vitality, and cognition. ANCOVA was null (− 0.025 SD;                       p                        = 0.300). Neither estimand supported decline faster than 0.02 SD/year; only ANCOVA met equivalence at ± 0.02 SD/year.                                                                                Conclusions                     Baseline GID was associated with lower overall IC, mainly in psychological and self-rated sensory domains. The early estimate was positive and the late estimate was near zero, but their difference was not significant. Self-report bias, negative affectivity, measurement issues, and selection may contribute; sustained recovery was not established.                                                           Clinical trial number                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08880-y",
+        "doi": "10.1186/s12877-026-08880-y",
+        "url": "https://doi.org/10.1186/s12877-026-08880-y",
+        "title": "Prognostic performance of qSOFA, SOFA, and APACHE II in older adults with pneumonia-related sepsis: an age-stratified retrospective cohort study",
+        "authors": [
+          "Jianing Wen",
+          "Liang Qin",
+          "Yang Ju",
+          "Yi Zhang",
+          "Xiaoman Du",
+          "Xuefeng Zhong",
+          "Yanming Li"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08850-4",
+        "doi": "10.1186/s12877-026-08850-4",
+        "url": "https://doi.org/10.1186/s12877-026-08850-4",
+        "title": "Reduced posterior semicircular canal vHIT-derived gain and its association with performance on balance and mobility tests in healthy older adults: an exploratory cross-sectional study",
+        "authors": [
+          "Adrien Juranville",
+          "Thomas Bredin",
+          "Marie-Caroline Play",
+          "Alexandre Kubicki"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08869-7",
+        "doi": "10.1186/s12877-026-08869-7",
+        "url": "https://doi.org/10.1186/s12877-026-08869-7",
+        "title": "Performance of different early warning systems for prediction of 28-day mortality among geriatric emergency department patients",
+        "authors": [
+          "Mucahide Samli Helvaci",
+          "Adem Az",
+          "Ozgur Sogut"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08853-1",
+        "doi": "10.1186/s12877-026-08853-1",
+        "url": "https://doi.org/10.1186/s12877-026-08853-1",
+        "title": "Non-withdrawal delirium in older trauma surgery patients: a retrospective analysis of the association between daridorexant or antipsychotics/sedative treatment and duration of delirium",
+        "authors": [
+          "Christoph Beyersdorf",
+          "Helmut Frohnhofen",
+          "Henriette Louise Moellmann",
+          "Niklas Wergen",
+          "Eman Alhammadi",
+          "Uwe Maus",
+          "Carl Neuerburg",
+          "Carla Stenmanns"
+        ],
+        "abstract": "Abstract                                        Background                     Delirium is a common acute confusional state in older adults, often leading to adverse outcomes such as cognitive and functional decline, increased dependency, and mortality. To date, it remains unclear how delirium is best treated. While non-pharmacological measures have strong evidence in the prevention of delirium, data are inconsistentregarding pharmacological therapeutic strategies.                                                           Objective                     This retrospective analysis of an ongoing prospective observational study aimed to examine the association between daridorexant treatment and time to resolution of delirium in older surgical patients.                                                           Methods                                            We analyzed data from 170 older patients who developed delirium during their hospital stay at Heinrich-Heine-University hospital. Treatment for delirium was not predefined and left to the decision of the physician in charge. Patients received non-pharmacological measures exclusively                       n                        = 84), non-pharmacological measures and antipsychotics (                       n                        = 45), or non-pharmacological measures and daridorexant (                       n                        = 41). Delirium was diagnosed according to DSM-5 criteria using the 4 A’s Test (4 AT).                                                                                Results                                            The mean time to delirium resolution was significantly shorter in daridorexant-treated patients (2 days) compared to patients who received general measures exclusively (5 days) or antipsychotics/sedatives (7 days) (                       p                        &lt; 0.001). Dementia was significantly more frequent in patients who received antipsychotics. Multiple linear regression showed that daridorexant treatment, IADL, SIS, ICU-stay and cognitive impairment were associated with delirium resolution time.                                                                                Conclusion                     The findings must be interpreted with care due to the retrospective study design. However, the results suggest an association between daridorexant treatment and shorter delirium duration. Further randomized controlled trials are needed to confirm these results and to explore the neurobiological mechanisms underlying delirium and its treatment.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08773-0",
+        "doi": "10.1186/s12877-026-08773-0",
+        "url": "https://doi.org/10.1186/s12877-026-08773-0",
+        "title": "Exploring the experience of kinesiophobia among older adults with chronic obstructive pulmonary disease: a qualitative study",
+        "authors": [
+          "Jun Tian",
+          "Zhi-han Zhang",
+          "Zihan Ye",
+          "Xuanyu Pan",
+          "Huiying Hu",
+          "Zhenggang Zhu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
         "fetched_from": "crossref"
       },
       {
@@ -62614,6 +62859,156 @@
           "healthReform"
         ],
         "firstSeen": "2026-11-25",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26132",
+        "doi": "10.1001/jama.2026.26132",
+        "url": "https://doi.org/10.1001/jama.2026.26132",
+        "title": "FDA Approves Higher-Dose Oral Semaglutide for Type 2 Diabetes",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.22582",
+        "doi": "10.1001/jama.2026.22582",
+        "url": "https://doi.org/10.1001/jama.2026.22582",
+        "title": "What’s Known About Whether GLP-1 Drugs Are Linked to a Rare Form of Vision Loss",
+        "authors": [
+          "Rita Rubin"
+        ],
+        "abstract": "This Medical News article discusses a possible association between the use of glucagon-like peptide-1 receptor agonist (GLP-1 RA) drugs and the rare eye disorder nonarteritic anterior ischemic optic neuropathy, or NAION.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26131",
+        "doi": "10.1001/jama.2026.26131",
+        "url": "https://doi.org/10.1001/jama.2026.26131",
+        "title": "Agent Orange Exposure Linked to Parkinson Disease in US Veterans",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26133",
+        "doi": "10.1001/jama.2026.26133",
+        "url": "https://doi.org/10.1001/jama.2026.26133",
+        "title": "Reported Dengue Cases Have Surged Worldwide Since 1990",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26134",
+        "doi": "10.1001/jama.2026.26134",
+        "url": "https://doi.org/10.1001/jama.2026.26134",
+        "title": "USDA and HHS Advance School Nutrition Changes",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26130",
+        "doi": "10.1001/jama.2026.26130",
+        "url": "https://doi.org/10.1001/jama.2026.26130",
+        "title": "FDA Approves First-in-Class Medication for Stroke Prevention",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26135",
+        "doi": "10.1001/jama.2026.26135",
+        "url": "https://doi.org/10.1001/jama.2026.26135",
+        "title": "ADHD Affected Nearly 8% of US Adults in 2025",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.27447",
+        "doi": "10.1001/jama.2026.27447",
+        "url": "https://doi.org/10.1001/jama.2026.27447",
+        "title": "JAMA Editors' Summary Podcast",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-19",
         "fetched_from": "crossref"
       },
       {
@@ -119058,6 +119453,56 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1186/s12877-026-08808-6",
+        "doi": "10.1186/s12877-026-08808-6",
+        "url": "https://doi.org/10.1186/s12877-026-08808-6",
+        "title": "Uncertainty in illness, rehabilitation self-efficacy, psychological resilience, and readiness for hospital discharge in older adults with ischemic stroke: A structural equation modeling study",
+        "authors": [
+          "Wenhua Yu",
+          "Ying Liu",
+          "Yujie Peng",
+          "Lingchun Li",
+          "Jia He",
+          "Yachun Tian"
+        ],
+        "abstract": "Abstract                                        Background                     Readiness for hospital discharge (RHD) is essential for older adults with ischemic stroke (IS). However, this outcome has received limited research attention in this population. Furthermore, the structural relationships among uncertainty in illness (UI), rehabilitation self-efficacy (RES), psychological resilience (PR), and RHD have not been examined within a single hypothesized model.                                                           Methods                     A total of 330 older adults diagnosed with IS were recruited through convenience sampling from a tertiary hospital in Liaoning Province, China, between January and May 2026. Data were collected using a sociodemographic questionnaire and four standardized instruments: the Readiness for Hospital Discharge Scale (RHDS), Mishel’s Uncertainty in Illness Scale for Adults (MUIS-A), Stroke Self-Efficacy Questionnaire (SSEQ), and Connor-Davidson Resilience Scale (CD-RISC). Structural equation modeling was used to test the proposed hypotheses. This cross-sectional study was reported in accordance with the STROBE guidelines.                                                           Results                     UI was negatively associated with RSE, PR, and RHD and exerted an indirect effect on RHD through RSE and PR. RSE was positively associated with both RHD and PR and also had an indirect effect on RHD through PR. PR was positively correlated with RHD.                                                           Conclusion                     The findings revealed structural relationships among UI, RSE, PR, and RHD, with RSE and PR mediating the association between UI and RHD.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08796-7",
+        "doi": "10.1186/s12877-026-08796-7",
+        "url": "https://doi.org/10.1186/s12877-026-08796-7",
+        "title": "Added sugar intake and sleep problems in older adults: a prospective cohort study",
+        "authors": [
+          "Alessia Placanica",
+          "Francisco Félix Caballero",
+          "Lucía Fernández-Arce",
+          "Tiziana Montalcini",
+          "Fernando Rodríguez-Artalejo",
+          "Alberto Lana"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08855-z",
         "doi": "10.1186/s12877-026-08855-z",
         "url": "https://doi.org/10.1186/s12877-026-08855-z",
@@ -119106,6 +119551,201 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag287",
+        "doi": "10.1093/gerona/glag287",
+        "url": "https://doi.org/10.1093/gerona/glag287",
+        "title": "Nut-Based Dietary Supplementation Attenuates Aging-Relevant Decline in Neurological and Physiological Biomarkers in a Preventive Rat Model",
+        "authors": [
+          "Muhammad Arham Rauf",
+          "Mian Kamran Sharif",
+          "Moazzam Rafiq Khan",
+          "Muhammad Imran Arshad"
+        ],
+        "abstract": "Abstract                   Early-life nutrition patterns critically determine the trajectory of age-related neurological and physiological decline. Nuts and seeds, rich in essential nutrients and bioactives, present a promising option as preventive nutritional dietary strategy, however, their in vivo effectiveness in attenuating the aging-relevant biomarker remains less explored. This study evaluated role of novel nut-based dietary supplements as an early-life preventive nutritional strategy to attenuate age-related decline in neurological and physiological biomarkers compared to conventional basal diet in a rat model. Fifty Sprague Dawley rats were divided into five groups, fed on iso-nutrient diets i.e., basal control (Go) and four iso-nutrient nut-based supplemented diet groups (G1-G4), evaluated over six weeks for neurological, biochemical, growth, behavioral and histopathological outcomes. The combined-nut formulation diet group (G4) showed most pronounced reduction in total tau (75.27-55.48pg/mL) and beta-amyloid (89.03-66.02pg/mL), key neurodegeneration biomarkers. Reduction in total cholesterol (174.28 to 126.57mg/dL), triglycerides (133.65 to 96.24mg/dL) and LDL (106.31 to 75.26mg/dL) while better HDL (29.76-45.62mg/dL) indicated improvements in lipid profile. A consistent improvement in weight gain (17%), body length (53.38%) and sensory and motor function through hot plate assay (6.22sec) was noted in G4. There was improved RBCs count (21.86%), albumin level (38%) and A/G ratio (1.46). Blood creatinine and uric acid reduction (37.4%) showed ameliorative effect on renal function. The histopathological examination confirmed protective tissue effect. These findings support nut-based dietary supplementation as potential preventive early-life dietary strategy for attenuating age-related neurological and physiological decline with translational implications for human preventive nutrition and healthy aging.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag290",
+        "doi": "10.1093/gerona/glag290",
+        "url": "https://doi.org/10.1093/gerona/glag290",
+        "title": "Validation of the Fall Injury Risk from Medications (FIRM-Rx) Index to Capture the Medication Burden Associated with Fall-Related Injuries in Nursing Home Residents",
+        "authors": [
+          "Jimmie E Roberts",
+          "Andrew R Zullo",
+          "Derrick Lo",
+          "Lori A Daiello",
+          "Cara L McDermott",
+          "Douglas P Kiel",
+          "Sarah D Berry"
+        ],
+        "abstract": "Abstract                                        Background                     Fall-related injuries (FRIs) are major concerns in nursing home (NH) residents, and medications are a common, modifiable risk factor for FRIs. We developed and validated a novel Fall Injury Risk from Medications (FIRM-Rx) Index to quantify the burden of medications related to FRIs.                                                           Methods                     We reviewed 47 studies published from 1/1/1980-9/30/2024 and identified 18 medication classes associated with FRIs that were included in the FIRM-Rx Index. Estimates were bias-corrected and pooled to generate a subscore for each class. A continuous score was created by summing all subscores and categorized as zero, low-moderate (1-9.07), and high (≥9.08). Subjects included NH residents enrolled in Medicare fee-for-service and Part D (1/1/2017-12/31/2022). FRIs were identified using hospitalization claims. Fine-Gray sub-distribution hazards regression models estimated 6-month FRI hazards adjusting for demographic and clinical covariates. Calibration compared the predicted and observed FRI rates. Development occurred in a two-third sample (n = 792,073) and validation in the remaining sample (n = 396,605).                                                           Results                     In the development cohort, mean age was 82 years (range=65-114 years); 66.2% were female. Of FIRM-Rx scores 45.0% were low-moderate and 22.8% high. Mean follow-up was 125.6 days, and 13,073 (1.7%) experienced ≥1 FRI. Residents with a high score had an increased hazard of FRIs vs. residents with a score of zero (HR = 1.40; 95% CI:1.33-1.47). Discrimination was modest (C-index=0.67, 95% CI:0.66-0.68). Calibration was excellent. Results were robust in the validation sample.                                                           Conclusions                     Our novel validated FIRM-Rx Index may help target NH residents for medication review and could be used as a process measure in deprescribing trials.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08868-8",
+        "doi": "10.1186/s12877-026-08868-8",
+        "url": "https://doi.org/10.1186/s12877-026-08868-8",
+        "title": "Baseline gastrointestinal diseases and intrinsic capacity trajectories among older Chinese adults: a longitudinal CHARLS study",
+        "authors": [
+          "Xin Wang",
+          "Qi Zhao",
+          "Zeqin Wang",
+          "Yulin Song"
+        ],
+        "abstract": "Abstract                                        Background                     Gastrointestinal diseases (GID) commonly coexist with psychological and physical limitations, but their association with multidimensional intrinsic capacity (IC) over time is unclear. We examined baseline GID in relation to IC level and change among older Chinese adults.                                                           Methods                     We analysed 7,565 adults aged ≥ 60 years from CHARLS 2011–2015, including 1,667 with self-reported physician-diagnosed GID. Sex-specific bifactor models generated general IC scores. Boundary-constrained growth models used full-information maximum likelihood, and piecewise models estimated GID effects for 2011–2013 and 2013–2015. Sensitivity analyses addressed scoring, missing data, selection, and confounding.                                                           Results                                            Baseline GID was associated with lower IC (b = − 0.153 SD, 95% CI − 0.198 to − 0.107;                       p                        &lt; 0.001) and a less negative slope (+ 0.016 SD/year, 95% CI 0.003 to 0.030;                       p                        = 0.017). Piecewise contrasts were + 0.061 SD in 2011–2013 (                       p                        = 0.019) and + 0.002 SD in 2013–2015 (                       p                        = 0.928); their difference was not significant (+ 0.059 SD, 95% CI − 0.027 to 0.145;                       p                        = 0.179). Fixed-composition baseline associations were concentrated in psychological (− 0.240 SD) and self-rated sensory (− 0.143 SD) scores, with null estimates for locomotion, vitality, and cognition. ANCOVA was null (− 0.025 SD;                       p                        = 0.300). Neither estimand supported decline faster than 0.02 SD/year; only ANCOVA met equivalence at ± 0.02 SD/year.                                                                                Conclusions                     Baseline GID was associated with lower overall IC, mainly in psychological and self-rated sensory domains. The early estimate was positive and the late estimate was near zero, but their difference was not significant. Self-report bias, negative affectivity, measurement issues, and selection may contribute; sustained recovery was not established.                                                           Clinical trial number                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08880-y",
+        "doi": "10.1186/s12877-026-08880-y",
+        "url": "https://doi.org/10.1186/s12877-026-08880-y",
+        "title": "Prognostic performance of qSOFA, SOFA, and APACHE II in older adults with pneumonia-related sepsis: an age-stratified retrospective cohort study",
+        "authors": [
+          "Jianing Wen",
+          "Liang Qin",
+          "Yang Ju",
+          "Yi Zhang",
+          "Xiaoman Du",
+          "Xuefeng Zhong",
+          "Yanming Li"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08850-4",
+        "doi": "10.1186/s12877-026-08850-4",
+        "url": "https://doi.org/10.1186/s12877-026-08850-4",
+        "title": "Reduced posterior semicircular canal vHIT-derived gain and its association with performance on balance and mobility tests in healthy older adults: an exploratory cross-sectional study",
+        "authors": [
+          "Adrien Juranville",
+          "Thomas Bredin",
+          "Marie-Caroline Play",
+          "Alexandre Kubicki"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08869-7",
+        "doi": "10.1186/s12877-026-08869-7",
+        "url": "https://doi.org/10.1186/s12877-026-08869-7",
+        "title": "Performance of different early warning systems for prediction of 28-day mortality among geriatric emergency department patients",
+        "authors": [
+          "Mucahide Samli Helvaci",
+          "Adem Az",
+          "Ozgur Sogut"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08853-1",
+        "doi": "10.1186/s12877-026-08853-1",
+        "url": "https://doi.org/10.1186/s12877-026-08853-1",
+        "title": "Non-withdrawal delirium in older trauma surgery patients: a retrospective analysis of the association between daridorexant or antipsychotics/sedative treatment and duration of delirium",
+        "authors": [
+          "Christoph Beyersdorf",
+          "Helmut Frohnhofen",
+          "Henriette Louise Moellmann",
+          "Niklas Wergen",
+          "Eman Alhammadi",
+          "Uwe Maus",
+          "Carl Neuerburg",
+          "Carla Stenmanns"
+        ],
+        "abstract": "Abstract                                        Background                     Delirium is a common acute confusional state in older adults, often leading to adverse outcomes such as cognitive and functional decline, increased dependency, and mortality. To date, it remains unclear how delirium is best treated. While non-pharmacological measures have strong evidence in the prevention of delirium, data are inconsistentregarding pharmacological therapeutic strategies.                                                           Objective                     This retrospective analysis of an ongoing prospective observational study aimed to examine the association between daridorexant treatment and time to resolution of delirium in older surgical patients.                                                           Methods                                            We analyzed data from 170 older patients who developed delirium during their hospital stay at Heinrich-Heine-University hospital. Treatment for delirium was not predefined and left to the decision of the physician in charge. Patients received non-pharmacological measures exclusively                       n                        = 84), non-pharmacological measures and antipsychotics (                       n                        = 45), or non-pharmacological measures and daridorexant (                       n                        = 41). Delirium was diagnosed according to DSM-5 criteria using the 4 A’s Test (4 AT).                                                                                Results                                            The mean time to delirium resolution was significantly shorter in daridorexant-treated patients (2 days) compared to patients who received general measures exclusively (5 days) or antipsychotics/sedatives (7 days) (                       p                        &lt; 0.001). Dementia was significantly more frequent in patients who received antipsychotics. Multiple linear regression showed that daridorexant treatment, IADL, SIS, ICU-stay and cognitive impairment were associated with delirium resolution time.                                                                                Conclusion                     The findings must be interpreted with care due to the retrospective study design. However, the results suggest an association between daridorexant treatment and shorter delirium duration. Further randomized controlled trials are needed to confirm these results and to explore the neurobiological mechanisms underlying delirium and its treatment.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08773-0",
+        "doi": "10.1186/s12877-026-08773-0",
+        "url": "https://doi.org/10.1186/s12877-026-08773-0",
+        "title": "Exploring the experience of kinesiophobia among older adults with chronic obstructive pulmonary disease: a qualitative study",
+        "authors": [
+          "Jun Tian",
+          "Zhi-han Zhang",
+          "Zihan Ye",
+          "Xuanyu Pan",
+          "Huiying Hu",
+          "Zhenggang Zhu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-19",
         "fetched_from": "crossref"
       },
       {
@@ -119538,6 +120178,26 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1111/jgs.70888",
+        "doi": "10.1111/jgs.70888",
+        "url": "https://doi.org/10.1111/jgs.70888",
+        "title": "Preparing Physicians for Medical Aid in Dying: An Opportunity for the Medical Profession",
+        "authors": [
+          "Carly Zapata"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-16",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/aje/kwag263",
         "doi": "10.1093/aje/kwag263",
         "url": "https://doi.org/10.1093/aje/kwag263",
@@ -119901,26 +120561,6 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-17",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1111/jgs.70888",
-        "doi": "10.1111/jgs.70888",
-        "url": "https://doi.org/10.1111/jgs.70888",
-        "title": "Preparing Physicians for Medical Aid in Dying: An Opportunity for the Medical Profession",
-        "authors": [
-          "Carly Zapata"
-        ],
-        "abstract": "",
-        "source": "Journal of the American Geriatrics Society",
-        "issn": "0002-8614",
-        "date": "2026-12-16",
-        "subjects": [],
-        "domains": [
-          "elderCare",
-          "agingHealth"
-        ],
-        "firstSeen": "2026-12-18",
         "fetched_from": "crossref"
       },
       {
@@ -201026,6 +201666,91 @@
     ],
     "socialWork": [
       {
+        "id": "doi:10.1177/10497315261513292",
+        "doi": "10.1177/10497315261513292",
+        "url": "https://doi.org/10.1177/10497315261513292",
+        "title": "Agreeing on Risk, Disagreeing on Response: Placement Decisions in Poland",
+        "authors": [
+          "Jarosław Przeperski"
+        ],
+        "abstract": "Purpose                     This single-case study examined how consistently Polish social workers and family assistants judge the same child protection case, and whether disagreement arises in assessing the family or in moving from assessment to anticipated action.                                                           Method                     In 2023, 581 practitioners assessed an identical vignette and rated the likelihood of placement and of home-based intervention. We estimated within-group agreement, related variance in anticipated decisions to assessments, described decision patterns, and tested predictability by cross-validation.                                                           Results                                            Agreement was higher for risk (                       r                       wg                        = .68) and severity (.76) than for anticipated decisions (.20 to .37), in both professions. Assessments explained at most 16% of the variance in anticipated decisions. Four descriptive decision patterns coexisted, even among practitioners who rated the case as maximally severe, and measured characteristics predicted decisions poorly.                                                                                Discussion                     Most variation was not explained by the assessments. Explicit decision criteria warrant testing as a way to reduce unwanted variability.",
+        "source": "Research on Social Work Practice",
+        "issn": "1049-7315",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/10497315261516764",
+        "doi": "10.1177/10497315261516764",
+        "url": "https://doi.org/10.1177/10497315261516764",
+        "title": "Person-Centered Evaluation of a Parenting Program to Strengthen Family–School Relationships in Autism",
+        "authors": [
+          "Julia Belén López",
+          "Míriam Álvarez",
+          "Guacimara Rodríguez"
+        ],
+        "abstract": "Purpose                     Family–school relationships are essential to promote the well-being of autistic students. Evidence-based interventions should strengthen them. This study explored individual patterns of change in autistic families after participating in a parenting program and identified sociodemographic variables associated with them.                                                           Methods                     Participants were 83 parents of autistic children who attended the “Construyendo Alianzas” program and completed measures assessing parenting stress, family–professional partnership, and communication skill use.                                                           Results                                            The analysis identified a three-cluster solution. Cluster 1:                       Negative changes                       (13%), Cluster 2:                       Positive changes in parenting stress and child- and family-focused relationships                       (58%), and Cluster 3:                       Positive changes in child- and family-focused relationships and communication skills                       (29%). Results revealed an association between sociodemographic variables and each type of pattern of change.                                                                                Discussion                     The findings highlight the importance of adopting a person-centered approach when evaluating a program's effectiveness, as it allows social work professionals to provide responses tailored to the families’ specific needs.",
+        "source": "Research on Social Work Practice",
+        "issn": "1049-7315",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/bjsw/bcag315",
+        "doi": "10.1093/bjsw/bcag315",
+        "url": "https://doi.org/10.1093/bjsw/bcag315",
+        "title": "The Spiritual Development Spiral: A framework of spiritual development for social work education",
+        "authors": [
+          "Heather Marie Boynton",
+          "Ingrid Sinclair",
+          "Jacob Waschuk",
+          "Ibrahim Fayaz",
+          "Tamara Raine"
+        ],
+        "abstract": "Abstract                   As spirituality gains recognition within social work education, particularly concerning ethical, cultural, and relational dimensions, students’ experiences of spiritual formation remain underexamined. This study introduces the Spiritual Development Spiral (SDS), an empirically grounded extension of existing pluralistic and reflexive models of spiritual development, derived through qualitative thematic analysis of written reflections and digital stories from six students enrolled in an undergraduate spirituality elective. The SDS illustrates how students navigated spiritual growth through affective tension, identity negotiation, and epistemological expansion in response to spiritual content. Key themes included: (1) reflecting on inherited beliefs, (2) navigating tensions, disruption, and growth, (3) emerging pluralism and openness to spiritual diversity, (4) exploring spiritual integration in practice, and (5) considering barriers to spiritual integration in practice. Extending Boynton’s Spiritual Competency Framework, the SDS emphasizes developmental fluidity rather than fixed stage progression. Findings highlight the role of reflexivity, pluralism, and relational complexity in shaping students’ meaning-making and capacity for spiritually integrated practice. Implications are discussed for spiritually responsive curriculum design, spiritual competency development, and future research in spiritual pedagogy.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/hsw/hlag054",
+        "doi": "10.1093/hsw/hlag054",
+        "url": "https://doi.org/10.1093/hsw/hlag054",
+        "title": "Cultural Humility as an Equity Framework: A Call to Action for Social Work Practice with Latino/a/x Communities",
+        "authors": [
+          "Damaris Santiago",
+          "Monica L Woodard",
+          "Portia L Cole"
+        ],
+        "abstract": "",
+        "source": "Health &amp; Social Work",
+        "issn": "0360-7283",
+        "date": "2026-12-17",
+        "subjects": [],
+        "domains": [
+          "socialWork",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-18",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/bjsw/bcag321",
         "doi": "10.1093/bjsw/bcag321",
         "url": "https://doi.org/10.1093/bjsw/bcag321",
@@ -201064,28 +201789,6 @@
         "subjects": [],
         "domains": [
           "socialWork"
-        ],
-        "firstSeen": "2026-12-18",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1093/hsw/hlag054",
-        "doi": "10.1093/hsw/hlag054",
-        "url": "https://doi.org/10.1093/hsw/hlag054",
-        "title": "Cultural Humility as an Equity Framework: A Call to Action for Social Work Practice with Latino/a/x Communities",
-        "authors": [
-          "Damaris Santiago",
-          "Monica L Woodard",
-          "Portia L Cole"
-        ],
-        "abstract": "",
-        "source": "Health &amp; Social Work",
-        "issn": "0360-7283",
-        "date": "2026-12-17",
-        "subjects": [],
-        "domains": [
-          "socialWork",
-          "healthReform"
         ],
         "firstSeen": "2026-12-18",
         "fetched_from": "crossref"
@@ -218081,10 +218784,10 @@
   },
   "totals": {
     "socialSecurity": 1661,
-    "elderCare": 1440,
-    "healthReform": 2116,
-    "agingHealth": 3168,
-    "socialWork": 739
+    "elderCare": 1450,
+    "healthReform": 2124,
+    "agingHealth": 3178,
+    "socialWork": 742
   },
   "feeds_ok": 41
 }
