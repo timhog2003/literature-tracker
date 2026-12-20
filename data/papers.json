@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "fetched": "2026-12-19T06:38:40+00:00",
+  "date": "2026-12-20",
+  "fetched": "2026-12-20T06:46:45+00:00",
   "domains": {
     "socialSecurity": [
       {
@@ -26295,6 +26295,96 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70818",
+        "doi": "10.1111/jgs.70818",
+        "url": "https://doi.org/10.1111/jgs.70818",
+        "title": "Health Caring in Time of Corporatization",
+        "authors": [
+          "William B. Applegate"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-20",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08864-y",
+        "doi": "10.1186/s12877-026-08864-y",
+        "url": "https://doi.org/10.1186/s12877-026-08864-y",
+        "title": "Association of polypharmacy with medication transport behaviors and therapeutic indication awareness among older outpatients: a cross-sectional study",
+        "authors": [
+          "Mehmet Erdevir",
+          "Zeynep Kahyaoglu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-20",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08567-4",
+        "doi": "10.1186/s12877-026-08567-4",
+        "url": "https://doi.org/10.1186/s12877-026-08567-4",
+        "title": "Preoperative predictors of intraoperative hypothermia in elderly patients: a retrospective cohort study with external validation",
+        "authors": [
+          "Yongxing Li",
+          "Junfa Chen",
+          "Fenmei Shi",
+          "Bingbing Cao",
+          "Wenqi Wu",
+          "Kang Chen",
+          "Mao Zhou",
+          "Fengtao Ji"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-20",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08885-7",
+        "doi": "10.1186/s12877-026-08885-7",
+        "url": "https://doi.org/10.1186/s12877-026-08885-7",
+        "title": "Psychosocial and patient-reported outcomes of mandibular two-implant overdentures versus conventional complete dentures in edentulous older adults: a cross-sectional study",
+        "authors": [
+          "Eyyüp Altıntaş",
+          "Ayşe Rençber Kızılkaya",
+          "Aybüke Konuş"
+        ],
+        "abstract": "Abstract                                        Background                     Complete edentulism remains common among older adults and may affect not only oral function but also psychological and social well-being. Although mandibular two-implant overdentures offer functional advantages over conventional complete dentures, evidence on their broader psychosocial effects in older adults is limited. This study aimed to compare psychosocial and patient-reported outcomes in edentulous older patients rehabilitated with mandibular two-implant–supported overdentures and conventional complete dentures.                                                           Methods                                            In this cross-sectional study, 66 completely edentulous patients aged ≥ 65 years who had used their prostheses for at least 6 months were evaluated at a university prosthodontics department: 34 wearing conventional complete dentures and 32 rehabilitated with mandibular two-implant overdentures. All participants had completed their prosthetic treatment prior to enrollment. Self-esteem, body image, sleep quality, quality of life, and the psychosocial impact of dental esthetics were assessed using the Rosenberg Self-Esteem Scale, the Body Image Scale, the Pittsburgh Sleep Quality Index (PSQI), the World Health Organization Quality of Life–BREF (WHOQOL-BREF), and the Psychosocial Impact of Dental Aesthetics Questionnaire (PIDAQ). Groups were compared using the independent samples t-test, Mann–Whitney U test, or chi-square test, with significance set at                       p                        &lt; 0.05. Effect sizes (Cohen’s d or rank-biserial correlation) with 95% confidence intervals were also calculated.                                                                                Results                                            No statistically significant differences were found between the conventional denture and overdenture groups in self-esteem (median 25 vs. 26;                       p                        = 0.743), body image (mean 125.38 vs. 135.00;                       p                        = 0.234), PSQI total score (median 7 vs. 6;                       p                        = 0.353), the WHOQOL-BREF general health score or domains (                       p                        = 0.061–0.723), or PIDAQ score (mean 63.18 vs. 66.38;                       p                        = 0.333). Poor sleep quality was highly prevalent in both groups (79.4% vs. 78.1%;                       p                        = 1.000). Effect sizes were small to moderate (rank-biserial                       r                        = − 0.15 to 0.14; Cohen’s d = 0.17 to 0.48), and all 95% confidence intervals included zero.                                                                                Conclusions                     No statistically significant differences in psychosocial and patient-reported outcomes were found between mandibular two-implant–supported overdentures and conventional complete dentures in edentulous older adults. However, given the cross-sectional design and the limited sample size, these findings should not be interpreted as evidence of equivalence between the two treatment modalities, and adequately powered longitudinal studies are needed.                                                           Clinical trial number                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-20",
         "fetched_from": "crossref"
       },
       {
@@ -119503,6 +119593,96 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1111/jgs.70818",
+        "doi": "10.1111/jgs.70818",
+        "url": "https://doi.org/10.1111/jgs.70818",
+        "title": "Health Caring in Time of Corporatization",
+        "authors": [
+          "William B. Applegate"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-20",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08864-y",
+        "doi": "10.1186/s12877-026-08864-y",
+        "url": "https://doi.org/10.1186/s12877-026-08864-y",
+        "title": "Association of polypharmacy with medication transport behaviors and therapeutic indication awareness among older outpatients: a cross-sectional study",
+        "authors": [
+          "Mehmet Erdevir",
+          "Zeynep Kahyaoglu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-20",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08567-4",
+        "doi": "10.1186/s12877-026-08567-4",
+        "url": "https://doi.org/10.1186/s12877-026-08567-4",
+        "title": "Preoperative predictors of intraoperative hypothermia in elderly patients: a retrospective cohort study with external validation",
+        "authors": [
+          "Yongxing Li",
+          "Junfa Chen",
+          "Fenmei Shi",
+          "Bingbing Cao",
+          "Wenqi Wu",
+          "Kang Chen",
+          "Mao Zhou",
+          "Fengtao Ji"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-20",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08885-7",
+        "doi": "10.1186/s12877-026-08885-7",
+        "url": "https://doi.org/10.1186/s12877-026-08885-7",
+        "title": "Psychosocial and patient-reported outcomes of mandibular two-implant overdentures versus conventional complete dentures in edentulous older adults: a cross-sectional study",
+        "authors": [
+          "Eyyüp Altıntaş",
+          "Ayşe Rençber Kızılkaya",
+          "Aybüke Konuş"
+        ],
+        "abstract": "Abstract                                        Background                     Complete edentulism remains common among older adults and may affect not only oral function but also psychological and social well-being. Although mandibular two-implant overdentures offer functional advantages over conventional complete dentures, evidence on their broader psychosocial effects in older adults is limited. This study aimed to compare psychosocial and patient-reported outcomes in edentulous older patients rehabilitated with mandibular two-implant–supported overdentures and conventional complete dentures.                                                           Methods                                            In this cross-sectional study, 66 completely edentulous patients aged ≥ 65 years who had used their prostheses for at least 6 months were evaluated at a university prosthodontics department: 34 wearing conventional complete dentures and 32 rehabilitated with mandibular two-implant overdentures. All participants had completed their prosthetic treatment prior to enrollment. Self-esteem, body image, sleep quality, quality of life, and the psychosocial impact of dental esthetics were assessed using the Rosenberg Self-Esteem Scale, the Body Image Scale, the Pittsburgh Sleep Quality Index (PSQI), the World Health Organization Quality of Life–BREF (WHOQOL-BREF), and the Psychosocial Impact of Dental Aesthetics Questionnaire (PIDAQ). Groups were compared using the independent samples t-test, Mann–Whitney U test, or chi-square test, with significance set at                       p                        &lt; 0.05. Effect sizes (Cohen’s d or rank-biserial correlation) with 95% confidence intervals were also calculated.                                                                                Results                                            No statistically significant differences were found between the conventional denture and overdenture groups in self-esteem (median 25 vs. 26;                       p                        = 0.743), body image (mean 125.38 vs. 135.00;                       p                        = 0.234), PSQI total score (median 7 vs. 6;                       p                        = 0.353), the WHOQOL-BREF general health score or domains (                       p                        = 0.061–0.723), or PIDAQ score (mean 63.18 vs. 66.38;                       p                        = 0.333). Poor sleep quality was highly prevalent in both groups (79.4% vs. 78.1%;                       p                        = 1.000). Effect sizes were small to moderate (rank-biserial                       r                        = − 0.15 to 0.14; Cohen’s d = 0.17 to 0.48), and all 95% confidence intervals included zero.                                                                                Conclusions                     No statistically significant differences in psychosocial and patient-reported outcomes were found between mandibular two-implant–supported overdentures and conventional complete dentures in edentulous older adults. However, given the cross-sectional design and the limited sample size, these findings should not be interpreted as evidence of equivalence between the two treatment modalities, and adequately powered longitudinal studies are needed.                                                           Clinical trial number                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-20",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08855-z",
         "doi": "10.1186/s12877-026-08855-z",
         "url": "https://doi.org/10.1186/s12877-026-08855-z",
@@ -201666,6 +201846,47 @@
     ],
     "socialWork": [
       {
+        "id": "doi:10.1093/bjsw/bcag330",
+        "doi": "10.1093/bjsw/bcag330",
+        "url": "https://doi.org/10.1093/bjsw/bcag330",
+        "title": "Meaning making through emotional labor: Associations of emotional labor, meaning of work, and social work competency among Chinese community workers",
+        "authors": [
+          "Yuqi Yan",
+          "Nan Lu",
+          "Lei Shi"
+        ],
+        "abstract": "Abstract                   This study investigated the mediating role of the meaning of work in the association of two emotional labor strategies (i.e. surface acting and deep acting) with social work competency among Chinese community workers, along with the moderating role of organizational support in these associations. Using cluster sampling, a cross-sectional survey was conducted with 512 community workers from Gulou District, Fuzhou, China, in May 2025. Structural equation modeling was conducted to examine the hypotheses. Results showed a significant mediating role of meaning of work. Although surface acting was negatively related to meaning of work, deep acting exhibited a positive association. Meaning of work was positively related to social work competency. Organizational support not only buffered the negative association of surface acting with meaning of work and social work competency, but also amplified the positive association between meaning of work and competency. Nevertheless, it significantly mitigated the positive association between deep acting and meaning of work and had no moderating effect on the association between deep acting and social work competency. Findings provided a eudaimonic lens linking emotional labor and professional competency, and underscored the importance of developing community workers’ social work competency through both professional training and comprehensive organizational support.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-20",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/bjsw/bcag319",
+        "doi": "10.1093/bjsw/bcag319",
+        "url": "https://doi.org/10.1093/bjsw/bcag319",
+        "title": "Developing a preliminary evidence-based social work framework for community-based rehabilitation services in the Chinese context: A modified Delphi study",
+        "authors": [
+          "Lu-Yin Liang",
+          "Le-Jia Hao"
+        ],
+        "abstract": "Abstract                   Social work plays a pivotal role in community-based rehabilitation (CBR) services for persons with disabilities, and evidence-based practice (EBP) is crucial for effective service delivery. This study aimed to develop a preliminary evidence-based social work (EBSW) framework for disability-related CBR services, using the Chinese CBR context as an illustrative example. A modified Delphi method involving two rounds of expert consultation followed by the Analytic Hierarchy Process (AHP) was conducted. Fifteen experts participated in the Delphi consultation. Quantitative ratings and qualitative feedback were used to refine the indicator framework, with consensus assessed based on predefined criteria. The final indicator framework was then weighted using AHP. A positivity coefficient of 100 percent and an expert authority coefficient of 0.84 were obtained. Based on expert consensus, a preliminary EBSW framework for CBR services was established, comprising seven primary, fourteen secondary, and eight tertiary indicators. The primary indicators were needs identification (0.11), evidence acquisition (0.12), integrative analysis (0.14), service-plan development (0.10), service implementation (0.23), monitoring and evaluation (0.18), and continuous support and follow-up (0.12). The proposed preliminary framework provides a structured reference for evidence-informed decision-making in disability-related CBR services and contributes to efforts to contextualize EBSW within community-based disability services.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-20",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1177/10497315261513292",
         "doi": "10.1177/10497315261513292",
         "url": "https://doi.org/10.1177/10497315261513292",
@@ -218784,10 +219005,10 @@
   },
   "totals": {
     "socialSecurity": 1661,
-    "elderCare": 1450,
+    "elderCare": 1454,
     "healthReform": 2124,
-    "agingHealth": 3178,
-    "socialWork": 742
+    "agingHealth": 3182,
+    "socialWork": 744
   },
   "feeds_ok": 41
 }
