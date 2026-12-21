@@ -1,8 +1,31 @@
 {
-  "date": "2026-12-20",
-  "fetched": "2026-12-20T06:46:45+00:00",
+  "date": "2026-12-21",
+  "fetched": "2026-12-21T07:33:50+00:00",
   "domains": {
     "socialSecurity": [
+      {
+        "id": "doi:10.1111/1468-0009.70147",
+        "doi": "10.1111/1468-0009.70147",
+        "url": "https://doi.org/10.1111/1468-0009.70147",
+        "title": "Electrical Safety as Public Health Infrastructure: Preventing Residential Fires Through Policy, Codes, and Governance",
+        "authors": [
+          "PAUL K. HALVERSON",
+          "MEGAN FASZHOLZ",
+          "TAMMY GAMMON",
+          "RICHARD CAMPBELL"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Residential electrical fires illustrate a failure of prevention infrastructure: safety technologies and standards have advanced, but their benefits have not diffused evenly across the United States.                                                                                         Uneven adoption of updated electrical codes, aging housing stock, and deregulation continue to drive preventable residential fires that disproportionately affect lower‐income and racially marginalized communities.                                                                                         Embedding electrical safety within public health policy can meaningfully reduce preventable harm and strengthen community resilience.                                                                                                                                                                                        Context                     Residential electrical fires, electric shocks, and burn injuries remain significant yet largely preventable causes of morbidity and mortality in the United States. Although electrical safety technologies and standards have advanced substantially, their benefits have not been distributed equitably because of inconsistent adoption of electrical codes, aging housing stock, workforce constraints, and uneven regulatory enforcement. This Perspective examines residential electrical safety as a form of public health infrastructure and explores its implications for injury prevention and health equity.                                                           Methods                     This Perspective synthesizes evidence from national fire and injury surveillance data, electrical safety literature, policy analyses, and reports from government agencies, professional organizations, and industry stakeholders. It examines trends in residential electrical fires and injuries, adoption and implementation of the National Electrical Code, structural determinants of risk, and opportunities to integrate public health approaches into existing electrical safety governance and prevention systems.                                                           Findings                     Electrical failures cause tens of thousands of residential fires annually, resulting in hundreds of deaths, thousands of injuries, and billions of dollars in property damage. Fire‐related risks disproportionately affect lower‐income households, renters, communities of color, and residents of older housing. Although effective interventions, including arc‐fault and ground‐fault circuit interrupters, are available, inconsistent code adoption, deregulation, workforce shortages, and fragmented enforcement limit their population‐level impact. The persistence of these harms reflects gaps in policy, governance, and implementation rather than a lack of effective technical solutions alone. Public health organizations can complement existing electrical safety systems by strengthening surveillance, supporting evidence‐informed policymaking, communicating population health implications, facilitating cross‐sector collaboration, and integrating electrical safety into existing injury prevention and healthy housing initiatives.                                                           Conclusions                     Residential electrical safety should be recognized as an important component of public health infrastructure. Reducing preventable electrical injuries and fire‐related deaths requires coordinated efforts across regulatory, technical, housing, and public health systems. A public health framework that complements existing electrical safety institutions can strengthen prevention and address health inequities by bringing population health evidence, surveillance, and prevention expertise into existing policy and implementation processes.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-21",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1111/1468-0009.70155",
         "doi": "10.1111/1468-0009.70155",
@@ -26247,6 +26270,98 @@
       }
     ],
     "elderCare": [
+      {
+        "id": "doi:10.1186/s12877-026-08859-9",
+        "doi": "10.1186/s12877-026-08859-9",
+        "url": "https://doi.org/10.1186/s12877-026-08859-9",
+        "title": "The association between pain and quality of life among older adults hospitalised at a geriatric centre: a cross-sectional study",
+        "authors": [
+          "Beyzanur Eki̇ci̇",
+          "Ümmühan Aktürk"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-21",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70889",
+        "doi": "10.1111/jgs.70889",
+        "url": "https://doi.org/10.1111/jgs.70889",
+        "title": "Development and Assessment of Diagnostic Accuracy of a Telemedicine‐Based Delirium Assessment Tool (The\n                    <scp>TELE</scp>\n                    ‐\n                    <scp>CAM</scp>\n                    )",
+        "authors": [
+          "C. Adrian Austin",
+          "Kathy Ly",
+          "Lauren Shumpert",
+          "Joe Yi",
+          "Kerry Palihnich",
+          "Edward R. Marcantonio",
+          "Christine E. Kistler"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Delirium is a common, morbid condition affecting hospitalized older adults that frequently persists post‐hospitalization. Care for patients discharged with delirium is limited by a lack of a reliable delirium assessment that does not require in‐person administration. We sought to validate a telemedicine‐based delirium assessment tool (the TELE‐CAM) by determining its performance characteristics compared to an in‐person reference standard delirium assessment.                                                           Methods                     Prospective cohort study conducted from August 2023 through May 2025. All participants received an in‐person and telemedicine delirium assessment in the hospital, and again in the home setting within 72 hours of hospital discharge. We enrolled English‐speaking patients ≥ 65 years anticipated to require at least 2 nights of hospital admission for either an acute medical issue or major, nonemergent surgery. Participants were required to have a dedicated care partner who could assist with telemedicine assessment post discharge. Our primary outcome was the diagnostic performance of the TELE‐CAM in the home setting compared to the reference standard, an in‐person evaluation using the 3D‐CAM. We calculated diagnostic test characteristics and 95% confidence intervals for sensitivity, specificity, positive predictive value (PPV), negative predictive value (NPV), and overall accuracy.                                                           Results                     We approached 144 participants and enrolled 80. Mean age was 79.9 ± 7.9 years. 48 (60%) were female. Based on the reference standard, 32/67 (47.7%) participants were delirious at the in‐hospital assessments and 20/64 participants (33.3%) were delirious at the in‐home assessments. The sensitivity and specificity of the in‐home TELE‐CAM compared to the reference standard were 1.00 (95% CI: 0.82, 1.00) and 0.95 (95% CI: 0.84, 0.99), respectively. The median duration of time to complete the TELE‐CAM was 5:00 minutes.                                                           Conclusions                     The TELE‐CAM is a highly accurate and quick method to assess delirium via a telehealth platform. It could be helpful to both researchers and clinicians following patients with delirium post‐discharge.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-20",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-21",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70898",
+        "doi": "10.1111/jgs.70898",
+        "url": "https://doi.org/10.1111/jgs.70898",
+        "title": "Little g, Big Gap: Why Postgraduate Medical Training Must Finally Teach the Care of Older Adults",
+        "authors": [
+          "Mandi Sehgal",
+          "Andrea Wershof Schwartz"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-20",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-21",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70904",
+        "doi": "10.1111/jgs.70904",
+        "url": "https://doi.org/10.1111/jgs.70904",
+        "title": "Inpatient Mobility, Recalled Encouragement, and Walking Beliefs Among Older Veterans: A Secondary Analysis",
+        "authors": [
+          "Katlin Harker",
+          "Karen M. Stechuchak",
+          "Kayla W. Kilpatrick",
+          "Caitlin Kappler",
+          "Susan N. Hastings"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Inactivity during hospitalization has been linked to multiple undesirable events despite physical activity being an accepted component of healthy aging. Research on communication interventions to influence physical activity behaviors among adult populations has not yet reported the role of encouragement to walk during hospitalization. This study aims to (1) describe walking experiences among community‐dwelling older adults during hospitalization at Veterans Affairs Medical Centers, and (2) examine the relationship between patient‐perceived walking encouragement and patient‐perceived importance of walking to recovery.                                                           Methods                     A secondary analysis of survey data from a stepped‐wedge implementation study of a hospital‐based mobility program at 8 Veterans Affairs hospitals was performed using descriptive statistics (aim 1) and a multivariable ordered logistic regression model (Aim 2).                                                           Results                     The analytic cohort consisted of 580 participants with a mean age of 70.5 years (SD = 7.3) and 95.3% were male. Most respondents, 80.1%, reported ≥ 1 walk outside of their room during admission. Respondents reported encouragement to walk and education on walking importance at lower rates, 41.1% and 55.7% respectively. Receiving encouragement to walk was associated with higher perceived importance of walking (OR = 1.73, 95% CI: 1.12, 2.69).                                                           Conclusions                     Walking experiences among respondents indicate supportive inpatient mobility practices and highlight the potential for encouragement as a communication intervention to support inpatient mobility.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-20",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-21",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1186/s12877-026-08808-6",
         "doi": "10.1186/s12877-026-08808-6",
@@ -62952,6 +63067,27 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1007/s40273-026-01704-2",
+        "doi": "10.1007/s40273-026-01704-2",
+        "url": "https://doi.org/10.1007/s40273-026-01704-2",
+        "title": "Evaluating LDCT Lung Cancer Screening Strategies: A Systematic Review of Age-Range Comparisons\t, Screening Intervals, and Cohort Structure in Cost-Effectiveness Analyses",
+        "authors": [
+          "Xiaolan Xu",
+          "Patricia Fitzpatrick",
+          "James F. O’Mahony"
+        ],
+        "abstract": "",
+        "source": "PharmacoEconomics",
+        "issn": "1170-7690",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-21",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1001/jama.2026.26132",
         "doi": "10.1001/jama.2026.26132",
         "url": "https://doi.org/10.1001/jama.2026.26132",
@@ -63099,6 +63235,29 @@
           "healthReform"
         ],
         "firstSeen": "2026-12-19",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70147",
+        "doi": "10.1111/1468-0009.70147",
+        "url": "https://doi.org/10.1111/1468-0009.70147",
+        "title": "Electrical Safety as Public Health Infrastructure: Preventing Residential Fires Through Policy, Codes, and Governance",
+        "authors": [
+          "PAUL K. HALVERSON",
+          "MEGAN FASZHOLZ",
+          "TAMMY GAMMON",
+          "RICHARD CAMPBELL"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Residential electrical fires illustrate a failure of prevention infrastructure: safety technologies and standards have advanced, but their benefits have not diffused evenly across the United States.                                                                                         Uneven adoption of updated electrical codes, aging housing stock, and deregulation continue to drive preventable residential fires that disproportionately affect lower‐income and racially marginalized communities.                                                                                         Embedding electrical safety within public health policy can meaningfully reduce preventable harm and strengthen community resilience.                                                                                                                                                                                        Context                     Residential electrical fires, electric shocks, and burn injuries remain significant yet largely preventable causes of morbidity and mortality in the United States. Although electrical safety technologies and standards have advanced substantially, their benefits have not been distributed equitably because of inconsistent adoption of electrical codes, aging housing stock, workforce constraints, and uneven regulatory enforcement. This Perspective examines residential electrical safety as a form of public health infrastructure and explores its implications for injury prevention and health equity.                                                           Methods                     This Perspective synthesizes evidence from national fire and injury surveillance data, electrical safety literature, policy analyses, and reports from government agencies, professional organizations, and industry stakeholders. It examines trends in residential electrical fires and injuries, adoption and implementation of the National Electrical Code, structural determinants of risk, and opportunities to integrate public health approaches into existing electrical safety governance and prevention systems.                                                           Findings                     Electrical failures cause tens of thousands of residential fires annually, resulting in hundreds of deaths, thousands of injuries, and billions of dollars in property damage. Fire‐related risks disproportionately affect lower‐income households, renters, communities of color, and residents of older housing. Although effective interventions, including arc‐fault and ground‐fault circuit interrupters, are available, inconsistent code adoption, deregulation, workforce shortages, and fragmented enforcement limit their population‐level impact. The persistence of these harms reflects gaps in policy, governance, and implementation rather than a lack of effective technical solutions alone. Public health organizations can complement existing electrical safety systems by strengthening surveillance, supporting evidence‐informed policymaking, communicating population health implications, facilitating cross‐sector collaboration, and integrating electrical safety into existing injury prevention and healthy housing initiatives.                                                           Conclusions                     Residential electrical safety should be recognized as an important component of public health infrastructure. Reducing preventable electrical injuries and fire‐related deaths requires coordinated efforts across regulatory, technical, housing, and public health systems. A public health framework that complements existing electrical safety institutions can strengthen prevention and address health inequities by bringing population health evidence, surveillance, and prevention expertise into existing policy and implementation processes.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-21",
         "fetched_from": "crossref"
       },
       {
@@ -119540,6 +119699,98 @@
           "healthReform"
         ],
         "firstSeen": "2026-11-25",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08859-9",
+        "doi": "10.1186/s12877-026-08859-9",
+        "url": "https://doi.org/10.1186/s12877-026-08859-9",
+        "title": "The association between pain and quality of life among older adults hospitalised at a geriatric centre: a cross-sectional study",
+        "authors": [
+          "Beyzanur Eki̇ci̇",
+          "Ümmühan Aktürk"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-21",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70889",
+        "doi": "10.1111/jgs.70889",
+        "url": "https://doi.org/10.1111/jgs.70889",
+        "title": "Development and Assessment of Diagnostic Accuracy of a Telemedicine‐Based Delirium Assessment Tool (The\n                    <scp>TELE</scp>\n                    ‐\n                    <scp>CAM</scp>\n                    )",
+        "authors": [
+          "C. Adrian Austin",
+          "Kathy Ly",
+          "Lauren Shumpert",
+          "Joe Yi",
+          "Kerry Palihnich",
+          "Edward R. Marcantonio",
+          "Christine E. Kistler"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Delirium is a common, morbid condition affecting hospitalized older adults that frequently persists post‐hospitalization. Care for patients discharged with delirium is limited by a lack of a reliable delirium assessment that does not require in‐person administration. We sought to validate a telemedicine‐based delirium assessment tool (the TELE‐CAM) by determining its performance characteristics compared to an in‐person reference standard delirium assessment.                                                           Methods                     Prospective cohort study conducted from August 2023 through May 2025. All participants received an in‐person and telemedicine delirium assessment in the hospital, and again in the home setting within 72 hours of hospital discharge. We enrolled English‐speaking patients ≥ 65 years anticipated to require at least 2 nights of hospital admission for either an acute medical issue or major, nonemergent surgery. Participants were required to have a dedicated care partner who could assist with telemedicine assessment post discharge. Our primary outcome was the diagnostic performance of the TELE‐CAM in the home setting compared to the reference standard, an in‐person evaluation using the 3D‐CAM. We calculated diagnostic test characteristics and 95% confidence intervals for sensitivity, specificity, positive predictive value (PPV), negative predictive value (NPV), and overall accuracy.                                                           Results                     We approached 144 participants and enrolled 80. Mean age was 79.9 ± 7.9 years. 48 (60%) were female. Based on the reference standard, 32/67 (47.7%) participants were delirious at the in‐hospital assessments and 20/64 participants (33.3%) were delirious at the in‐home assessments. The sensitivity and specificity of the in‐home TELE‐CAM compared to the reference standard were 1.00 (95% CI: 0.82, 1.00) and 0.95 (95% CI: 0.84, 0.99), respectively. The median duration of time to complete the TELE‐CAM was 5:00 minutes.                                                           Conclusions                     The TELE‐CAM is a highly accurate and quick method to assess delirium via a telehealth platform. It could be helpful to both researchers and clinicians following patients with delirium post‐discharge.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-20",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-21",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70898",
+        "doi": "10.1111/jgs.70898",
+        "url": "https://doi.org/10.1111/jgs.70898",
+        "title": "Little g, Big Gap: Why Postgraduate Medical Training Must Finally Teach the Care of Older Adults",
+        "authors": [
+          "Mandi Sehgal",
+          "Andrea Wershof Schwartz"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-20",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-21",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70904",
+        "doi": "10.1111/jgs.70904",
+        "url": "https://doi.org/10.1111/jgs.70904",
+        "title": "Inpatient Mobility, Recalled Encouragement, and Walking Beliefs Among Older Veterans: A Secondary Analysis",
+        "authors": [
+          "Katlin Harker",
+          "Karen M. Stechuchak",
+          "Kayla W. Kilpatrick",
+          "Caitlin Kappler",
+          "Susan N. Hastings"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Inactivity during hospitalization has been linked to multiple undesirable events despite physical activity being an accepted component of healthy aging. Research on communication interventions to influence physical activity behaviors among adult populations has not yet reported the role of encouragement to walk during hospitalization. This study aims to (1) describe walking experiences among community‐dwelling older adults during hospitalization at Veterans Affairs Medical Centers, and (2) examine the relationship between patient‐perceived walking encouragement and patient‐perceived importance of walking to recovery.                                                           Methods                     A secondary analysis of survey data from a stepped‐wedge implementation study of a hospital‐based mobility program at 8 Veterans Affairs hospitals was performed using descriptive statistics (aim 1) and a multivariable ordered logistic regression model (Aim 2).                                                           Results                     The analytic cohort consisted of 580 participants with a mean age of 70.5 years (SD = 7.3) and 95.3% were male. Most respondents, 80.1%, reported ≥ 1 walk outside of their room during admission. Respondents reported encouragement to walk and education on walking importance at lower rates, 41.1% and 55.7% respectively. Receiving encouragement to walk was associated with higher perceived importance of walking (OR = 1.73, 95% CI: 1.12, 2.69).                                                           Conclusions                     Walking experiences among respondents indicate supportive inpatient mobility practices and highlight the potential for encouragement as a communication intervention to support inpatient mobility.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-20",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-21",
         "fetched_from": "crossref"
       },
       {
@@ -201887,6 +202138,31 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1177/10497315261490825",
+        "doi": "10.1177/10497315261490825",
+        "url": "https://doi.org/10.1177/10497315261490825",
+        "title": "Acceptance and Commitment Therapy Group for Left-Behind Older Parents With Anxiety",
+        "authors": [
+          "Daniel Kim Wan Young",
+          "Daphne Yi Ting Cheng",
+          "Jerf Wai Keung Yeung",
+          "Alan Tsz Lun Tam",
+          "Yammi Man Yan Yuen",
+          "Nelson Wai Yiu Tam",
+          "Kooni Yuk Ling Ma"
+        ],
+        "abstract": "Purpose                     There is growing concern worldwide about the impact of adult children's emigration on the mental health of their left-behind older parents. This pilot study evaluated the feasibility and efficacy of an Acceptance and Commitment Therapy (ACT) group designed to help left-behind older parents in Hong Kong manage grief and psychological distress.                                                           Method                     Using a quasi-experimental research design, participants received an eight-session ACT group in addition to treatment as usual (TAU), that is, interest classes and leisure activities, while the control group received TAU only.                                                           Results                     The ACT group had a low dropout rate of 5.6% and a mean adherence rate of 78.63%. For participants with clinical anxiety, the ACT group, compared to the control group, showed better improvements in anxiety, grief symptoms, and psychological well-being.                                                           Discussion                     Preliminary findings of this pilot study support the feasibility and potential benefits of the ACT group for left-behind older parents with clinical anxiety.",
+        "source": "Research on Social Work Practice",
+        "issn": "1049-7315",
+        "date": "2026-12-19",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-21",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1177/10497315261513292",
         "doi": "10.1177/10497315261513292",
         "url": "https://doi.org/10.1177/10497315261513292",
@@ -219004,11 +219280,11 @@
     ]
   },
   "totals": {
-    "socialSecurity": 1661,
-    "elderCare": 1454,
-    "healthReform": 2124,
-    "agingHealth": 3182,
-    "socialWork": 744
+    "socialSecurity": 1662,
+    "elderCare": 1458,
+    "healthReform": 2126,
+    "agingHealth": 3186,
+    "socialWork": 745
   },
   "feeds_ok": 41
 }
