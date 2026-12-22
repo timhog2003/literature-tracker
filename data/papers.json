@@ -1,8 +1,120 @@
 {
-  "date": "2026-12-21",
-  "fetched": "2026-12-21T07:33:50+00:00",
+  "date": "2026-12-22",
+  "fetched": "2026-12-22T07:45:34+00:00",
   "domains": {
     "socialSecurity": [
+      {
+        "id": "doi:10.1215/00703370-12949604",
+        "doi": "10.1215/00703370-12949604",
+        "url": "https://doi.org/10.1215/00703370-12949604",
+        "title": "Divorce, Remarriage, and Fertility in Japan: A Research Note",
+        "authors": [
+          "James M. Raymo",
+          "Shohei Yoda",
+          "Miho Iwasawa",
+          "Setsuya Fukuda"
+        ],
+        "abstract": "Highlights                   We quantify the contributions of divorce and remarriage to completed cohort fertility in Japan. Depending on assumptions, divorce contributes to slightly lower completed fertility. Remarriage contributes to 4‒7% higher completed fertility. Understanding fertility in Japan requires attention to divorce, remarriage, and childbearing within higher order marriages.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12949004",
+        "doi": "10.1215/00703370-12949004",
+        "url": "https://doi.org/10.1215/00703370-12949004",
+        "title": "Subnational Birth Squeezes: Male–Female TFR Differences Across Eight High- and Middle-Income Countries Over Time",
+        "authors": [
+          "Henrik-Alexander Schubert",
+          "Christian Dudel"
+        ],
+        "abstract": "Highlights                   This study provides a detailed conceptual and methodological discussion of the birth squeeze concept and how it can be measured. It proposes four demographic approaches to obtain thresholds that mark extreme TFR ratios, that is, birth squeezes. We present a new high-quality data source for the study of male‒female fertility differentials at the subnational level that draws on vital statistics and register data from eight countries, some of which have received little attention in the literature. We provide comparative evidence of the relevance of the birth squeeze, and of fertility differentials more broadly, at the subnational level, covering not only high-income countries but also middle-income countries.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12952984",
+        "doi": "10.1215/00703370-12952984",
+        "url": "https://doi.org/10.1215/00703370-12952984",
+        "title": "A Competing Risks Analysis of Victims and Survivors: The Impact of Different Socioeconomic Factors on Cause-Specific Early Childhood Mortality Risks in Amsterdam, 1856–1865",
+        "authors": [
+          "Mayra Murkens",
+          "Tim Riswick",
+          "Jeanine Houwing-Duistermaat"
+        ],
+        "abstract": "Highlights                   Socioeconomic inequalities in health among young children existed in mid-nineteenth-century Amsterdam. Different measures of socioeconomic status (occupations, rental values, and neighborhood differences) affect survival individually. Infant mortality and early childhood mortality should be studied separately; this study confirms that socioeconomic inequalities and underlying causes of death can differ substantially between the age groups. Deaths lacking a specific cause of death description were socially differentiated as well, suggesting that medical consumption was dependent on social status.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12957043",
+        "doi": "10.1215/00703370-12957043",
+        "url": "https://doi.org/10.1215/00703370-12957043",
+        "title": "Patterns of Nonresident Father Involvement and Pathways Through Father–Child Relationship Quality to Adolescent Behavioral Outcomes: A Person-Centered Approach",
+        "authors": [
+          "Hyunjoon Um"
+        ],
+        "abstract": "Highlights                   Five distinct father involvement patterns are identified in early childhood. Early involvement is linked to adolescent behaviors through father‒child relationship quality. Growing and consistently high involvement are associated with fewer behavioral problems among adolescents. Minimal early involvement is associated with the weakest adolescent outcomes. No pattern showed social engagement without accompanying financial support.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12959853",
+        "doi": "10.1215/00703370-12959853",
+        "url": "https://doi.org/10.1215/00703370-12959853",
+        "title": "Germany on the Move: Exploring Migration and Commuting Trends Using the German Microcensus, 1985–2019",
+        "authors": [
+          "Nico Stawarz",
+          "Andreas Genoni",
+          "Heiko Rüger",
+          "Andreas Ette",
+          "Thomas Skora",
+          "Matthias Rosenbaum-Feldbrügge",
+          "Nikola Sander"
+        ],
+        "abstract": "Highlights                   The study compares migration and commuting trends over the period 1985–2019. It uses German Microcensus data, a representative 1% sample of households. The results show an increase in both international migration and commuting rates. Internal migration rates have remained relatively stable. The largest increases in mobility are among younger and higher educated groups.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1111/1468-0009.70147",
         "doi": "10.1111/1468-0009.70147",
@@ -26289,6 +26401,262 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-21",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/geront/gnag269",
+        "doi": "10.1093/geront/gnag269",
+        "url": "https://doi.org/10.1093/geront/gnag269",
+        "title": "Measuring Person-Directed Environments: Establishing the Structure of the Environmental Audit Scoring Evaluation (EASE)",
+        "authors": [
+          "Migette L Kaup",
+          "Margaret P Calkins",
+          "Adam Davey"
+        ],
+        "abstract": "Abstract                                        Background and Objectives                     Person-directed care (PDC) is a priority to support quality of life for older adults living in long-term care settings. Empirical evidence linking environmental design to resident outcomes is mounting; however, advances in the field have been restricted by the lack of comprehensive, validated tools that measure specific characteristics across the range of contemporary PDC settings. First empirical evidence is provided for the factorial structure of the Environmental Audit Scoring Evaluation (EASE), designed to address these limitations.                                                           Research Design and Methods                     EASE assessments were completed in 228 nursing homes and assisted living areas in the United States and Canada selected to reflect the full spectrum of building design types as well as dementia-integrated and dementia-segregated settings. Dimensionality was determined using parallel analysis via principal components followed by principal axis factoring with oblique rotation for interpretation.                                                           Results                     12 factors accounted for 51.4% of total covariance. Dimensions represented key elements of person-directed environments, reflecting household coherence, functional environmental features, residential sensory characteristics, activity enrichment, and social participation. Reliability estimates were acceptable to excellent for all factors (alpha = .69-.91; omega = .61-.91), and factor inter-correlations were generally modest (Mdn r = 0.08, [-0.06-0.31]).                                                           Discussion and Implications                     EASE assesses multiple, theoretically meaningful dimensions of person-directed environments. First evidence for EASE structure provides a foundation for examining relationships between specific environmental characteristics and resident outcomes, including the effectiveness of strategic environmental design in relation to quality measures in long-term care settings.",
+        "source": "The Gerontologist",
+        "issn": "0016-9013",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/geront/gnag275",
+        "doi": "10.1093/geront/gnag275",
+        "url": "https://doi.org/10.1093/geront/gnag275",
+        "title": "Living Arrangement Transitions under Stress: Financial Loss, ADL Decline, and Life Satisfaction Across Race–Gender Groups",
+        "authors": [
+          "Wuyi Dong"
+        ],
+        "abstract": "Abstract                                        Background and Objectives                     Later-life stressors such as financial loss and functional decline may lead older adults to change with whom they live, but it is unclear whether these changes are linked to life satisfaction or whether these links differ across race–gender groups.                                                           Research Design and Methods                     We pooled two four-year Health and Retirement Study panels (2016–2020 and 2018–2022; N = 5,848 adults aged 55 and older). Survey-weighted generalized structural equation models related financial loss and activities of daily living (ADL) decline to eight living arrangement patterns and follow-up life satisfaction, adjusting for baseline life satisfaction.                                                           Results                     Relative to stable living only with a spouse/partner, financial loss was associated with two stable arrangements (living alone; living with others) and three transitions (alone to living with others, spouse/partner only to living alone, and others to living alone). Both stable arrangements and spouse/partner-only-to-alone moves were also associated with lower life satisfaction. Race–gender group moderated these links: compared with White men, financial loss was less strongly associated with stable living with others and others-to-alone moves among Black women and stable living alone among Hispanic men; spouse/partner-only-to-others moves were associated with lower life satisfaction among Black men but higher among Hispanic women. ADL decline was associated with lower life satisfaction but not with living arrangements.                                                           Discussion and Implications                     Financial loss and life satisfaction intersect in living arrangements whose meaning varies by race and gender. Services should consider living arrangements alongside economic and functional needs.",
+        "source": "The Gerontologist",
+        "issn": "0016-9013",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/geront/gnag276",
+        "doi": "10.1093/geront/gnag276",
+        "url": "https://doi.org/10.1093/geront/gnag276",
+        "title": "Impact of Caregiver Support, Perception, and Health on Receiving Annual Wellness Visit by Medicare Enrollees",
+        "authors": [
+          "Samuel V David",
+          "Mukaila A Raji",
+          "Jeong Hoon Jang",
+          "Huey-Ming Tzeng",
+          "Yong-Fang Kuo"
+        ],
+        "abstract": "Abstract                                        Background and Objectives                     Annual wellness visits (AWVs) are associated with improved chronic disease management and earlier dementia diagnosis, yet receipt remains modest among Medicare beneficiaries. It is unclear how caregiver characteristics affect AWV receipt. This study examined care-recipient and caregiver characteristics associated with AWV receipt.                                                           Research Design and Methods                     This retrospective study used linked NHATS, NSOC, and Medicare claims data. The cohort included 918 Medicare beneficiaries with at least one informal caregiver and no AWV in the prior 12 months. Exposures were care-recipient characteristics and caregiver sociodemographic, caregiving, support, and health characteristics. The outcome was receipt of a Medicare AWV within 12 months after the caregiver survey. Survey-weighted logistic regression examined care-recipient and caregiver characteristics associated with AWV receipt, including a fully adjusted model incorporating both domains.                                                           Results                     Among the cohort, 18.1% received their first AWV within 12 months. In the fully adjusted model, female care recipients, those living in metropolitan areas, and those with higher comorbidity burden were more likely to receive an AWV, while non-White care recipients were less likely. Among caregiver factors, care recipients whose caregivers had higher confidence, more positive view of the caregiving relationship, and self-rated health of very good/good vs excellent were more likely to receive an AWV.                                                           Discussion and Implications                     Caregiver characteristics were associated with AWV receipt beyond care-recipient factors. These findings highlight the potential importance of considering caregiver characteristics in efforts to understand and improve AWV utilization among Medicare beneficiaries with informal caregivers.",
+        "source": "The Gerontologist",
+        "issn": "0016-9013",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag285",
+        "doi": "10.1093/gerona/glag285",
+        "url": "https://doi.org/10.1093/gerona/glag285",
+        "title": "Compounds to Test in the Interventions Testing Program – Feb 26, 2027, Deadline",
+        "authors": [
+          "Viviana Perez-Montes"
+        ],
+        "abstract": "",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag293",
+        "doi": "10.1093/gerona/glag293",
+        "url": "https://doi.org/10.1093/gerona/glag293",
+        "title": "Immunoinflammatory Regulation by Ubiquitination Modifications in Aging",
+        "authors": [
+          "Xuan Qin",
+          "Jinling Liu",
+          "Chao Chen",
+          "Caiqun Huang",
+          "DanXia Liu",
+          "Jiaqi Xiao",
+          "Zimeng Wang",
+          "Chenxi Yang",
+          "Ziyu Wang",
+          "Lihua Qu",
+          "Xinghua Pan"
+        ],
+        "abstract": "Abstract                   Aging represents a multifaceted, irreversible physiological process characterized by progressive functional decline across molecular, cellular, tissue, and organ levels. Immunosenescence, a hallmark of aging defined as gradual immune function deterioration, accompanies low-grade, chronic, sterile systemic inflammation termed \"inflammaging\". Regulation of aging-associated immune inflammation correlates tightly with multiple epigenetic and post-translational regulatory mechanisms; among these, ubiquitination–a critical post-translational modification–may serve as a key molecular bridge linking gene expression, environmental cues, and the aging cascade. This modification exerts pivotal control over immune cell function and the etiopathogenesis of age-related disorders. Herein, we systematically elaborate on the core mechanisms of ubiquitination and its dynamic regulation of immune cells within the aging microenvironment.We highlight how dysregulated ubiquitination may contribute to the vicious cycle between immunosenescence and chronic inflammation, and further potential associations between ubiquitination imbalance and age-associated disorders. Finally, we comprehensively evaluate research progress and clinical translational potential of emerging therapies targeting the ubiquitination pathway, thereby delivering novel theoretical perspectives and actionable intervention strategies to counteract immunosenescence and foster healthy aging.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08860-2",
+        "doi": "10.1186/s12877-026-08860-2",
+        "url": "https://doi.org/10.1186/s12877-026-08860-2",
+        "title": "Comparative effects of exercise modalities on global cognition in older adults with mild cognitive impairment: a systematic review and network meta-analysis",
+        "authors": [
+          "Yaoyi Guo",
+          "Jichao Liu",
+          "Ruyue Li",
+          "Yuwei Ji",
+          "Fang Zhao",
+          "Rui Xiao",
+          "Xiaoyu Yang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08893-7",
+        "doi": "10.1186/s12877-026-08893-7",
+        "url": "https://doi.org/10.1186/s12877-026-08893-7",
+        "title": "Impact of osteoporosis risk and depressive symptoms on cognitive decline: a longitudinal cohort study based on CHARLS",
+        "authors": [
+          "Niansi Ye",
+          "Linying Zhang",
+          "Xinyi Zhang",
+          "Xiaohong Yu",
+          "Li Wang",
+          "Yifan Kang",
+          "Ying He"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08889-3",
+        "doi": "10.1186/s12877-026-08889-3",
+        "url": "https://doi.org/10.1186/s12877-026-08889-3",
+        "title": "Data-driven clustering of post-injury complaints in older adults with mild traumatic brain injury",
+        "authors": [
+          "Yadong Liu",
+          "Mayra Bittencourt",
+          "Nikki S. Thüss",
+          "Joukje van der Naalt",
+          "Natasha M. Maurits"
+        ],
+        "abstract": "Abstract                                        Background                     Mild traumatic brain injury (mTBI) in older adults can lead to persistent complaints affecting recovery. Although post-injury complaints have been grouped into domains in younger populations, complaint structures specifically derived from older cohorts remain insufficiently studied. This study identified data-driven complaint clusters in older adults with mTBI using exploratory factor analysis, community detection, and hierarchical clustering; compared these with predefined complaint clusters from younger adults; and evaluated their associations with recovery at 3 and 6 months post-injury.                                                           Methods                     A total of 150 older adults (aged ≥ 60 years) with mTBI completed the Head Injury Symptom Checklist at two weeks post-injury. Complaint groupings were identified using exploratory factor analysis, community detection, and hierarchical clustering. Recovery status (complete recovery [CR] vs. incomplete recovery [IR]) was assessed using the Glasgow Outcome Scale–Extended at 3 and 6 months. Group differences in complaint clusters between CR and IR were analyzed using Mann–Whitney U tests. Support vector machine models incorporating demographic, psychological, and cluster scores predicted outcomes, and SHapley Additive exPlanations (SHAP) analysis interpreted feature importance.                                                           Results                     Exploratory factor analysis identified six complaint clusters, community detection identified four, and hierarchical clustering identified five. Clusters containing self-reported cognitive complaints consistently showed higher scores in participants with incomplete recovery at both timepoints. Across all models, independent test-set AUC-ROC values ranged from 0.62 to 0.76, indicating poor-to-acceptable discrimination, with complaint groupings containing self-reported cognitive items showing the most consistent relevance across methods.                                                           Conclusion                     Data-driven clustering identified clinically relevant complaint groupings in older adults following mTBI. Groupings containing self-reported cognitive complaints were the most convergent across methods and were consistently associated with incomplete recovery. These findings support further investigation of complaint structures in older adults with mTBI.                                                           Clinical trial number                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08866-w",
+        "doi": "10.1186/s12877-026-08866-w",
+        "url": "https://doi.org/10.1186/s12877-026-08866-w",
+        "title": "Falls beyond mobility: a pragmatic geriatric screening approach in clinically stable older adults",
+        "authors": [
+          "Hande Selvi Öztorun",
+          "Kamile Silay"
+        ],
+        "abstract": "Abstract                                        Background                     Falls in older adults represent a complex geriatric syndrome driven by multidimensional vulnerability extending beyond impaired mobility alone. Although comprehensive geriatric assessment (CGA) is considered the reference standard for fall risk evaluation, its routine use is often limited by time and resource constraints in real-world clinical settings. Therefore, practical screening approaches that facilitate early awareness of fall risk and guide further assessment are needed.                                                           Methods                     This retrospective observational study included 574 clinically stable, ambulatory adults aged ≥ 65 years selected from a comprehensive geriatric assessment database after extensive exclusion of conditions directly precipitating falls. Clinical characteristics, geriatric assessment domains, and routine laboratory parameters were evaluated. Falls were defined as a documented history of at least one fall. Two multivariable logistic regression models were constructed: one incorporating clinical and geriatric variables and another integrating clinical and laboratory variables. Based on independent predictors identified in the geriatric model, a simplified clinical screening tool (FAST-Fall Screening Tool) was developed. Discriminative performance was assessed using receiver operating characteristic (ROC) analysis.                                                           Results                     Among the participants, 148 (25.8%) reported a history of falls. In the backward multivariable geriatric model, polypharmacy (OR 1.06, 95% CI 1.00–1.12), poorer nutritional status (MNA-SF; OR 0.91, 95% CI 0.85–0.97), and higher depressive symptom burden (GDS; OR 1.08, 95% CI 1.03–1.14) remained independently associated with falls. In the laboratory-based model, higher lactate dehydrogenase (LDH) (OR 1.005 per 1 U/L) and higher 25-hydroxyvitamin D levels (OR 1.008 per 1 ng/mL) were independently associated with falls.                     The FAST-Fall Screening Tool, comprising ≥5 medications, MNA-SF ≤11, and GDS ≥5 (score range 0–3), demonstrated modest discriminative ability for falls (AUC 0.61, 95% CI 0.56–0.67), while the multivariable geriatric model achieved an AUC of 0.66 (95% CI 0.61–0.71). Using a cut-off of ≥2 points, individuals classified as high risk had a significantly higher prevalence of falls (34.2% vs. 18.8%, p &lt; 0.001).                     In exploratory bootstrap optimism correction of fixed-covariate logistic models (1,000 resamples), the corrected AUC was 0.628 for both the eight-variable and three-variable models; these analyses did not repeat variable selection or score derivation.                                                           Conclusions                     Falls in clinically stable older adults are strongly associated with nutritional vulnerability, depressive symptoms, and polypharmacy, underscoring the importance of non-mobility–based geriatric domains. The FAST-Fall Screening Tool was intentionally developed as a brief, pragmatic screening approach to enhance early fall risk awareness and to support referral for comprehensive geriatric assessment rather than to provide individual-level prediction. External validation and prospective evaluation are warranted.                                                           Clinical trial number                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08883-9",
+        "doi": "10.1186/s12877-026-08883-9",
+        "url": "https://doi.org/10.1186/s12877-026-08883-9",
+        "title": "The Impact of smart health and elderly care on older adults’ consumption intention for elderly care services",
+        "authors": [
+          "He Jiang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08887-5",
+        "doi": "10.1186/s12877-026-08887-5",
+        "url": "https://doi.org/10.1186/s12877-026-08887-5",
+        "title": "Digital knowledge management in home care: a mixed-method study of the usability and user experience of a QR code–based system",
+        "authors": [
+          "Susanne Assander",
+          "Aileen Bergström",
+          "Sebastiaan Meijer",
+          "Susanne Guidetti"
+        ],
+        "abstract": "Abstract                                        Background                     Home care organisations face persistent challenges in knowledge management and interprofessional communication, hindering effective information sharing and person-centred support for older adults. Research on digital knowledge management systems in home care remains limited. Hence, QR-codes in the older adults’ homes, linked to a content management system, were tested with home care staff (HCS) to give access to information on older adult’s wanted and needed activities and preferred support.                                                           Aim                     To explore home care staff’s perceived usability of and user experience with a novel digital knowledge management system facilitating a person-centred approach.                                                           Methods                                            A convergent mixed-methods design was applied in a Swedish home care agency. Phase 1 mapped current technology use and perspectives through a questionnaire. In phase 2, HCS in Unit 1 (                       n                        = 5) completed task-based usability tests. In phase 3 and 4, the system was piloted for 12 weeks with HCS in Unit 2 (                       n                        = 40) and 15 older adults receiving home care. User experiences were evaluated through group and individual interviews. Data were analysed with descriptive statistics and deductive content analysis based on usability dimensions (effectiveness, efficiency, satisfaction).                                                                                Results                     The system demonstrated high perceived usability in the test environment. During the pilot, all 15 QR codes were scanned 232 times. However, HCS who regularly visited the same clients perceived the information as redundant, as they already considered themselves knowledgeable about clients’ needs. HCS and their managers recognised the system’s potential to strengthen person-centred care, particularly for supporting information sharing with substitute staff, healthcare professionals, and significant others. Organisational time pressure and task-oriented structures were identified as barriers. Overall, the findings revealed a gap between high perceived usability in controlled testing and the complexity of real-world implementation.                                                           Conclusions                     The digital knowledge management system showed high perceived usability in the test-environment but revealed important challenges when used in practice by the HCS. The findings highlight the importance of aligning digital knowledge management systems with organisational workflows and information practices in home care. Future studies should expand the focus to include perspectives of older adults to evaluate the system’s impact on person-centred care and healthy ageing in place.                                                           Trial registration                     The research received ethical approval from the Swedish Ethical Review Authority (Registration no: 2017/1439-31/1 and 2020–06830). Clinical trial number: not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
         "fetched_from": "crossref"
       },
       {
@@ -63067,6 +63435,241 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1001/jama.2026.20887",
+        "doi": "10.1001/jama.2026.20887",
+        "url": "https://doi.org/10.1001/jama.2026.20887",
+        "title": "Euphemisms and Equivalents in Teaching and Practice",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.25953",
+        "doi": "10.1001/jama.2026.25953",
+        "url": "https://doi.org/10.1001/jama.2026.25953",
+        "title": "Prior Authorization Denial or Delay Reported by Adults With Insurance",
+        "authors": [
+          "Young-Rock Hong",
+          "Joseph Lipscomb",
+          "Arch G. Mainous"
+        ],
+        "abstract": "This study estimates the prevalence of prior authorization denial or delay among adults with public or private insurance and its association with forgone or delayed care, financial sacrifice, and administrative time.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26418",
+        "doi": "10.1001/jama.2026.26418",
+        "url": "https://doi.org/10.1001/jama.2026.26418",
+        "title": "Heat-Related Mortality in Working-Age Adults—Reply",
+        "authors": [
+          "Jonathan J. Szeto",
+          "Sean Hennessy",
+          "Sameed Ahmed M. Khatana"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.25890",
+        "doi": "10.1001/jama.2026.25890",
+        "url": "https://doi.org/10.1001/jama.2026.25890",
+        "title": "What Is Dupuytren Contracture?",
+        "authors": [
+          "Kristin L. Walter"
+        ],
+        "abstract": "This JAMA Patient Page describes the risk factors, diagnosis, and treatment of patients with Dupuytren contracture, which is a condition that can limit hand use.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26415",
+        "doi": "10.1001/jama.2026.26415",
+        "url": "https://doi.org/10.1001/jama.2026.26415",
+        "title": "Heat-Related Mortality in Working-Age Adults",
+        "authors": [
+          "Lawrence A. Haber",
+          "Brie A. Williams"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.20858",
+        "doi": "10.1001/jama.2026.20858",
+        "url": "https://doi.org/10.1001/jama.2026.20858",
+        "title": "Watershed",
+        "authors": [
+          "Ann E. Wallace"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.20861",
+        "doi": "10.1001/jama.2026.20861",
+        "url": "https://doi.org/10.1001/jama.2026.20861",
+        "title": "Tides Like Blood Flow: Poetry, Medicine, and the Extended Metaphor",
+        "authors": [
+          "Rafael Campo"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.23195",
+        "doi": "10.1001/jama.2026.23195",
+        "url": "https://doi.org/10.1001/jama.2026.23195",
+        "title": "Dupuytren Contracture",
+        "authors": [
+          "Kevin C. Chung"
+        ],
+        "abstract": "This JAMA Insights discusses the pathophysiology, clinical presentation and diagnosis, and treatment of Dupuytren contracture.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1097/ede.0000000000002076",
+        "doi": "10.1097/ede.0000000000002076",
+        "url": "https://doi.org/10.1097/ede.0000000000002076",
+        "title": "Impact of the First Nirsevimab Immunization Campaign on Infant RSV-related Emergency Department Visits and Hospitalizations in Québec, Canada: Erratum",
+        "authors": [
+          "Amandine Bemmo",
+          "Élise Fortin",
+          "Patrick Fortin",
+          "Radhouene Doggui",
+          "Charles-Antoine Guay",
+          "Rachid Amini",
+          "Sara Carazo",
+          "Jesse Papenburg",
+          "Rodica Gilca"
+        ],
+        "abstract": "",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1097/ede.0000000000002077",
+        "doi": "10.1097/ede.0000000000002077",
+        "url": "https://doi.org/10.1097/ede.0000000000002077",
+        "title": "Maximum temperature difference: A method to study anovulation using basal body temperature",
+        "authors": [
+          "D. Robert McConnaughey",
+          "Eleonora Benhar Noccioli",
+          "Agathe van Lamsweerde",
+          "Erica Brondolin",
+          "Jack Pearson",
+          "Elina Berglund Scherwitzl",
+          "Raoul Scherwitzl",
+          "Allen J. Wilcox",
+          "Donna D. Baird",
+          "Anne Marie Z. Jukic"
+        ],
+        "abstract": "Background:                     Anovulatory menstrual cycles are infertile and can occur sporadically in healthy women. Little is known about possible causes. The methods considered optimal for defining anovulatory cycles are impractical for large studies.                                                           Methods:                     There is a rise in basal body temperature (BBT) after ovulation that is not seen in anovulatory cycles. Our method of assessing anovulation looks for an absence of this temperature rise. We divide each menstrual cycle at successive cycle-day cut points, calculate the difference in average temperature between the days before and after each cut point, then identify the maximum temperature difference (“Max Temp Difference”) across all cut points. We hypothesized that the greater this difference, the less likely the cycle is to be anovulatory.                                                           Results:                     We examined BBT data from 1,332,519 menstrual cycles from Natural Cycles (NC°), a commercial software application. We used the NC° determination of “ovulatory” or “anovulatory” cycles as a reference. The boxplot distributions of Max Temp Difference were lower among NC°-defined anovulatory cycles. Using receiver operating characteristic (ROC) curve analyses, Max Temp Difference was a strong predictor of NC°-defined anovulation (area under curve = 0.93). As a further test, we examined changes in Max Temp Difference with age (older age being a known risk factor for anovulation) and found lower mean values at older ages.                                                           Conclusions:                     Max Temp Difference is a strong predictor of anovulatory menstrual cycles that can be used to identify risk factors for anovulation in large data sets with BBT data.",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag323",
+        "doi": "10.1093/aje/kwag323",
+        "url": "https://doi.org/10.1093/aje/kwag323",
+        "title": "Reply to: Role of simulation-based analyses in self-controlled vaccine effectiveness studies",
+        "authors": [
+          "Paddy Farrington",
+          "Mounia Hocine",
+          "Yonas Ghebremichael-Weldeselassie",
+          "Jérémie Botton"
+        ],
+        "abstract": "",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1007/s40273-026-01704-2",
         "doi": "10.1007/s40273-026-01704-2",
         "url": "https://doi.org/10.1007/s40273-026-01704-2",
@@ -63083,6 +63686,29 @@
         "subjects": [],
         "domains": [
           "healthReform"
+        ],
+        "firstSeen": "2026-12-21",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70147",
+        "doi": "10.1111/1468-0009.70147",
+        "url": "https://doi.org/10.1111/1468-0009.70147",
+        "title": "Electrical Safety as Public Health Infrastructure: Preventing Residential Fires Through Policy, Codes, and Governance",
+        "authors": [
+          "PAUL K. HALVERSON",
+          "MEGAN FASZHOLZ",
+          "TAMMY GAMMON",
+          "RICHARD CAMPBELL"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Residential electrical fires illustrate a failure of prevention infrastructure: safety technologies and standards have advanced, but their benefits have not diffused evenly across the United States.                                                                                         Uneven adoption of updated electrical codes, aging housing stock, and deregulation continue to drive preventable residential fires that disproportionately affect lower‐income and racially marginalized communities.                                                                                         Embedding electrical safety within public health policy can meaningfully reduce preventable harm and strengthen community resilience.                                                                                                                                                                                        Context                     Residential electrical fires, electric shocks, and burn injuries remain significant yet largely preventable causes of morbidity and mortality in the United States. Although electrical safety technologies and standards have advanced substantially, their benefits have not been distributed equitably because of inconsistent adoption of electrical codes, aging housing stock, workforce constraints, and uneven regulatory enforcement. This Perspective examines residential electrical safety as a form of public health infrastructure and explores its implications for injury prevention and health equity.                                                           Methods                     This Perspective synthesizes evidence from national fire and injury surveillance data, electrical safety literature, policy analyses, and reports from government agencies, professional organizations, and industry stakeholders. It examines trends in residential electrical fires and injuries, adoption and implementation of the National Electrical Code, structural determinants of risk, and opportunities to integrate public health approaches into existing electrical safety governance and prevention systems.                                                           Findings                     Electrical failures cause tens of thousands of residential fires annually, resulting in hundreds of deaths, thousands of injuries, and billions of dollars in property damage. Fire‐related risks disproportionately affect lower‐income households, renters, communities of color, and residents of older housing. Although effective interventions, including arc‐fault and ground‐fault circuit interrupters, are available, inconsistent code adoption, deregulation, workforce shortages, and fragmented enforcement limit their population‐level impact. The persistence of these harms reflects gaps in policy, governance, and implementation rather than a lack of effective technical solutions alone. Public health organizations can complement existing electrical safety systems by strengthening surveillance, supporting evidence‐informed policymaking, communicating population health implications, facilitating cross‐sector collaboration, and integrating electrical safety into existing injury prevention and healthy housing initiatives.                                                           Conclusions                     Residential electrical safety should be recognized as an important component of public health infrastructure. Reducing preventable electrical injuries and fire‐related deaths requires coordinated efforts across regulatory, technical, housing, and public health systems. A public health framework that complements existing electrical safety institutions can strengthen prevention and address health inequities by bringing population health evidence, surveillance, and prevention expertise into existing policy and implementation processes.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-18",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
         ],
         "firstSeen": "2026-12-21",
         "fetched_from": "crossref"
@@ -63235,29 +63861,6 @@
           "healthReform"
         ],
         "firstSeen": "2026-12-19",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1111/1468-0009.70147",
-        "doi": "10.1111/1468-0009.70147",
-        "url": "https://doi.org/10.1111/1468-0009.70147",
-        "title": "Electrical Safety as Public Health Infrastructure: Preventing Residential Fires Through Policy, Codes, and Governance",
-        "authors": [
-          "PAUL K. HALVERSON",
-          "MEGAN FASZHOLZ",
-          "TAMMY GAMMON",
-          "RICHARD CAMPBELL"
-        ],
-        "abstract": "Policy Points                                                                                                                                         Residential electrical fires illustrate a failure of prevention infrastructure: safety technologies and standards have advanced, but their benefits have not diffused evenly across the United States.                                                                                         Uneven adoption of updated electrical codes, aging housing stock, and deregulation continue to drive preventable residential fires that disproportionately affect lower‐income and racially marginalized communities.                                                                                         Embedding electrical safety within public health policy can meaningfully reduce preventable harm and strengthen community resilience.                                                                                                                                                                                        Context                     Residential electrical fires, electric shocks, and burn injuries remain significant yet largely preventable causes of morbidity and mortality in the United States. Although electrical safety technologies and standards have advanced substantially, their benefits have not been distributed equitably because of inconsistent adoption of electrical codes, aging housing stock, workforce constraints, and uneven regulatory enforcement. This Perspective examines residential electrical safety as a form of public health infrastructure and explores its implications for injury prevention and health equity.                                                           Methods                     This Perspective synthesizes evidence from national fire and injury surveillance data, electrical safety literature, policy analyses, and reports from government agencies, professional organizations, and industry stakeholders. It examines trends in residential electrical fires and injuries, adoption and implementation of the National Electrical Code, structural determinants of risk, and opportunities to integrate public health approaches into existing electrical safety governance and prevention systems.                                                           Findings                     Electrical failures cause tens of thousands of residential fires annually, resulting in hundreds of deaths, thousands of injuries, and billions of dollars in property damage. Fire‐related risks disproportionately affect lower‐income households, renters, communities of color, and residents of older housing. Although effective interventions, including arc‐fault and ground‐fault circuit interrupters, are available, inconsistent code adoption, deregulation, workforce shortages, and fragmented enforcement limit their population‐level impact. The persistence of these harms reflects gaps in policy, governance, and implementation rather than a lack of effective technical solutions alone. Public health organizations can complement existing electrical safety systems by strengthening surveillance, supporting evidence‐informed policymaking, communicating population health implications, facilitating cross‐sector collaboration, and integrating electrical safety into existing injury prevention and healthy housing initiatives.                                                           Conclusions                     Residential electrical safety should be recognized as an important component of public health infrastructure. Reducing preventable electrical injuries and fire‐related deaths requires coordinated efforts across regulatory, technical, housing, and public health systems. A public health framework that complements existing electrical safety institutions can strengthen prevention and address health inequities by bringing population health evidence, surveillance, and prevention expertise into existing policy and implementation processes.",
-        "source": "The Milbank Quarterly",
-        "issn": "0887-378X",
-        "date": "2026-12-18",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "socialSecurity"
-        ],
-        "firstSeen": "2026-12-21",
         "fetched_from": "crossref"
       },
       {
@@ -119720,6 +120323,454 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-21",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/geront/gnag269",
+        "doi": "10.1093/geront/gnag269",
+        "url": "https://doi.org/10.1093/geront/gnag269",
+        "title": "Measuring Person-Directed Environments: Establishing the Structure of the Environmental Audit Scoring Evaluation (EASE)",
+        "authors": [
+          "Migette L Kaup",
+          "Margaret P Calkins",
+          "Adam Davey"
+        ],
+        "abstract": "Abstract                                        Background and Objectives                     Person-directed care (PDC) is a priority to support quality of life for older adults living in long-term care settings. Empirical evidence linking environmental design to resident outcomes is mounting; however, advances in the field have been restricted by the lack of comprehensive, validated tools that measure specific characteristics across the range of contemporary PDC settings. First empirical evidence is provided for the factorial structure of the Environmental Audit Scoring Evaluation (EASE), designed to address these limitations.                                                           Research Design and Methods                     EASE assessments were completed in 228 nursing homes and assisted living areas in the United States and Canada selected to reflect the full spectrum of building design types as well as dementia-integrated and dementia-segregated settings. Dimensionality was determined using parallel analysis via principal components followed by principal axis factoring with oblique rotation for interpretation.                                                           Results                     12 factors accounted for 51.4% of total covariance. Dimensions represented key elements of person-directed environments, reflecting household coherence, functional environmental features, residential sensory characteristics, activity enrichment, and social participation. Reliability estimates were acceptable to excellent for all factors (alpha = .69-.91; omega = .61-.91), and factor inter-correlations were generally modest (Mdn r = 0.08, [-0.06-0.31]).                                                           Discussion and Implications                     EASE assesses multiple, theoretically meaningful dimensions of person-directed environments. First evidence for EASE structure provides a foundation for examining relationships between specific environmental characteristics and resident outcomes, including the effectiveness of strategic environmental design in relation to quality measures in long-term care settings.",
+        "source": "The Gerontologist",
+        "issn": "0016-9013",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/geront/gnag275",
+        "doi": "10.1093/geront/gnag275",
+        "url": "https://doi.org/10.1093/geront/gnag275",
+        "title": "Living Arrangement Transitions under Stress: Financial Loss, ADL Decline, and Life Satisfaction Across Race–Gender Groups",
+        "authors": [
+          "Wuyi Dong"
+        ],
+        "abstract": "Abstract                                        Background and Objectives                     Later-life stressors such as financial loss and functional decline may lead older adults to change with whom they live, but it is unclear whether these changes are linked to life satisfaction or whether these links differ across race–gender groups.                                                           Research Design and Methods                     We pooled two four-year Health and Retirement Study panels (2016–2020 and 2018–2022; N = 5,848 adults aged 55 and older). Survey-weighted generalized structural equation models related financial loss and activities of daily living (ADL) decline to eight living arrangement patterns and follow-up life satisfaction, adjusting for baseline life satisfaction.                                                           Results                     Relative to stable living only with a spouse/partner, financial loss was associated with two stable arrangements (living alone; living with others) and three transitions (alone to living with others, spouse/partner only to living alone, and others to living alone). Both stable arrangements and spouse/partner-only-to-alone moves were also associated with lower life satisfaction. Race–gender group moderated these links: compared with White men, financial loss was less strongly associated with stable living with others and others-to-alone moves among Black women and stable living alone among Hispanic men; spouse/partner-only-to-others moves were associated with lower life satisfaction among Black men but higher among Hispanic women. ADL decline was associated with lower life satisfaction but not with living arrangements.                                                           Discussion and Implications                     Financial loss and life satisfaction intersect in living arrangements whose meaning varies by race and gender. Services should consider living arrangements alongside economic and functional needs.",
+        "source": "The Gerontologist",
+        "issn": "0016-9013",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/geront/gnag276",
+        "doi": "10.1093/geront/gnag276",
+        "url": "https://doi.org/10.1093/geront/gnag276",
+        "title": "Impact of Caregiver Support, Perception, and Health on Receiving Annual Wellness Visit by Medicare Enrollees",
+        "authors": [
+          "Samuel V David",
+          "Mukaila A Raji",
+          "Jeong Hoon Jang",
+          "Huey-Ming Tzeng",
+          "Yong-Fang Kuo"
+        ],
+        "abstract": "Abstract                                        Background and Objectives                     Annual wellness visits (AWVs) are associated with improved chronic disease management and earlier dementia diagnosis, yet receipt remains modest among Medicare beneficiaries. It is unclear how caregiver characteristics affect AWV receipt. This study examined care-recipient and caregiver characteristics associated with AWV receipt.                                                           Research Design and Methods                     This retrospective study used linked NHATS, NSOC, and Medicare claims data. The cohort included 918 Medicare beneficiaries with at least one informal caregiver and no AWV in the prior 12 months. Exposures were care-recipient characteristics and caregiver sociodemographic, caregiving, support, and health characteristics. The outcome was receipt of a Medicare AWV within 12 months after the caregiver survey. Survey-weighted logistic regression examined care-recipient and caregiver characteristics associated with AWV receipt, including a fully adjusted model incorporating both domains.                                                           Results                     Among the cohort, 18.1% received their first AWV within 12 months. In the fully adjusted model, female care recipients, those living in metropolitan areas, and those with higher comorbidity burden were more likely to receive an AWV, while non-White care recipients were less likely. Among caregiver factors, care recipients whose caregivers had higher confidence, more positive view of the caregiving relationship, and self-rated health of very good/good vs excellent were more likely to receive an AWV.                                                           Discussion and Implications                     Caregiver characteristics were associated with AWV receipt beyond care-recipient factors. These findings highlight the potential importance of considering caregiver characteristics in efforts to understand and improve AWV utilization among Medicare beneficiaries with informal caregivers.",
+        "source": "The Gerontologist",
+        "issn": "0016-9013",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag285",
+        "doi": "10.1093/gerona/glag285",
+        "url": "https://doi.org/10.1093/gerona/glag285",
+        "title": "Compounds to Test in the Interventions Testing Program – Feb 26, 2027, Deadline",
+        "authors": [
+          "Viviana Perez-Montes"
+        ],
+        "abstract": "",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag293",
+        "doi": "10.1093/gerona/glag293",
+        "url": "https://doi.org/10.1093/gerona/glag293",
+        "title": "Immunoinflammatory Regulation by Ubiquitination Modifications in Aging",
+        "authors": [
+          "Xuan Qin",
+          "Jinling Liu",
+          "Chao Chen",
+          "Caiqun Huang",
+          "DanXia Liu",
+          "Jiaqi Xiao",
+          "Zimeng Wang",
+          "Chenxi Yang",
+          "Ziyu Wang",
+          "Lihua Qu",
+          "Xinghua Pan"
+        ],
+        "abstract": "Abstract                   Aging represents a multifaceted, irreversible physiological process characterized by progressive functional decline across molecular, cellular, tissue, and organ levels. Immunosenescence, a hallmark of aging defined as gradual immune function deterioration, accompanies low-grade, chronic, sterile systemic inflammation termed \"inflammaging\". Regulation of aging-associated immune inflammation correlates tightly with multiple epigenetic and post-translational regulatory mechanisms; among these, ubiquitination–a critical post-translational modification–may serve as a key molecular bridge linking gene expression, environmental cues, and the aging cascade. This modification exerts pivotal control over immune cell function and the etiopathogenesis of age-related disorders. Herein, we systematically elaborate on the core mechanisms of ubiquitination and its dynamic regulation of immune cells within the aging microenvironment.We highlight how dysregulated ubiquitination may contribute to the vicious cycle between immunosenescence and chronic inflammation, and further potential associations between ubiquitination imbalance and age-associated disorders. Finally, we comprehensively evaluate research progress and clinical translational potential of emerging therapies targeting the ubiquitination pathway, thereby delivering novel theoretical perspectives and actionable intervention strategies to counteract immunosenescence and foster healthy aging.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08860-2",
+        "doi": "10.1186/s12877-026-08860-2",
+        "url": "https://doi.org/10.1186/s12877-026-08860-2",
+        "title": "Comparative effects of exercise modalities on global cognition in older adults with mild cognitive impairment: a systematic review and network meta-analysis",
+        "authors": [
+          "Yaoyi Guo",
+          "Jichao Liu",
+          "Ruyue Li",
+          "Yuwei Ji",
+          "Fang Zhao",
+          "Rui Xiao",
+          "Xiaoyu Yang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08893-7",
+        "doi": "10.1186/s12877-026-08893-7",
+        "url": "https://doi.org/10.1186/s12877-026-08893-7",
+        "title": "Impact of osteoporosis risk and depressive symptoms on cognitive decline: a longitudinal cohort study based on CHARLS",
+        "authors": [
+          "Niansi Ye",
+          "Linying Zhang",
+          "Xinyi Zhang",
+          "Xiaohong Yu",
+          "Li Wang",
+          "Yifan Kang",
+          "Ying He"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08889-3",
+        "doi": "10.1186/s12877-026-08889-3",
+        "url": "https://doi.org/10.1186/s12877-026-08889-3",
+        "title": "Data-driven clustering of post-injury complaints in older adults with mild traumatic brain injury",
+        "authors": [
+          "Yadong Liu",
+          "Mayra Bittencourt",
+          "Nikki S. Thüss",
+          "Joukje van der Naalt",
+          "Natasha M. Maurits"
+        ],
+        "abstract": "Abstract                                        Background                     Mild traumatic brain injury (mTBI) in older adults can lead to persistent complaints affecting recovery. Although post-injury complaints have been grouped into domains in younger populations, complaint structures specifically derived from older cohorts remain insufficiently studied. This study identified data-driven complaint clusters in older adults with mTBI using exploratory factor analysis, community detection, and hierarchical clustering; compared these with predefined complaint clusters from younger adults; and evaluated their associations with recovery at 3 and 6 months post-injury.                                                           Methods                     A total of 150 older adults (aged ≥ 60 years) with mTBI completed the Head Injury Symptom Checklist at two weeks post-injury. Complaint groupings were identified using exploratory factor analysis, community detection, and hierarchical clustering. Recovery status (complete recovery [CR] vs. incomplete recovery [IR]) was assessed using the Glasgow Outcome Scale–Extended at 3 and 6 months. Group differences in complaint clusters between CR and IR were analyzed using Mann–Whitney U tests. Support vector machine models incorporating demographic, psychological, and cluster scores predicted outcomes, and SHapley Additive exPlanations (SHAP) analysis interpreted feature importance.                                                           Results                     Exploratory factor analysis identified six complaint clusters, community detection identified four, and hierarchical clustering identified five. Clusters containing self-reported cognitive complaints consistently showed higher scores in participants with incomplete recovery at both timepoints. Across all models, independent test-set AUC-ROC values ranged from 0.62 to 0.76, indicating poor-to-acceptable discrimination, with complaint groupings containing self-reported cognitive items showing the most consistent relevance across methods.                                                           Conclusion                     Data-driven clustering identified clinically relevant complaint groupings in older adults following mTBI. Groupings containing self-reported cognitive complaints were the most convergent across methods and were consistently associated with incomplete recovery. These findings support further investigation of complaint structures in older adults with mTBI.                                                           Clinical trial number                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08866-w",
+        "doi": "10.1186/s12877-026-08866-w",
+        "url": "https://doi.org/10.1186/s12877-026-08866-w",
+        "title": "Falls beyond mobility: a pragmatic geriatric screening approach in clinically stable older adults",
+        "authors": [
+          "Hande Selvi Öztorun",
+          "Kamile Silay"
+        ],
+        "abstract": "Abstract                                        Background                     Falls in older adults represent a complex geriatric syndrome driven by multidimensional vulnerability extending beyond impaired mobility alone. Although comprehensive geriatric assessment (CGA) is considered the reference standard for fall risk evaluation, its routine use is often limited by time and resource constraints in real-world clinical settings. Therefore, practical screening approaches that facilitate early awareness of fall risk and guide further assessment are needed.                                                           Methods                     This retrospective observational study included 574 clinically stable, ambulatory adults aged ≥ 65 years selected from a comprehensive geriatric assessment database after extensive exclusion of conditions directly precipitating falls. Clinical characteristics, geriatric assessment domains, and routine laboratory parameters were evaluated. Falls were defined as a documented history of at least one fall. Two multivariable logistic regression models were constructed: one incorporating clinical and geriatric variables and another integrating clinical and laboratory variables. Based on independent predictors identified in the geriatric model, a simplified clinical screening tool (FAST-Fall Screening Tool) was developed. Discriminative performance was assessed using receiver operating characteristic (ROC) analysis.                                                           Results                     Among the participants, 148 (25.8%) reported a history of falls. In the backward multivariable geriatric model, polypharmacy (OR 1.06, 95% CI 1.00–1.12), poorer nutritional status (MNA-SF; OR 0.91, 95% CI 0.85–0.97), and higher depressive symptom burden (GDS; OR 1.08, 95% CI 1.03–1.14) remained independently associated with falls. In the laboratory-based model, higher lactate dehydrogenase (LDH) (OR 1.005 per 1 U/L) and higher 25-hydroxyvitamin D levels (OR 1.008 per 1 ng/mL) were independently associated with falls.                     The FAST-Fall Screening Tool, comprising ≥5 medications, MNA-SF ≤11, and GDS ≥5 (score range 0–3), demonstrated modest discriminative ability for falls (AUC 0.61, 95% CI 0.56–0.67), while the multivariable geriatric model achieved an AUC of 0.66 (95% CI 0.61–0.71). Using a cut-off of ≥2 points, individuals classified as high risk had a significantly higher prevalence of falls (34.2% vs. 18.8%, p &lt; 0.001).                     In exploratory bootstrap optimism correction of fixed-covariate logistic models (1,000 resamples), the corrected AUC was 0.628 for both the eight-variable and three-variable models; these analyses did not repeat variable selection or score derivation.                                                           Conclusions                     Falls in clinically stable older adults are strongly associated with nutritional vulnerability, depressive symptoms, and polypharmacy, underscoring the importance of non-mobility–based geriatric domains. The FAST-Fall Screening Tool was intentionally developed as a brief, pragmatic screening approach to enhance early fall risk awareness and to support referral for comprehensive geriatric assessment rather than to provide individual-level prediction. External validation and prospective evaluation are warranted.                                                           Clinical trial number                     Not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08883-9",
+        "doi": "10.1186/s12877-026-08883-9",
+        "url": "https://doi.org/10.1186/s12877-026-08883-9",
+        "title": "The Impact of smart health and elderly care on older adults’ consumption intention for elderly care services",
+        "authors": [
+          "He Jiang"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08887-5",
+        "doi": "10.1186/s12877-026-08887-5",
+        "url": "https://doi.org/10.1186/s12877-026-08887-5",
+        "title": "Digital knowledge management in home care: a mixed-method study of the usability and user experience of a QR code–based system",
+        "authors": [
+          "Susanne Assander",
+          "Aileen Bergström",
+          "Sebastiaan Meijer",
+          "Susanne Guidetti"
+        ],
+        "abstract": "Abstract                                        Background                     Home care organisations face persistent challenges in knowledge management and interprofessional communication, hindering effective information sharing and person-centred support for older adults. Research on digital knowledge management systems in home care remains limited. Hence, QR-codes in the older adults’ homes, linked to a content management system, were tested with home care staff (HCS) to give access to information on older adult’s wanted and needed activities and preferred support.                                                           Aim                     To explore home care staff’s perceived usability of and user experience with a novel digital knowledge management system facilitating a person-centred approach.                                                           Methods                                            A convergent mixed-methods design was applied in a Swedish home care agency. Phase 1 mapped current technology use and perspectives through a questionnaire. In phase 2, HCS in Unit 1 (                       n                        = 5) completed task-based usability tests. In phase 3 and 4, the system was piloted for 12 weeks with HCS in Unit 2 (                       n                        = 40) and 15 older adults receiving home care. User experiences were evaluated through group and individual interviews. Data were analysed with descriptive statistics and deductive content analysis based on usability dimensions (effectiveness, efficiency, satisfaction).                                                                                Results                     The system demonstrated high perceived usability in the test environment. During the pilot, all 15 QR codes were scanned 232 times. However, HCS who regularly visited the same clients perceived the information as redundant, as they already considered themselves knowledgeable about clients’ needs. HCS and their managers recognised the system’s potential to strengthen person-centred care, particularly for supporting information sharing with substitute staff, healthcare professionals, and significant others. Organisational time pressure and task-oriented structures were identified as barriers. Overall, the findings revealed a gap between high perceived usability in controlled testing and the complexity of real-world implementation.                                                           Conclusions                     The digital knowledge management system showed high perceived usability in the test-environment but revealed important challenges when used in practice by the HCS. The findings highlight the importance of aligning digital knowledge management systems with organisational workflows and information practices in home care. Future studies should expand the focus to include perspectives of older adults to evaluate the system’s impact on person-centred care and healthy ageing in place.                                                           Trial registration                     The research received ethical approval from the Swedish Ethical Review Authority (Registration no: 2017/1439-31/1 and 2020–06830). Clinical trial number: not applicable.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12949604",
+        "doi": "10.1215/00703370-12949604",
+        "url": "https://doi.org/10.1215/00703370-12949604",
+        "title": "Divorce, Remarriage, and Fertility in Japan: A Research Note",
+        "authors": [
+          "James M. Raymo",
+          "Shohei Yoda",
+          "Miho Iwasawa",
+          "Setsuya Fukuda"
+        ],
+        "abstract": "Highlights                   We quantify the contributions of divorce and remarriage to completed cohort fertility in Japan. Depending on assumptions, divorce contributes to slightly lower completed fertility. Remarriage contributes to 4‒7% higher completed fertility. Understanding fertility in Japan requires attention to divorce, remarriage, and childbearing within higher order marriages.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12949004",
+        "doi": "10.1215/00703370-12949004",
+        "url": "https://doi.org/10.1215/00703370-12949004",
+        "title": "Subnational Birth Squeezes: Male–Female TFR Differences Across Eight High- and Middle-Income Countries Over Time",
+        "authors": [
+          "Henrik-Alexander Schubert",
+          "Christian Dudel"
+        ],
+        "abstract": "Highlights                   This study provides a detailed conceptual and methodological discussion of the birth squeeze concept and how it can be measured. It proposes four demographic approaches to obtain thresholds that mark extreme TFR ratios, that is, birth squeezes. We present a new high-quality data source for the study of male‒female fertility differentials at the subnational level that draws on vital statistics and register data from eight countries, some of which have received little attention in the literature. We provide comparative evidence of the relevance of the birth squeeze, and of fertility differentials more broadly, at the subnational level, covering not only high-income countries but also middle-income countries.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12952984",
+        "doi": "10.1215/00703370-12952984",
+        "url": "https://doi.org/10.1215/00703370-12952984",
+        "title": "A Competing Risks Analysis of Victims and Survivors: The Impact of Different Socioeconomic Factors on Cause-Specific Early Childhood Mortality Risks in Amsterdam, 1856–1865",
+        "authors": [
+          "Mayra Murkens",
+          "Tim Riswick",
+          "Jeanine Houwing-Duistermaat"
+        ],
+        "abstract": "Highlights                   Socioeconomic inequalities in health among young children existed in mid-nineteenth-century Amsterdam. Different measures of socioeconomic status (occupations, rental values, and neighborhood differences) affect survival individually. Infant mortality and early childhood mortality should be studied separately; this study confirms that socioeconomic inequalities and underlying causes of death can differ substantially between the age groups. Deaths lacking a specific cause of death description were socially differentiated as well, suggesting that medical consumption was dependent on social status.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12957043",
+        "doi": "10.1215/00703370-12957043",
+        "url": "https://doi.org/10.1215/00703370-12957043",
+        "title": "Patterns of Nonresident Father Involvement and Pathways Through Father–Child Relationship Quality to Adolescent Behavioral Outcomes: A Person-Centered Approach",
+        "authors": [
+          "Hyunjoon Um"
+        ],
+        "abstract": "Highlights                   Five distinct father involvement patterns are identified in early childhood. Early involvement is linked to adolescent behaviors through father‒child relationship quality. Growing and consistently high involvement are associated with fewer behavioral problems among adolescents. Minimal early involvement is associated with the weakest adolescent outcomes. No pattern showed social engagement without accompanying financial support.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12959853",
+        "doi": "10.1215/00703370-12959853",
+        "url": "https://doi.org/10.1215/00703370-12959853",
+        "title": "Germany on the Move: Exploring Migration and Commuting Trends Using the German Microcensus, 1985–2019",
+        "authors": [
+          "Nico Stawarz",
+          "Andreas Genoni",
+          "Heiko Rüger",
+          "Andreas Ette",
+          "Thomas Skora",
+          "Matthias Rosenbaum-Feldbrügge",
+          "Nikola Sander"
+        ],
+        "abstract": "Highlights                   The study compares migration and commuting trends over the period 1985–2019. It uses German Microcensus data, a representative 1% sample of households. The results show an increase in both international migration and commuting rates. Internal migration rates have remained relatively stable. The largest increases in mobility are among younger and higher educated groups.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1097/ede.0000000000002076",
+        "doi": "10.1097/ede.0000000000002076",
+        "url": "https://doi.org/10.1097/ede.0000000000002076",
+        "title": "Impact of the First Nirsevimab Immunization Campaign on Infant RSV-related Emergency Department Visits and Hospitalizations in Québec, Canada: Erratum",
+        "authors": [
+          "Amandine Bemmo",
+          "Élise Fortin",
+          "Patrick Fortin",
+          "Radhouene Doggui",
+          "Charles-Antoine Guay",
+          "Rachid Amini",
+          "Sara Carazo",
+          "Jesse Papenburg",
+          "Rodica Gilca"
+        ],
+        "abstract": "",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1097/ede.0000000000002077",
+        "doi": "10.1097/ede.0000000000002077",
+        "url": "https://doi.org/10.1097/ede.0000000000002077",
+        "title": "Maximum temperature difference: A method to study anovulation using basal body temperature",
+        "authors": [
+          "D. Robert McConnaughey",
+          "Eleonora Benhar Noccioli",
+          "Agathe van Lamsweerde",
+          "Erica Brondolin",
+          "Jack Pearson",
+          "Elina Berglund Scherwitzl",
+          "Raoul Scherwitzl",
+          "Allen J. Wilcox",
+          "Donna D. Baird",
+          "Anne Marie Z. Jukic"
+        ],
+        "abstract": "Background:                     Anovulatory menstrual cycles are infertile and can occur sporadically in healthy women. Little is known about possible causes. The methods considered optimal for defining anovulatory cycles are impractical for large studies.                                                           Methods:                     There is a rise in basal body temperature (BBT) after ovulation that is not seen in anovulatory cycles. Our method of assessing anovulation looks for an absence of this temperature rise. We divide each menstrual cycle at successive cycle-day cut points, calculate the difference in average temperature between the days before and after each cut point, then identify the maximum temperature difference (“Max Temp Difference”) across all cut points. We hypothesized that the greater this difference, the less likely the cycle is to be anovulatory.                                                           Results:                     We examined BBT data from 1,332,519 menstrual cycles from Natural Cycles (NC°), a commercial software application. We used the NC° determination of “ovulatory” or “anovulatory” cycles as a reference. The boxplot distributions of Max Temp Difference were lower among NC°-defined anovulatory cycles. Using receiver operating characteristic (ROC) curve analyses, Max Temp Difference was a strong predictor of NC°-defined anovulation (area under curve = 0.93). As a further test, we examined changes in Max Temp Difference with age (older age being a known risk factor for anovulation) and found lower mean values at older ages.                                                           Conclusions:                     Max Temp Difference is a strong predictor of anovulatory menstrual cycles that can be used to identify risk factors for anovulation in large data sets with BBT data.",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag323",
+        "doi": "10.1093/aje/kwag323",
+        "url": "https://doi.org/10.1093/aje/kwag323",
+        "title": "Reply to: Role of simulation-based analyses in self-controlled vaccine effectiveness studies",
+        "authors": [
+          "Paddy Farrington",
+          "Mounia Hocine",
+          "Yonas Ghebremichael-Weldeselassie",
+          "Jérémie Botton"
+        ],
+        "abstract": "",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-22",
         "fetched_from": "crossref"
       },
       {
@@ -202097,6 +203148,68 @@
     ],
     "socialWork": [
       {
+        "id": "doi:10.1093/bjsw/bcag320",
+        "doi": "10.1093/bjsw/bcag320",
+        "url": "https://doi.org/10.1093/bjsw/bcag320",
+        "title": "Corporate parents or overprotective parents? The impacts of risk-averse practice on the development and social networks of young people in care",
+        "authors": [
+          "Sydney Guinchard"
+        ],
+        "abstract": "Abstract                   Children in care are often subject to safeguarding procedures beyond those of their peers due to the increased vulnerability that comes with separation from one’s family. While such protection measures may be necessary, risk-averse practice may have similarities with overprotective parenting, which can unintentionally inhibit normative development by restricting autonomy, exploration, and social learning through peers. This article aimed to understand whether the ‘overprotective parent’ metaphor is a constructive lens through which to consider the consequences of overly risk-averse practice within the care system, as well as whether efforts to reduce immediate risk can simultaneously interfere with positive developmental outcomes. This narrative literature review synthesizes purposively selected literature identified through targeted searches of Google Scholar, EBSCO databases (including PsycINFO and SocINDEX), organizational reports, and reference lists of the aforementioned. Literature relating to care and social work practice, safeguarding, parenting styles, peer relationships, risk-taking, and child development was included to explore the relationship between risk-averse practice and developmental needs. This review concludes that preoccupation with managing risk can detract from the longer-term risks associated with social isolation and lack of opportunity to develop independence. Corporate parenting therefore requires a more balanced approach to protecting from immediate harm while promoting long-term growth.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/bjsw/bcag132",
+        "doi": "10.1093/bjsw/bcag132",
+        "url": "https://doi.org/10.1093/bjsw/bcag132",
+        "title": "Between victimhood and heroism: Colonial discourses and binary narratives in Canadian resettlement services",
+        "authors": [
+          "Kaltrina Kusari",
+          "Yahya El-Lahib",
+          "Maimuna S Khan",
+          "Henry Parada"
+        ],
+        "abstract": "Abstract                   This article draws on data from a project which examined how service providers in Calgary, Alberta, understand and work with refugees from post-conflict societies. Using a phenomenological and Institutional Ethnographic approach, and guided by critical feminism and community resilience frameworks, the study analyzes interviews and focus groups with thirty service providers. Findings reveal that service providers rely on binary discourses that portray refugees as either traumatized victims or resilient survivors and as culturally backward or gender oppressed. These simplified portrayals obscure the diversity of refugee experiences and reflect colonial, paternalistic, and gendered assumptions. Even when service providers recognize refugee diversity and resilience, their language and practice remain shaped by systemic pressures—including neoliberal service models and dominant trauma paradigms—that reinforce orientalist discourses. The analysis also highlights how gender norms are used to distinguish between “Canadian” and “refugee” cultures, positioning Canada as more egalitarian. These constructions impact how refugees are perceived and how service providers define their roles in the settlement process. The article calls for a more critical approach to service provision through intersectional, postcolonial, and transnational feminist perspectives.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/bjsw/bcag332",
+        "doi": "10.1093/bjsw/bcag332",
+        "url": "https://doi.org/10.1093/bjsw/bcag332",
+        "title": "The emotional labour processes of social workers: A typological analysis based on the\n                    <i>China Great Mother</i>\n                    project",
+        "authors": [
+          "Jie Wang",
+          "Miao Wang",
+          "Jia Li"
+        ],
+        "abstract": "Abstract                   Social work is a classical profession of emotional labour (EL). While current research has documented both positive and negative outcomes of social workers’ EL, the mechanisms through which these divergent effects arise remain underexplored. Drawing on a typological analysis of the China Great Mother project, this paper delineates the emotional interaction process between social workers and clients into four stages, capturing the dynamic interplay, evolution, and consequences of EL. Four types are identified—upward emotional spiralling, emotional transformation, emotional exhaustion, and downward emotional spiralling—and their respective generative mechanisms are examined and compared. By revealing these differentiated trajectories, this study offers a more granular understanding of the varied outcomes of EL and contributes to the theoretical refinement of EL theory.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/bjsw/bcag330",
         "doi": "10.1093/bjsw/bcag330",
         "url": "https://doi.org/10.1093/bjsw/bcag330",
@@ -219280,11 +220393,11 @@
     ]
   },
   "totals": {
-    "socialSecurity": 1662,
-    "elderCare": 1458,
-    "healthReform": 2126,
-    "agingHealth": 3186,
-    "socialWork": 745
+    "socialSecurity": 1667,
+    "elderCare": 1469,
+    "healthReform": 2137,
+    "agingHealth": 3205,
+    "socialWork": 748
   },
   "feeds_ok": 41
 }
