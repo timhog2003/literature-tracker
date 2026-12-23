@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "fetched": "2026-12-22T07:45:34+00:00",
+  "date": "2026-12-23",
+  "fetched": "2026-12-23T07:35:42+00:00",
   "domains": {
     "socialSecurity": [
       {
@@ -26382,6 +26382,160 @@
       }
     ],
     "elderCare": [
+      {
+        "id": "doi:10.1093/gerona/glag268",
+        "doi": "10.1093/gerona/glag268",
+        "url": "https://doi.org/10.1093/gerona/glag268",
+        "title": "Diurnal movement patterns are associated with cognitive function and Alzheimer’s disease-related biomarkers",
+        "authors": [
+          "Yurun Cai",
+          "Paul Scott",
+          "Marissa A Gogniat",
+          "Beth E Snitz",
+          "Xuemei Zeng",
+          "Thomas K Karikari",
+          "Ann D Cohen"
+        ],
+        "abstract": "Abstract                                        BACKGROUND                     Lower physical activity is associated with poorer cognition and higher risk of mild cognitive impairment (MCI) and Alzheimer’s disease (AD). However, most studies rely on summary metrics, and it remains unclear how diurnal movement patterns vary across the cognitive spectrum. We examined diurnal movement patterns across cognitive status and cognitive performance and explored their associations with AD-related biomarkers.                                                           METHODS                     The HCP–CoBrA study included 164 older adults (mean age=65.3y) with complete wrist-worn accelerometry, neuropsychological assessment, and cognitive diagnosis. Linear mixed-effects models compared activity counts across four 6-hour intervals by cognitive status and cognitive domains. Functional principal component analysis (fPCA) characterized 24-hour movement profiles. Linear and logistic regression models examined associations of fPC scores with MCI/AD diagnosis, cognition, and exploratory neuroimaging and plasma biomarkers.                                                           RESULTS                     Compared with normal controls, participants with impaired scores without complaints had greater overnight activity (midnight–6am; β = 79.63 × 1,000 counts; p=.011), whereas the pooled MCI/AD group had lower afternoon activity counts (noon–6pm; β = −110.91 × 1,000 counts; p=.028). Higher cognitive scores were associated with greater morning and afternoon activity counts (all FDR-adjusted p=.004–.027). Higher fPC3 scores, reflecting more sustained later-day movement, were associated with better global cognition, memory, language, and executive function (p=.012–.025). Higher fPC6 scores were associated with lower odds of MCI/AD (OR = 0.68; p=.048). Exploratory associations with amyloid PET, GFAP, and NfL were nominally significant. No fPC association met FDR&amp;lt;.05.                                                           CONCLUSIONS                     Diurnal wrist-movement patterns differed across cognitive status and showed exploratory associations with AD biomarkers. Results warrant replication in larger longitudinal cohorts, particularly given few MCI/AD and biomarker-positive cases.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-22",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-23",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70916",
+        "doi": "10.1111/jgs.70916",
+        "url": "https://doi.org/10.1111/jgs.70916",
+        "title": "Healthcare Tasks Provided by Family Caregivers of Persons Living With Dementia and Associations With Caregiver Confidence",
+        "authors": [
+          "Sutthinee Thorngthip",
+          "Janice Bell",
+          "Byeong Yeob Choi",
+          "Fayron Epps",
+          "Kenneth Hepburn",
+          "Megan Lippe",
+          "Rocio Norman",
+          "Patricia Burant",
+          "Ryan Burant",
+          "Kylie Meyer"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Compared to family caregivers of individuals who are cognitively intact, those caring for persons living with dementia (PLWD) perform healthcare tasks (e.g., managing medications) more often, and frequently without training. Although there is growing recognition that caregivers assume healthcare tasks, the scope of these tasks in a dementia care context is largely unknown.                                                           Purpose                     This study examined (1) the types and frequency of healthcare tasks performed by family caregivers of PLWD, (2) characteristics associated with performing a greater number of healthcare tasks, and (3) the association between task provision and confidence managing medical signs and symptoms.                                                           Methods                     Baseline survey data were collected from 216 family caregivers of PLWD enrolled in a clinical trial. Caregivers reported healthcare tasks they conducted, caregiving characteristics, and confidence managing medical symptoms. Associations between healthcare tasks completed by caregivers were examined using descriptive, bivariate, and multivariable regression analyses.                                                           Results                                            Nearly all caregivers (97.7%, 213) reported performing at least one healthcare task, averaging 5.86 of 17 tasks (SD = 2.6). The most frequently endorsed healthcare task was managing medications (94.9%; 205), followed by preparing food for special diets (58.8%; 127), and using telehealth equipment (57.4%; 124). Performing a greater number of healthcare tasks was associated with providing more hours of care per week (                       b                        = 0.009,                       p                        = 0.002), assisting with more activities of daily living (                       b                        = 0.587,                       p                        &lt; 0.001), and receiving less help from others (                       b                        = −0.793,                       p                        = 0.038). Conducting a higher number of healthcare tasks was also associated with greater confidence managing medical symptoms (                       b                        = 0.36,                       p                        = 0.001).                                                                                Conclusions                     Caregivers providing the most intensive care assume greater responsibility yet receive less assistance, highlighting the need for training and support. Experience may matter; caregivers providing a greater number of healthcare tasks are more confident.                                                           Trial Registration                                            ClinicalTrials.gov                       (NCT05846984)",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-22",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-23",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08871-z",
+        "doi": "10.1186/s12877-026-08871-z",
+        "url": "https://doi.org/10.1186/s12877-026-08871-z",
+        "title": "Psychometric validation of the Turkish Mobile Device Proficiency Questionnaire (MDPQ-16TR) for older adults",
+        "authors": [
+          "Selim Mahmut Gunay",
+          "Ugur Sozlu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-22",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-23",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08857-x",
+        "doi": "10.1186/s12877-026-08857-x",
+        "url": "https://doi.org/10.1186/s12877-026-08857-x",
+        "title": "A qualitative exploration of how swallowing difficulties are described and interpreted in dementia and intellectual disability care",
+        "authors": [
+          "Kim J.V. Sanders",
+          "Maureen B.G. Wissing",
+          "Richella Kloppers",
+          "Roy G. Elbers",
+          "Dederieke A.M. Festen"
+        ],
+        "abstract": "Abstract                                        Background                     Swallowing difficulties in adults with intellectual disability are commonly defined in physiological terms, while research in dementia increasingly adopts broader, context-sensitive perspectives. This study aimed to explore and compare how stakeholders describe swallowing difficulties in dementia and intellectual disability care.                                                           Methods                     A qualitative interview study was conducted with 27 participants, including individuals with swallowing difficulties, family caregivers, and healthcare professionals in dementia and intellectual disability care. Data were analysed using thematic analysis to explore and compare how stakeholders described and interpreted swallowing difficulties in daily care practice.                                                           Results                     Across both care contexts, participants described swallowing difficulties using a broad range of physiological, behavioural, cognitive, sensory, environmental, and personal factors embedded within everyday eating situations. Similar themes were described across both care contexts, although their interpretation differed. In the dementia care context, swallowing difficulties were often described in relation to gradual functional decline, whereas in the intellectual disability care context they were more often described as long-standing and linked to developmental vulnerability. Across both groups, swallowing-related risk was described as arising from physiological swallowing difficulties, maladaptive eating behaviour, and the interaction between both.                                                           Conclusions                     Stakeholders in both dementia and intellectual disability care described swallowing difficulties using a broad range of physiological, behavioural, cognitive, sensory, personal, environmental, and contextual factors. Although these themes were largely shared across care contexts, their interpretation differed according to developmental background and life-course trajectory. By highlighting how stakeholders relate these different considerations in practice, the findings may inform future conceptual development of swallowing difficulties in ID care.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-22",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-23",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08877-7",
+        "doi": "10.1186/s12877-026-08877-7",
+        "url": "https://doi.org/10.1186/s12877-026-08877-7",
+        "title": "Falls among older adults admitted to a tertiary care accident service in Sri Lanka: characteristics, geriatric syndrome burden, and factors associated with recurrent falls",
+        "authors": [
+          "Prasad Thilakarathna",
+          "Dilhara Samaraweera",
+          "Nanda Kumara Amarasinghe",
+          "Wasana Ranaweera",
+          "Shehan Silva"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-22",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-23",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08851-3",
+        "doi": "10.1186/s12877-026-08851-3",
+        "url": "https://doi.org/10.1186/s12877-026-08851-3",
+        "title": "Prevalence and associated factors of respiratory sarcopenia in older adults: a cross-sectional study",
+        "authors": [
+          "Pawikorn Boonthongkaew",
+          "Teerapon Premprabha",
+          "Sitang Nirattisaikul",
+          "Wisitsak Pakdee",
+          "Teeranan Laohawiriyakamol",
+          "Nimit Kosura",
+          "Saikaew Chuachan",
+          "Panattha Damthongsen",
+          "Kittithat Taemkaew",
+          "Thareerat Ananchaisarp",
+          "Panya Chamroonkiadtikun"
+        ],
+        "abstract": "Abstract                                        Background                     Respiratory sarcopenia (RS) is an emerging concept characterized by low respiratory muscle strength and low respiratory muscle mass. Diagnostic thresholds remain uncertain, and epidemiological data on RS among older adults in Thailand are limited. This study aimed to estimate the prevalence of RS using a study-specific operational definition and to examine factors associated with meeting this definition among adults aged 60 years or older attending two primary care clinics in southern Thailand.                                                           Methods                     We conducted a cross-sectional study among adults aged ≥ 60 years attending two primary care clinics at a university hospital in southern Thailand between December 2025 and July 2026. Assessments included the Barthel Index for activities of daily living, the Thai Mental State Examination, the full Mini Nutritional Assessment (MNA), and standardized anthropometric measurements. Participants met the study definition of RS if they had both low respiratory muscle strength and a mean bilateral diaphragm thickness &lt; 1.5 mm on B-mode ultrasonography at the end of quiet expiration. Low respiratory muscle strength was defined as either maximal inspiratory pressure (MIP) &lt; 83 cmH₂O in men or &lt; 57 cmH₂O in women, or maximal expiratory pressure (MEP) &lt; 174 cmH₂O in men or &lt; 116 cmH₂O in women. We estimated RS prevalence with a 95% Wilson confidence interval and used exploratory logistic regression to examine associated factors.                                                           Results                     Among 262 participants (median age 66 years, 74.8% women), 33 met the study definition of RS (12.6%, 95% CI 9.1–17.2%). Of these 33 participants, 32 had both low MIP and low MEP. Requiring both pressures to be low therefore changed the classification of one participant and yielded a prevalence of 12.2% (32/262). In the exploratory multivariable model, the adjusted odds ratios for RS were 0.91 per 1 cm increase in waist circumference (95% CI 0.86–0.97), 0.80 per 1 cm increase in calf circumference (95% CI 0.63–0.99), and 0.72 per 1-point increase in MNA score (95% CI 0.58–0.88).                                                           Conclusions                     In this primary care sample, 12.6% of older adults met the study’s operational definition of RS. Smaller waist and calf circumferences and lower MNA scores were associated with higher odds of meeting this definition. These exploratory associations warrant prospective investigation. The diagnostic thresholds require validation, and the feasibility and clinical benefit of screening should be evaluated before routine use in primary care.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-22",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-23",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1186/s12877-026-08859-9",
         "doi": "10.1186/s12877-026-08859-9",
@@ -63432,6 +63586,23 @@
           "healthReform"
         ],
         "firstSeen": "2026-11-25",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2025.16144",
+        "doi": "10.1001/jama.2025.16144",
+        "url": "https://doi.org/10.1001/jama.2025.16144",
+        "title": "JAMA",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-22",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-23",
         "fetched_from": "crossref"
       },
       {
@@ -120305,6 +120476,272 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1093/gerona/glag268",
+        "doi": "10.1093/gerona/glag268",
+        "url": "https://doi.org/10.1093/gerona/glag268",
+        "title": "Diurnal movement patterns are associated with cognitive function and Alzheimer’s disease-related biomarkers",
+        "authors": [
+          "Yurun Cai",
+          "Paul Scott",
+          "Marissa A Gogniat",
+          "Beth E Snitz",
+          "Xuemei Zeng",
+          "Thomas K Karikari",
+          "Ann D Cohen"
+        ],
+        "abstract": "Abstract                                        BACKGROUND                     Lower physical activity is associated with poorer cognition and higher risk of mild cognitive impairment (MCI) and Alzheimer’s disease (AD). However, most studies rely on summary metrics, and it remains unclear how diurnal movement patterns vary across the cognitive spectrum. We examined diurnal movement patterns across cognitive status and cognitive performance and explored their associations with AD-related biomarkers.                                                           METHODS                     The HCP–CoBrA study included 164 older adults (mean age=65.3y) with complete wrist-worn accelerometry, neuropsychological assessment, and cognitive diagnosis. Linear mixed-effects models compared activity counts across four 6-hour intervals by cognitive status and cognitive domains. Functional principal component analysis (fPCA) characterized 24-hour movement profiles. Linear and logistic regression models examined associations of fPC scores with MCI/AD diagnosis, cognition, and exploratory neuroimaging and plasma biomarkers.                                                           RESULTS                     Compared with normal controls, participants with impaired scores without complaints had greater overnight activity (midnight–6am; β = 79.63 × 1,000 counts; p=.011), whereas the pooled MCI/AD group had lower afternoon activity counts (noon–6pm; β = −110.91 × 1,000 counts; p=.028). Higher cognitive scores were associated with greater morning and afternoon activity counts (all FDR-adjusted p=.004–.027). Higher fPC3 scores, reflecting more sustained later-day movement, were associated with better global cognition, memory, language, and executive function (p=.012–.025). Higher fPC6 scores were associated with lower odds of MCI/AD (OR = 0.68; p=.048). Exploratory associations with amyloid PET, GFAP, and NfL were nominally significant. No fPC association met FDR&amp;lt;.05.                                                           CONCLUSIONS                     Diurnal wrist-movement patterns differed across cognitive status and showed exploratory associations with AD biomarkers. Results warrant replication in larger longitudinal cohorts, particularly given few MCI/AD and biomarker-positive cases.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-22",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-23",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70916",
+        "doi": "10.1111/jgs.70916",
+        "url": "https://doi.org/10.1111/jgs.70916",
+        "title": "Healthcare Tasks Provided by Family Caregivers of Persons Living With Dementia and Associations With Caregiver Confidence",
+        "authors": [
+          "Sutthinee Thorngthip",
+          "Janice Bell",
+          "Byeong Yeob Choi",
+          "Fayron Epps",
+          "Kenneth Hepburn",
+          "Megan Lippe",
+          "Rocio Norman",
+          "Patricia Burant",
+          "Ryan Burant",
+          "Kylie Meyer"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Compared to family caregivers of individuals who are cognitively intact, those caring for persons living with dementia (PLWD) perform healthcare tasks (e.g., managing medications) more often, and frequently without training. Although there is growing recognition that caregivers assume healthcare tasks, the scope of these tasks in a dementia care context is largely unknown.                                                           Purpose                     This study examined (1) the types and frequency of healthcare tasks performed by family caregivers of PLWD, (2) characteristics associated with performing a greater number of healthcare tasks, and (3) the association between task provision and confidence managing medical signs and symptoms.                                                           Methods                     Baseline survey data were collected from 216 family caregivers of PLWD enrolled in a clinical trial. Caregivers reported healthcare tasks they conducted, caregiving characteristics, and confidence managing medical symptoms. Associations between healthcare tasks completed by caregivers were examined using descriptive, bivariate, and multivariable regression analyses.                                                           Results                                            Nearly all caregivers (97.7%, 213) reported performing at least one healthcare task, averaging 5.86 of 17 tasks (SD = 2.6). The most frequently endorsed healthcare task was managing medications (94.9%; 205), followed by preparing food for special diets (58.8%; 127), and using telehealth equipment (57.4%; 124). Performing a greater number of healthcare tasks was associated with providing more hours of care per week (                       b                        = 0.009,                       p                        = 0.002), assisting with more activities of daily living (                       b                        = 0.587,                       p                        &lt; 0.001), and receiving less help from others (                       b                        = −0.793,                       p                        = 0.038). Conducting a higher number of healthcare tasks was also associated with greater confidence managing medical symptoms (                       b                        = 0.36,                       p                        = 0.001).                                                                                Conclusions                     Caregivers providing the most intensive care assume greater responsibility yet receive less assistance, highlighting the need for training and support. Experience may matter; caregivers providing a greater number of healthcare tasks are more confident.                                                           Trial Registration                                            ClinicalTrials.gov                       (NCT05846984)",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-22",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-23",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08871-z",
+        "doi": "10.1186/s12877-026-08871-z",
+        "url": "https://doi.org/10.1186/s12877-026-08871-z",
+        "title": "Psychometric validation of the Turkish Mobile Device Proficiency Questionnaire (MDPQ-16TR) for older adults",
+        "authors": [
+          "Selim Mahmut Gunay",
+          "Ugur Sozlu"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-22",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-23",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08857-x",
+        "doi": "10.1186/s12877-026-08857-x",
+        "url": "https://doi.org/10.1186/s12877-026-08857-x",
+        "title": "A qualitative exploration of how swallowing difficulties are described and interpreted in dementia and intellectual disability care",
+        "authors": [
+          "Kim J.V. Sanders",
+          "Maureen B.G. Wissing",
+          "Richella Kloppers",
+          "Roy G. Elbers",
+          "Dederieke A.M. Festen"
+        ],
+        "abstract": "Abstract                                        Background                     Swallowing difficulties in adults with intellectual disability are commonly defined in physiological terms, while research in dementia increasingly adopts broader, context-sensitive perspectives. This study aimed to explore and compare how stakeholders describe swallowing difficulties in dementia and intellectual disability care.                                                           Methods                     A qualitative interview study was conducted with 27 participants, including individuals with swallowing difficulties, family caregivers, and healthcare professionals in dementia and intellectual disability care. Data were analysed using thematic analysis to explore and compare how stakeholders described and interpreted swallowing difficulties in daily care practice.                                                           Results                     Across both care contexts, participants described swallowing difficulties using a broad range of physiological, behavioural, cognitive, sensory, environmental, and personal factors embedded within everyday eating situations. Similar themes were described across both care contexts, although their interpretation differed. In the dementia care context, swallowing difficulties were often described in relation to gradual functional decline, whereas in the intellectual disability care context they were more often described as long-standing and linked to developmental vulnerability. Across both groups, swallowing-related risk was described as arising from physiological swallowing difficulties, maladaptive eating behaviour, and the interaction between both.                                                           Conclusions                     Stakeholders in both dementia and intellectual disability care described swallowing difficulties using a broad range of physiological, behavioural, cognitive, sensory, personal, environmental, and contextual factors. Although these themes were largely shared across care contexts, their interpretation differed according to developmental background and life-course trajectory. By highlighting how stakeholders relate these different considerations in practice, the findings may inform future conceptual development of swallowing difficulties in ID care.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-22",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-23",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08877-7",
+        "doi": "10.1186/s12877-026-08877-7",
+        "url": "https://doi.org/10.1186/s12877-026-08877-7",
+        "title": "Falls among older adults admitted to a tertiary care accident service in Sri Lanka: characteristics, geriatric syndrome burden, and factors associated with recurrent falls",
+        "authors": [
+          "Prasad Thilakarathna",
+          "Dilhara Samaraweera",
+          "Nanda Kumara Amarasinghe",
+          "Wasana Ranaweera",
+          "Shehan Silva"
+        ],
+        "abstract": "",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-22",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-23",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1186/s12877-026-08851-3",
+        "doi": "10.1186/s12877-026-08851-3",
+        "url": "https://doi.org/10.1186/s12877-026-08851-3",
+        "title": "Prevalence and associated factors of respiratory sarcopenia in older adults: a cross-sectional study",
+        "authors": [
+          "Pawikorn Boonthongkaew",
+          "Teerapon Premprabha",
+          "Sitang Nirattisaikul",
+          "Wisitsak Pakdee",
+          "Teeranan Laohawiriyakamol",
+          "Nimit Kosura",
+          "Saikaew Chuachan",
+          "Panattha Damthongsen",
+          "Kittithat Taemkaew",
+          "Thareerat Ananchaisarp",
+          "Panya Chamroonkiadtikun"
+        ],
+        "abstract": "Abstract                                        Background                     Respiratory sarcopenia (RS) is an emerging concept characterized by low respiratory muscle strength and low respiratory muscle mass. Diagnostic thresholds remain uncertain, and epidemiological data on RS among older adults in Thailand are limited. This study aimed to estimate the prevalence of RS using a study-specific operational definition and to examine factors associated with meeting this definition among adults aged 60 years or older attending two primary care clinics in southern Thailand.                                                           Methods                     We conducted a cross-sectional study among adults aged ≥ 60 years attending two primary care clinics at a university hospital in southern Thailand between December 2025 and July 2026. Assessments included the Barthel Index for activities of daily living, the Thai Mental State Examination, the full Mini Nutritional Assessment (MNA), and standardized anthropometric measurements. Participants met the study definition of RS if they had both low respiratory muscle strength and a mean bilateral diaphragm thickness &lt; 1.5 mm on B-mode ultrasonography at the end of quiet expiration. Low respiratory muscle strength was defined as either maximal inspiratory pressure (MIP) &lt; 83 cmH₂O in men or &lt; 57 cmH₂O in women, or maximal expiratory pressure (MEP) &lt; 174 cmH₂O in men or &lt; 116 cmH₂O in women. We estimated RS prevalence with a 95% Wilson confidence interval and used exploratory logistic regression to examine associated factors.                                                           Results                     Among 262 participants (median age 66 years, 74.8% women), 33 met the study definition of RS (12.6%, 95% CI 9.1–17.2%). Of these 33 participants, 32 had both low MIP and low MEP. Requiring both pressures to be low therefore changed the classification of one participant and yielded a prevalence of 12.2% (32/262). In the exploratory multivariable model, the adjusted odds ratios for RS were 0.91 per 1 cm increase in waist circumference (95% CI 0.86–0.97), 0.80 per 1 cm increase in calf circumference (95% CI 0.63–0.99), and 0.72 per 1-point increase in MNA score (95% CI 0.58–0.88).                                                           Conclusions                     In this primary care sample, 12.6% of older adults met the study’s operational definition of RS. Smaller waist and calf circumferences and lower MNA scores were associated with higher odds of meeting this definition. These exploratory associations warrant prospective investigation. The diagnostic thresholds require validation, and the feasibility and clinical benefit of screening should be evaluated before routine use in primary care.",
+        "source": "BMC Geriatrics",
+        "issn": "1471-2318",
+        "date": "2026-12-22",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-23",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12949604",
+        "doi": "10.1215/00703370-12949604",
+        "url": "https://doi.org/10.1215/00703370-12949604",
+        "title": "Divorce, Remarriage, and Fertility in Japan: A Research Note",
+        "authors": [
+          "James M. Raymo",
+          "Shohei Yoda",
+          "Miho Iwasawa",
+          "Setsuya Fukuda"
+        ],
+        "abstract": "Highlights                   We quantify the contributions of divorce and remarriage to completed cohort fertility in Japan. Depending on assumptions, divorce contributes to slightly lower completed fertility. Remarriage contributes to 4‒7% higher completed fertility. Understanding fertility in Japan requires attention to divorce, remarriage, and childbearing within higher order marriages.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12949004",
+        "doi": "10.1215/00703370-12949004",
+        "url": "https://doi.org/10.1215/00703370-12949004",
+        "title": "Subnational Birth Squeezes: Male–Female TFR Differences Across Eight High- and Middle-Income Countries Over Time",
+        "authors": [
+          "Henrik-Alexander Schubert",
+          "Christian Dudel"
+        ],
+        "abstract": "Highlights                   This study provides a detailed conceptual and methodological discussion of the birth squeeze concept and how it can be measured. It proposes four demographic approaches to obtain thresholds that mark extreme TFR ratios, that is, birth squeezes. We present a new high-quality data source for the study of male‒female fertility differentials at the subnational level that draws on vital statistics and register data from eight countries, some of which have received little attention in the literature. We provide comparative evidence of the relevance of the birth squeeze, and of fertility differentials more broadly, at the subnational level, covering not only high-income countries but also middle-income countries.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12952984",
+        "doi": "10.1215/00703370-12952984",
+        "url": "https://doi.org/10.1215/00703370-12952984",
+        "title": "A Competing Risks Analysis of Victims and Survivors: The Impact of Different Socioeconomic Factors on Cause-Specific Early Childhood Mortality Risks in Amsterdam, 1856–1865",
+        "authors": [
+          "Mayra Murkens",
+          "Tim Riswick",
+          "Jeanine Houwing-Duistermaat"
+        ],
+        "abstract": "Highlights                   Socioeconomic inequalities in health among young children existed in mid-nineteenth-century Amsterdam. Different measures of socioeconomic status (occupations, rental values, and neighborhood differences) affect survival individually. Infant mortality and early childhood mortality should be studied separately; this study confirms that socioeconomic inequalities and underlying causes of death can differ substantially between the age groups. Deaths lacking a specific cause of death description were socially differentiated as well, suggesting that medical consumption was dependent on social status.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12957043",
+        "doi": "10.1215/00703370-12957043",
+        "url": "https://doi.org/10.1215/00703370-12957043",
+        "title": "Patterns of Nonresident Father Involvement and Pathways Through Father–Child Relationship Quality to Adolescent Behavioral Outcomes: A Person-Centered Approach",
+        "authors": [
+          "Hyunjoon Um"
+        ],
+        "abstract": "Highlights                   Five distinct father involvement patterns are identified in early childhood. Early involvement is linked to adolescent behaviors through father‒child relationship quality. Growing and consistently high involvement are associated with fewer behavioral problems among adolescents. Minimal early involvement is associated with the weakest adolescent outcomes. No pattern showed social engagement without accompanying financial support.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12959853",
+        "doi": "10.1215/00703370-12959853",
+        "url": "https://doi.org/10.1215/00703370-12959853",
+        "title": "Germany on the Move: Exploring Migration and Commuting Trends Using the German Microcensus, 1985–2019",
+        "authors": [
+          "Nico Stawarz",
+          "Andreas Genoni",
+          "Heiko Rüger",
+          "Andreas Ette",
+          "Thomas Skora",
+          "Matthias Rosenbaum-Feldbrügge",
+          "Nikola Sander"
+        ],
+        "abstract": "Highlights                   The study compares migration and commuting trends over the period 1985–2019. It uses German Microcensus data, a representative 1% sample of households. The results show an increase in both international migration and commuting rates. Internal migration rates have remained relatively stable. The largest increases in mobility are among younger and higher educated groups.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-21",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-22",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1186/s12877-026-08859-9",
         "doi": "10.1186/s12877-026-08859-9",
         "url": "https://doi.org/10.1186/s12877-026-08859-9",
@@ -120577,118 +121014,6 @@
         "domains": [
           "elderCare",
           "agingHealth"
-        ],
-        "firstSeen": "2026-12-22",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1215/00703370-12949604",
-        "doi": "10.1215/00703370-12949604",
-        "url": "https://doi.org/10.1215/00703370-12949604",
-        "title": "Divorce, Remarriage, and Fertility in Japan: A Research Note",
-        "authors": [
-          "James M. Raymo",
-          "Shohei Yoda",
-          "Miho Iwasawa",
-          "Setsuya Fukuda"
-        ],
-        "abstract": "Highlights                   We quantify the contributions of divorce and remarriage to completed cohort fertility in Japan. Depending on assumptions, divorce contributes to slightly lower completed fertility. Remarriage contributes to 4‒7% higher completed fertility. Understanding fertility in Japan requires attention to divorce, remarriage, and childbearing within higher order marriages.",
-        "source": "Demography",
-        "issn": "0070-3370",
-        "date": "2026-12-21",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "socialSecurity"
-        ],
-        "firstSeen": "2026-12-22",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1215/00703370-12949004",
-        "doi": "10.1215/00703370-12949004",
-        "url": "https://doi.org/10.1215/00703370-12949004",
-        "title": "Subnational Birth Squeezes: Male–Female TFR Differences Across Eight High- and Middle-Income Countries Over Time",
-        "authors": [
-          "Henrik-Alexander Schubert",
-          "Christian Dudel"
-        ],
-        "abstract": "Highlights                   This study provides a detailed conceptual and methodological discussion of the birth squeeze concept and how it can be measured. It proposes four demographic approaches to obtain thresholds that mark extreme TFR ratios, that is, birth squeezes. We present a new high-quality data source for the study of male‒female fertility differentials at the subnational level that draws on vital statistics and register data from eight countries, some of which have received little attention in the literature. We provide comparative evidence of the relevance of the birth squeeze, and of fertility differentials more broadly, at the subnational level, covering not only high-income countries but also middle-income countries.",
-        "source": "Demography",
-        "issn": "0070-3370",
-        "date": "2026-12-21",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "socialSecurity"
-        ],
-        "firstSeen": "2026-12-22",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1215/00703370-12952984",
-        "doi": "10.1215/00703370-12952984",
-        "url": "https://doi.org/10.1215/00703370-12952984",
-        "title": "A Competing Risks Analysis of Victims and Survivors: The Impact of Different Socioeconomic Factors on Cause-Specific Early Childhood Mortality Risks in Amsterdam, 1856–1865",
-        "authors": [
-          "Mayra Murkens",
-          "Tim Riswick",
-          "Jeanine Houwing-Duistermaat"
-        ],
-        "abstract": "Highlights                   Socioeconomic inequalities in health among young children existed in mid-nineteenth-century Amsterdam. Different measures of socioeconomic status (occupations, rental values, and neighborhood differences) affect survival individually. Infant mortality and early childhood mortality should be studied separately; this study confirms that socioeconomic inequalities and underlying causes of death can differ substantially between the age groups. Deaths lacking a specific cause of death description were socially differentiated as well, suggesting that medical consumption was dependent on social status.",
-        "source": "Demography",
-        "issn": "0070-3370",
-        "date": "2026-12-21",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "socialSecurity"
-        ],
-        "firstSeen": "2026-12-22",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1215/00703370-12957043",
-        "doi": "10.1215/00703370-12957043",
-        "url": "https://doi.org/10.1215/00703370-12957043",
-        "title": "Patterns of Nonresident Father Involvement and Pathways Through Father–Child Relationship Quality to Adolescent Behavioral Outcomes: A Person-Centered Approach",
-        "authors": [
-          "Hyunjoon Um"
-        ],
-        "abstract": "Highlights                   Five distinct father involvement patterns are identified in early childhood. Early involvement is linked to adolescent behaviors through father‒child relationship quality. Growing and consistently high involvement are associated with fewer behavioral problems among adolescents. Minimal early involvement is associated with the weakest adolescent outcomes. No pattern showed social engagement without accompanying financial support.",
-        "source": "Demography",
-        "issn": "0070-3370",
-        "date": "2026-12-21",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "socialSecurity"
-        ],
-        "firstSeen": "2026-12-22",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1215/00703370-12959853",
-        "doi": "10.1215/00703370-12959853",
-        "url": "https://doi.org/10.1215/00703370-12959853",
-        "title": "Germany on the Move: Exploring Migration and Commuting Trends Using the German Microcensus, 1985–2019",
-        "authors": [
-          "Nico Stawarz",
-          "Andreas Genoni",
-          "Heiko Rüger",
-          "Andreas Ette",
-          "Thomas Skora",
-          "Matthias Rosenbaum-Feldbrügge",
-          "Nikola Sander"
-        ],
-        "abstract": "Highlights                   The study compares migration and commuting trends over the period 1985–2019. It uses German Microcensus data, a representative 1% sample of households. The results show an increase in both international migration and commuting rates. Internal migration rates have remained relatively stable. The largest increases in mobility are among younger and higher educated groups.",
-        "source": "Demography",
-        "issn": "0070-3370",
-        "date": "2026-12-21",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "socialSecurity"
         ],
         "firstSeen": "2026-12-22",
         "fetched_from": "crossref"
@@ -220394,9 +220719,9 @@
   },
   "totals": {
     "socialSecurity": 1667,
-    "elderCare": 1469,
-    "healthReform": 2137,
-    "agingHealth": 3205,
+    "elderCare": 1475,
+    "healthReform": 2138,
+    "agingHealth": 3211,
     "socialWork": 748
   },
   "feeds_ok": 41
