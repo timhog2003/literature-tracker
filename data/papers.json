@@ -1,8 +1,48 @@
 {
-  "date": "2026-12-23",
-  "fetched": "2026-12-23T07:35:42+00:00",
+  "date": "2026-12-24",
+  "fetched": "2026-12-24T07:42:05+00:00",
   "domains": {
     "socialSecurity": [
+      {
+        "id": "doi:10.1215/00703370-12960264",
+        "doi": "10.1215/00703370-12960264",
+        "url": "https://doi.org/10.1215/00703370-12960264",
+        "title": "Decomposing Change in Single-State and Multistate Life Table Measures",
+        "authors": [
+          "Robert Schoen"
+        ],
+        "abstract": "Highlights                   The Aggregate approach, a new, logical, and straightforward way to decompose life table summary measures, is derived and applied. The Aggregate approach is broadly applicable, straightforward to use, and yields clear, credible, and interpretable results. Three applications are provided, demonstrating the ability of the method to decompose the effects of multiple factors in a range of life table contexts.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12963220",
+        "doi": "10.1215/00703370-12963220",
+        "url": "https://doi.org/10.1215/00703370-12963220",
+        "title": "Estimates of Pregnancy Loss Among Women in the United States: A Research Note",
+        "authors": [
+          "Amanda Nagle"
+        ],
+        "abstract": "Highlights                   One in three women in the United States who recently aged out of fertility have experienced pregnancy loss. One in eight women have experienced two or more pregnancy losses. An average of 1.2 million women experienced pregnancy loss in the United States each year from 2012 to 2019.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1215/00703370-12949604",
         "doi": "10.1215/00703370-12949604",
@@ -26382,6 +26422,177 @@
       }
     ],
     "elderCare": [
+      {
+        "id": "doi:10.1093/gerona/glag294",
+        "doi": "10.1093/gerona/glag294",
+        "url": "https://doi.org/10.1093/gerona/glag294",
+        "title": "S-Nitrosylation and lysosomal localization of STAT3 facilitate autolysosomal function and aging suppression",
+        "authors": [
+          "Hui Gong",
+          "Honghan Chen",
+          "Peng Xiao",
+          "Yu Yang",
+          "Tingting Zhao",
+          "Ning Huang",
+          "Weitong Xu",
+          "Fangfang Wang",
+          "Jian Zhang",
+          "Shuang Wang",
+          "Xiawei Wei",
+          "Hengyi Xiao"
+        ],
+        "abstract": "Abstract                   Cellular senescence underlies organismal aging, but its mechanisms remain partially understood. A hallmark of senescence is impaired autolysosomal degradation, which is closely linked to the dysfunction of V-ATPase, the essential H+ pump responsible for acidifying the lysosomal lumen. Although STAT3 has non transcriptional roles, such as the regulation of V-ATPase, the contribution of STAT3 to V-ATPase activity and lysosomal dysfunction in senescent cells remains unclear. Since post-translational modifications of STAT3 alter its subcellular localization, we investigated whether oxidative stress-related S-nitrosylation affects STAT3 localization to lysosomes, and whether this process influences cellular senescence and aging in mice. We observed a decrease in both S-nitrosylation of STAT3 and lysosomal localization in senescent cells, with S-nitrosylation at Cys259 being crucial for the lysosomal localization of STAT3. Moreover, elevating these processes can attenuate cellular senescence and aging in mice. We further revealed that the S-nitrosylation of STAT3 (Cys259) facilitates the binding of STAT3 with the V-ATPase subunit ATP6V1A, leading to improved lysosomal activity and inhibition of cellular senescence. In addition, S-nitrosylation of STAT3 (Cys259) inhibits its dimerization, phosphorylation and nuclear translocation, accompanying with the decrease in the transcription of pro-aging inflammatory factors. Collectively, this study demonstrates that the S-nitrosylation-dependent lysosomal localization of STAT3 is important for autolysosomal function and aging prevention, that is antagonistic to the pro-aging action of STAT3 as an inflammation promoting transcription factor. It freshly suggests that modulating STAT3 S-nitrosylation may offer a novel strategy for antiaging research.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70908",
+        "doi": "10.1111/jgs.70908",
+        "url": "https://doi.org/10.1111/jgs.70908",
+        "title": "Health Care Corporatization Is Not Clinical Integration: A Leadership Agenda for Geriatric Care",
+        "authors": [
+          "Christopher C. Colenda",
+          "William B. Applegate"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70920",
+        "doi": "10.1111/jgs.70920",
+        "url": "https://doi.org/10.1111/jgs.70920",
+        "title": "Hearing Loss May Cause False‐Positive Cognitive Screening Results on the Montreal Cognitive Assessment (\n                    <scp>MoCA</scp>\n                    )",
+        "authors": [
+          "Piers Dawes",
+          "Michael Stone",
+          "Yuvraj Chauhan",
+          "Rebecca Millman",
+          "Ziad Nasreddine"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Hearing loss and cognitive impairment commonly cooccur in older adults, yet widely used cognitive screening tools like the Montreal Cognitive Assessment (MoCA) rely on spoken instructions. The extent to which hearing loss affects MoCA performance and contributes to false‐positive indications of cognitive impairment remains unclear.                                                           Methods                     Thirty‐eight young adults with normal hearing were randomly assigned to one of four simulated hearing profiles: normal hearing (Condition 1), very mild hearing loss (Condition 2), mild hearing loss (Condition 3), and moderate hearing loss (Condition 4). Participants completed the standard auditory version of the MoCA under their assigned listening condition. Total MoCA scores were compared using one‐way analysis of variance (ANOVA) with post hoc comparisons.                                                           Results                                            Mean MoCA scores declined systematically with increasing severity of simulated hearing loss: 27.56 (SD = 1.01), 27.44 (SD = 1.74), 25.80 (SD = 1.93), and 22.20 (SD = 3.08) for Conditions 1–4 respectively. ANOVA revealed a significant effect of simulated hearing profile on MoCA scores [                       F                       (3,34) = 13.52,                       p                        &lt; 0.001]. Average scores for Conditions 3 and 4 were below the MoCA cut‐point for identifying cognitive impairment. Language and delayed recall cognitive domains appeared particularly sensitive to degraded audibility.                                                                                Conclusions                     Simulated hearing loss substantially reduced MoCA performance in cognitively healthy young adults. Findings suggest that auditory presentation of the MoCA may underestimate cognitive abilities in individuals with mild and moderate hearing loss, highlighting the importance of using visually administered alternatives such as the MoCA for people with hearing loss (MoCA‐HI) when hearing loss is present.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70906",
+        "doi": "10.1111/jgs.70906",
+        "url": "https://doi.org/10.1111/jgs.70906",
+        "title": "Dancing Through Time",
+        "authors": [
+          "Sahebi Abdullah Saiyed",
+          "Katharina V. Echt"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70922",
+        "doi": "10.1111/jgs.70922",
+        "url": "https://doi.org/10.1111/jgs.70922",
+        "title": "End‐Of‐Life Care Among Older Decedents in the United States and South Korea: A Cohort Study Using 2 Harmonized National Aging Studies",
+        "authors": [
+          "Sungchul Park",
+          "Norma B. Coe",
+          "Joan M. Teno"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Ensuring high‐quality end‐of‐life care is an increasingly important challenge as populations age. The United States and South Korea differ substantially in how health and long‐term care are financed and delivered, which may shape care near death. We compared patterns of end‐of‐life care among decedents in the two countries.                                                           Methods                     This cohort study included decedents aged 50 years or older who died in 2008–2021, using harmonized data from the US Health and Retirement Study and the Korean Longitudinal Study of Aging. Primary outcomes were place of death, health care utilization, and out‐of‐pocket spending (2010 US dollars, adjusted for purchasing power parity) from the last completed study interview through death. We estimated adjusted differences between the United States and South Korea, accounting for individual‐level characteristics.                                                           Results                     Compared with South Korean decedents, US decedents were less likely to die in a hospital (adjusted difference, −31.7 percentage points [pp] [95% CI, −35.0, −28.3]) and more likely to die at home (11.5 pp [8.6–14.5]), in hospice (9.2 pp [7.8–10.6]), or in a nursing home (10.5 pp [8.4–12.6]). Despite fewer hospital deaths, US decedents had more hospital stays (1.03 [0.80–1.26]), were more likely to have a nursing home stay (23.3 pp [20.4–26.2]), and were more likely to have 3 or more hospital or nursing home stays (21.8 pp [18.7–24.9]). US decedents also had higher out‐of‐pocket spending ($6087 [$5048–$7126]), mainly driven by nursing home spending. Among hospitalized decedents, US decedents were less likely to have an ICU admission (−12.3 pp [−16.3, −8.3]) or receive life support (−7.6 pp [−11.5, −3.6]).                                                           Conclusion                     These findings suggest that end‐of‐life care patterns differed substantially between the United States and South Korea. These differences may reflect how health and long‐term care systems organize and finance care near death. Improving end‐of‐life care may therefore involve different policy priorities in each country.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70926",
+        "doi": "10.1111/jgs.70926",
+        "url": "https://doi.org/10.1111/jgs.70926",
+        "title": "Evaluation of Cardiovascular Disease Risk Prediction Models for Older Adults: A Systematic Review and Meta‐Analysis",
+        "authors": [
+          "Xue Wang",
+          "Wendie Zhou",
+          "Jiaqi Yu",
+          "Min Li",
+          "Hejing Chen",
+          "Xuan Yang",
+          "Cuili Wang"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Cardiovascular disease (CVD) substantially reduces life expectancy and quality of life among older adults. Accurate risk prediction is essential for targeted prevention, yet existing models show inconsistent performance in geriatric populations.                                                           Methods                     Nine bibliographic databases were searched for studies developing or validating CVD risk prediction models in older adults. Discrimination was pooled using random‐effects meta‐analysis and expressed as the area under the receiver operating characteristic curve (AUC). Exploratory age‐stratified analyses examined performance at ages ≥ 75 years. Hierarchical models partitioned sample‐ and sample‐model variation, and meta‐regression examined associations with sample size and publication year.                                                           Results                                            Thirty‐three studies contributed 39 development, 19 internal‐validation, and 43 external‐validation estimates. Pooled AUCs were 0.72 (95% CI: 0.70–0.75), 0.72 (0.68–0.76), and 0.66 (0.64–0.68), respectively. In exploratory age‐stratified analyses, AUC was lower among adults aged ≥ 75 years (0.589, 95% CI: 0.567–0.611) than among those aged &lt; 75 years (0.620, 95% CI: 0.601–0.639;                       p                        = 0.035). Between‐dataset variance exceeded the sample‐model interaction component in external validation, and larger sample size was associated with lower AUC, accounting for about 30% of estimated between‐study variance. Evidence on age‐specific calibration and clinical utility was limited.                                                                                Conclusions                     CVD risk models show limited generalizability in older adults, particularly at ages ≥ 75 years. Sparse age‐specific calibration evidence and limited incorporation of geriatric‐relevant factors further constrain their application at advanced ages. Future models should prioritize age‐specific validation, recalibration, and parsimonious integration of geriatric markers.                                                           Trial Registration                     This review was registered on PROSPERO (ID: CRD420251045190)",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70921",
+        "doi": "10.1111/jgs.70921",
+        "url": "https://doi.org/10.1111/jgs.70921",
+        "title": "Six‐Year Trajectories of Potentially Inappropriate Medication Use Among Medicare Beneficiaries",
+        "authors": [
+          "Yuwei Xu",
+          "Valerie A. Smith",
+          "Zhen Li",
+          "Matthew L. Maciejewski",
+          "Caroline E. Sloan",
+          "Paul A. Dennis",
+          "Anna Hung"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1093/gerona/glag268",
         "doi": "10.1093/gerona/glag268",
@@ -63586,6 +63797,200 @@
           "healthReform"
         ],
         "firstSeen": "2026-11-25",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26138",
+        "doi": "10.1001/jama.2026.26138",
+        "url": "https://doi.org/10.1001/jama.2026.26138",
+        "title": "CDC Issues Measles Advisory",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26136",
+        "doi": "10.1001/jama.2026.26136",
+        "url": "https://doi.org/10.1001/jama.2026.26136",
+        "title": "New Point-of-Care Test for Active Syphilis",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26137",
+        "doi": "10.1001/jama.2026.26137",
+        "url": "https://doi.org/10.1001/jama.2026.26137",
+        "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26412",
+        "doi": "10.1001/jama.2026.26412",
+        "url": "https://doi.org/10.1001/jama.2026.26412",
+        "title": "Why the American Cancer Society Now Recommends Routine Prostate Cancer Screening",
+        "authors": [
+          "Rita Rubin"
+        ],
+        "abstract": "This Medical News article discusses why the American Cancer Society now recommends prostate cancer screening for all men beginning at age 45 or 50 through age 69 instead of leaving the decision of whether to screen up to the individual.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26140",
+        "doi": "10.1001/jama.2026.26140",
+        "url": "https://doi.org/10.1001/jama.2026.26140",
+        "title": "Large Genomic Study Identifies Key Endometriosis Pathways",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.23877",
+        "doi": "10.1001/jama.2026.23877",
+        "url": "https://doi.org/10.1001/jama.2026.23877",
+        "title": "What to Know About ACOG’s Updated Menopause Management Guidelines",
+        "authors": [
+          "Kate Schweitzer"
+        ],
+        "abstract": "This Medical News article discusses updated clinical guidance on managing menopause-related vasomotor, sleep, and mood symptoms from the American College of Obstetricians and Gynecologists (ACOG).",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26141",
+        "doi": "10.1001/jama.2026.26141",
+        "url": "https://doi.org/10.1001/jama.2026.26141",
+        "title": "GLP-1 Receptor Agonists Linked With Better Survival in Head and Neck Cancer",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.29270",
+        "doi": "10.1001/jama.2026.29270",
+        "url": "https://doi.org/10.1001/jama.2026.29270",
+        "title": "FDA Green-Lights Semaglutide and Cagrilintide Combination for Weight Loss—Here’s What to Know",
+        "authors": [
+          "Jennifer Abbasi"
+        ],
+        "abstract": "This Medical News article discusses the US Food and Drug Administration (FDA) approval of an obesity medication that combines the glucagon-like peptide-1 receptor agonist semaglutide with cagrilintide, a long-acting amylin analogue.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26139",
+        "doi": "10.1001/jama.2026.26139",
+        "url": "https://doi.org/10.1001/jama.2026.26139",
+        "title": "FDA Approves First New Hormone Therapy in Decades for Early-Stage Breast Cancer",
+        "authors": [
+          "Sari Richmond"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmc2611345",
+        "doi": "10.1056/nejmc2611345",
+        "url": "https://doi.org/10.1056/nejmc2611345",
+        "title": "Ebola Virus Vaccine Eliciting Bundibugyo Virus Cross-Neutralizing Antibodies",
+        "authors": [
+          "Thomas Tipih",
+          "Natalie McCarthy",
+          "Kyle Rosenke",
+          "Andrea Marzi",
+          "Heinz Feldmann"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-24",
         "fetched_from": "crossref"
       },
       {
@@ -120473,6 +120878,217 @@
           "healthReform"
         ],
         "firstSeen": "2026-11-25",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/gerona/glag294",
+        "doi": "10.1093/gerona/glag294",
+        "url": "https://doi.org/10.1093/gerona/glag294",
+        "title": "S-Nitrosylation and lysosomal localization of STAT3 facilitate autolysosomal function and aging suppression",
+        "authors": [
+          "Hui Gong",
+          "Honghan Chen",
+          "Peng Xiao",
+          "Yu Yang",
+          "Tingting Zhao",
+          "Ning Huang",
+          "Weitong Xu",
+          "Fangfang Wang",
+          "Jian Zhang",
+          "Shuang Wang",
+          "Xiawei Wei",
+          "Hengyi Xiao"
+        ],
+        "abstract": "Abstract                   Cellular senescence underlies organismal aging, but its mechanisms remain partially understood. A hallmark of senescence is impaired autolysosomal degradation, which is closely linked to the dysfunction of V-ATPase, the essential H+ pump responsible for acidifying the lysosomal lumen. Although STAT3 has non transcriptional roles, such as the regulation of V-ATPase, the contribution of STAT3 to V-ATPase activity and lysosomal dysfunction in senescent cells remains unclear. Since post-translational modifications of STAT3 alter its subcellular localization, we investigated whether oxidative stress-related S-nitrosylation affects STAT3 localization to lysosomes, and whether this process influences cellular senescence and aging in mice. We observed a decrease in both S-nitrosylation of STAT3 and lysosomal localization in senescent cells, with S-nitrosylation at Cys259 being crucial for the lysosomal localization of STAT3. Moreover, elevating these processes can attenuate cellular senescence and aging in mice. We further revealed that the S-nitrosylation of STAT3 (Cys259) facilitates the binding of STAT3 with the V-ATPase subunit ATP6V1A, leading to improved lysosomal activity and inhibition of cellular senescence. In addition, S-nitrosylation of STAT3 (Cys259) inhibits its dimerization, phosphorylation and nuclear translocation, accompanying with the decrease in the transcription of pro-aging inflammatory factors. Collectively, this study demonstrates that the S-nitrosylation-dependent lysosomal localization of STAT3 is important for autolysosomal function and aging prevention, that is antagonistic to the pro-aging action of STAT3 as an inflammation promoting transcription factor. It freshly suggests that modulating STAT3 S-nitrosylation may offer a novel strategy for antiaging research.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70908",
+        "doi": "10.1111/jgs.70908",
+        "url": "https://doi.org/10.1111/jgs.70908",
+        "title": "Health Care Corporatization Is Not Clinical Integration: A Leadership Agenda for Geriatric Care",
+        "authors": [
+          "Christopher C. Colenda",
+          "William B. Applegate"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70920",
+        "doi": "10.1111/jgs.70920",
+        "url": "https://doi.org/10.1111/jgs.70920",
+        "title": "Hearing Loss May Cause False‐Positive Cognitive Screening Results on the Montreal Cognitive Assessment (\n                    <scp>MoCA</scp>\n                    )",
+        "authors": [
+          "Piers Dawes",
+          "Michael Stone",
+          "Yuvraj Chauhan",
+          "Rebecca Millman",
+          "Ziad Nasreddine"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Hearing loss and cognitive impairment commonly cooccur in older adults, yet widely used cognitive screening tools like the Montreal Cognitive Assessment (MoCA) rely on spoken instructions. The extent to which hearing loss affects MoCA performance and contributes to false‐positive indications of cognitive impairment remains unclear.                                                           Methods                     Thirty‐eight young adults with normal hearing were randomly assigned to one of four simulated hearing profiles: normal hearing (Condition 1), very mild hearing loss (Condition 2), mild hearing loss (Condition 3), and moderate hearing loss (Condition 4). Participants completed the standard auditory version of the MoCA under their assigned listening condition. Total MoCA scores were compared using one‐way analysis of variance (ANOVA) with post hoc comparisons.                                                           Results                                            Mean MoCA scores declined systematically with increasing severity of simulated hearing loss: 27.56 (SD = 1.01), 27.44 (SD = 1.74), 25.80 (SD = 1.93), and 22.20 (SD = 3.08) for Conditions 1–4 respectively. ANOVA revealed a significant effect of simulated hearing profile on MoCA scores [                       F                       (3,34) = 13.52,                       p                        &lt; 0.001]. Average scores for Conditions 3 and 4 were below the MoCA cut‐point for identifying cognitive impairment. Language and delayed recall cognitive domains appeared particularly sensitive to degraded audibility.                                                                                Conclusions                     Simulated hearing loss substantially reduced MoCA performance in cognitively healthy young adults. Findings suggest that auditory presentation of the MoCA may underestimate cognitive abilities in individuals with mild and moderate hearing loss, highlighting the importance of using visually administered alternatives such as the MoCA for people with hearing loss (MoCA‐HI) when hearing loss is present.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70906",
+        "doi": "10.1111/jgs.70906",
+        "url": "https://doi.org/10.1111/jgs.70906",
+        "title": "Dancing Through Time",
+        "authors": [
+          "Sahebi Abdullah Saiyed",
+          "Katharina V. Echt"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70922",
+        "doi": "10.1111/jgs.70922",
+        "url": "https://doi.org/10.1111/jgs.70922",
+        "title": "End‐Of‐Life Care Among Older Decedents in the United States and South Korea: A Cohort Study Using 2 Harmonized National Aging Studies",
+        "authors": [
+          "Sungchul Park",
+          "Norma B. Coe",
+          "Joan M. Teno"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Ensuring high‐quality end‐of‐life care is an increasingly important challenge as populations age. The United States and South Korea differ substantially in how health and long‐term care are financed and delivered, which may shape care near death. We compared patterns of end‐of‐life care among decedents in the two countries.                                                           Methods                     This cohort study included decedents aged 50 years or older who died in 2008–2021, using harmonized data from the US Health and Retirement Study and the Korean Longitudinal Study of Aging. Primary outcomes were place of death, health care utilization, and out‐of‐pocket spending (2010 US dollars, adjusted for purchasing power parity) from the last completed study interview through death. We estimated adjusted differences between the United States and South Korea, accounting for individual‐level characteristics.                                                           Results                     Compared with South Korean decedents, US decedents were less likely to die in a hospital (adjusted difference, −31.7 percentage points [pp] [95% CI, −35.0, −28.3]) and more likely to die at home (11.5 pp [8.6–14.5]), in hospice (9.2 pp [7.8–10.6]), or in a nursing home (10.5 pp [8.4–12.6]). Despite fewer hospital deaths, US decedents had more hospital stays (1.03 [0.80–1.26]), were more likely to have a nursing home stay (23.3 pp [20.4–26.2]), and were more likely to have 3 or more hospital or nursing home stays (21.8 pp [18.7–24.9]). US decedents also had higher out‐of‐pocket spending ($6087 [$5048–$7126]), mainly driven by nursing home spending. Among hospitalized decedents, US decedents were less likely to have an ICU admission (−12.3 pp [−16.3, −8.3]) or receive life support (−7.6 pp [−11.5, −3.6]).                                                           Conclusion                     These findings suggest that end‐of‐life care patterns differed substantially between the United States and South Korea. These differences may reflect how health and long‐term care systems organize and finance care near death. Improving end‐of‐life care may therefore involve different policy priorities in each country.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70926",
+        "doi": "10.1111/jgs.70926",
+        "url": "https://doi.org/10.1111/jgs.70926",
+        "title": "Evaluation of Cardiovascular Disease Risk Prediction Models for Older Adults: A Systematic Review and Meta‐Analysis",
+        "authors": [
+          "Xue Wang",
+          "Wendie Zhou",
+          "Jiaqi Yu",
+          "Min Li",
+          "Hejing Chen",
+          "Xuan Yang",
+          "Cuili Wang"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Cardiovascular disease (CVD) substantially reduces life expectancy and quality of life among older adults. Accurate risk prediction is essential for targeted prevention, yet existing models show inconsistent performance in geriatric populations.                                                           Methods                     Nine bibliographic databases were searched for studies developing or validating CVD risk prediction models in older adults. Discrimination was pooled using random‐effects meta‐analysis and expressed as the area under the receiver operating characteristic curve (AUC). Exploratory age‐stratified analyses examined performance at ages ≥ 75 years. Hierarchical models partitioned sample‐ and sample‐model variation, and meta‐regression examined associations with sample size and publication year.                                                           Results                                            Thirty‐three studies contributed 39 development, 19 internal‐validation, and 43 external‐validation estimates. Pooled AUCs were 0.72 (95% CI: 0.70–0.75), 0.72 (0.68–0.76), and 0.66 (0.64–0.68), respectively. In exploratory age‐stratified analyses, AUC was lower among adults aged ≥ 75 years (0.589, 95% CI: 0.567–0.611) than among those aged &lt; 75 years (0.620, 95% CI: 0.601–0.639;                       p                        = 0.035). Between‐dataset variance exceeded the sample‐model interaction component in external validation, and larger sample size was associated with lower AUC, accounting for about 30% of estimated between‐study variance. Evidence on age‐specific calibration and clinical utility was limited.                                                                                Conclusions                     CVD risk models show limited generalizability in older adults, particularly at ages ≥ 75 years. Sparse age‐specific calibration evidence and limited incorporation of geriatric‐relevant factors further constrain their application at advanced ages. Future models should prioritize age‐specific validation, recalibration, and parsimonious integration of geriatric markers.                                                           Trial Registration                     This review was registered on PROSPERO (ID: CRD420251045190)",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70921",
+        "doi": "10.1111/jgs.70921",
+        "url": "https://doi.org/10.1111/jgs.70921",
+        "title": "Six‐Year Trajectories of Potentially Inappropriate Medication Use Among Medicare Beneficiaries",
+        "authors": [
+          "Yuwei Xu",
+          "Valerie A. Smith",
+          "Zhen Li",
+          "Matthew L. Maciejewski",
+          "Caroline E. Sloan",
+          "Paul A. Dennis",
+          "Anna Hung"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12960264",
+        "doi": "10.1215/00703370-12960264",
+        "url": "https://doi.org/10.1215/00703370-12960264",
+        "title": "Decomposing Change in Single-State and Multistate Life Table Measures",
+        "authors": [
+          "Robert Schoen"
+        ],
+        "abstract": "Highlights                   The Aggregate approach, a new, logical, and straightforward way to decompose life table summary measures, is derived and applied. The Aggregate approach is broadly applicable, straightforward to use, and yields clear, credible, and interpretable results. Three applications are provided, demonstrating the ability of the method to decompose the effects of multiple factors in a range of life table contexts.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12963220",
+        "doi": "10.1215/00703370-12963220",
+        "url": "https://doi.org/10.1215/00703370-12963220",
+        "title": "Estimates of Pregnancy Loss Among Women in the United States: A Research Note",
+        "authors": [
+          "Amanda Nagle"
+        ],
+        "abstract": "Highlights                   One in three women in the United States who recently aged out of fertility have experienced pregnancy loss. One in eight women have experienced two or more pregnancy losses. An average of 1.2 million women experienced pregnancy loss in the United States each year from 2012 to 2019.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-24",
         "fetched_from": "crossref"
       },
       {
@@ -203473,6 +204089,31 @@
     ],
     "socialWork": [
       {
+        "id": "doi:10.1093/bjsw/bcag327",
+        "doi": "10.1093/bjsw/bcag327",
+        "url": "https://doi.org/10.1093/bjsw/bcag327",
+        "title": "Parental advocacy in Wales: Exploring mechanisms that foster trust, communication, and participation in child protection",
+        "authors": [
+          "Samantha Fitz-Symonds",
+          "Harriet Lloyd",
+          "Julian Hunt",
+          "Fiona Long",
+          "Shane Powell",
+          "Alice Loving",
+          "Clive Diaz"
+        ],
+        "abstract": "Abstract                   Parental Advocacy has gained increasing attention as an approach for improving parental engagement in child protection processes. While existing research highlights its positive impact on trust-building and communication between parents and professionals, there is limited exploration of the underlying mechanisms that facilitate meaningful participation. This paper examines these mechanisms through a realist evaluation of advocacy services in Wales; exploring how parental advocacy fosters trust between parents and professionals, acts as a communication bridge in complex systems, and mitigates power imbalances in decision-making. Drawing on qualitative data from three case study sites, the study identifies key factors that enhance or constrain the effectiveness of parental advocacy. Findings indicate that while parental advocacy plays a critical role in improving engagement, systemic constraints—such as resource limitations and entrenched institutional hierarchies—may limit its transformative potential. This paper argues that while parental advocacy can improve individual outcomes, sustained structural change is required to ensure meaningful parental participation in child protection. Implications for policy and practice are discussed, emphasizing the integration of parental advocacy with broader systemic reforms to create a more equitable and responsive welfare approach.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/bjsw/bcag320",
         "doi": "10.1093/bjsw/bcag320",
         "url": "https://doi.org/10.1093/bjsw/bcag320",
@@ -220718,11 +221359,11 @@
     ]
   },
   "totals": {
-    "socialSecurity": 1667,
-    "elderCare": 1475,
-    "healthReform": 2138,
-    "agingHealth": 3211,
-    "socialWork": 748
+    "socialSecurity": 1669,
+    "elderCare": 1482,
+    "healthReform": 2148,
+    "agingHealth": 3220,
+    "socialWork": 749
   },
   "feeds_ok": 41
 }
