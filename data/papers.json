@@ -1,8 +1,28 @@
 {
-  "date": "2026-12-24",
-  "fetched": "2026-12-24T07:42:05+00:00",
+  "date": "2026-12-25",
+  "fetched": "2026-12-25T07:54:13+00:00",
   "domains": {
     "socialSecurity": [
+      {
+        "id": "doi:10.1111/jori.70091",
+        "doi": "10.1111/jori.70091",
+        "url": "https://doi.org/10.1111/jori.70091",
+        "title": "Health insurance risk and firm financial leverage",
+        "authors": [
+          "Sara B. Holland",
+          "Mary Elizabeth Thompson Badgett"
+        ],
+        "abstract": "Abstract                   When firms face financial distress, workers risk losing employer‐sponsored health insurance and subsequent access to health care. Frictions such as adverse selection and lower worker bargaining power in the individual health insurance market make it difficult to compensate workers ex ante for bearing this risk. We exploit exogenous variation in health insurance risk created by state laws mandating firms to continue coverage for terminated workers under company health plans. We find firms increase financial leverage when mandates reduce health insurance risk. Leverage increases for firms in states with higher union coverage where workers are more likely to monitor and influence leverage policy and for firms where the cost of losing health insurance is larger.",
+        "source": "Journal of Risk and Insurance",
+        "issn": "0022-4367",
+        "date": "2026-12-24",
+        "subjects": [],
+        "domains": [
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-25",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1215/00703370-12960264",
         "doi": "10.1215/00703370-12960264",
@@ -26422,6 +26442,50 @@
       }
     ],
     "elderCare": [
+      {
+        "id": "doi:10.1111/jgs.70903",
+        "doi": "10.1111/jgs.70903",
+        "url": "https://doi.org/10.1111/jgs.70903",
+        "title": "Vision Impairment and Activities of Daily Living Disability Among Mexican American Older Adults",
+        "authors": [
+          "Mandi L. Sonnenfeld",
+          "Monique R. Pappadis",
+          "Timothy A. Reistetter",
+          "Mukaila A. Raji",
+          "Soham Al Snih"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-24",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-25",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70794",
+        "doi": "10.1111/jgs.70794",
+        "url": "https://doi.org/10.1111/jgs.70794",
+        "title": "Three Trajectories, One Modifiable Path: Counseling Older Adults on Cognition After Surgery",
+        "authors": [
+          "Samir Tulebaev"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-24",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-25",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1093/gerona/glag294",
         "doi": "10.1093/gerona/glag294",
@@ -120881,6 +120945,90 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1111/jgs.70903",
+        "doi": "10.1111/jgs.70903",
+        "url": "https://doi.org/10.1111/jgs.70903",
+        "title": "Vision Impairment and Activities of Daily Living Disability Among Mexican American Older Adults",
+        "authors": [
+          "Mandi L. Sonnenfeld",
+          "Monique R. Pappadis",
+          "Timothy A. Reistetter",
+          "Mukaila A. Raji",
+          "Soham Al Snih"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-24",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-25",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70794",
+        "doi": "10.1111/jgs.70794",
+        "url": "https://doi.org/10.1111/jgs.70794",
+        "title": "Three Trajectories, One Modifiable Path: Counseling Older Adults on Cognition After Surgery",
+        "authors": [
+          "Samir Tulebaev"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-24",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-25",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12960264",
+        "doi": "10.1215/00703370-12960264",
+        "url": "https://doi.org/10.1215/00703370-12960264",
+        "title": "Decomposing Change in Single-State and Multistate Life Table Measures",
+        "authors": [
+          "Robert Schoen"
+        ],
+        "abstract": "Highlights                   The Aggregate approach, a new, logical, and straightforward way to decompose life table summary measures, is derived and applied. The Aggregate approach is broadly applicable, straightforward to use, and yields clear, credible, and interpretable results. Three applications are provided, demonstrating the ability of the method to decompose the effects of multiple factors in a range of life table contexts.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1215/00703370-12963220",
+        "doi": "10.1215/00703370-12963220",
+        "url": "https://doi.org/10.1215/00703370-12963220",
+        "title": "Estimates of Pregnancy Loss Among Women in the United States: A Research Note",
+        "authors": [
+          "Amanda Nagle"
+        ],
+        "abstract": "Highlights                   One in three women in the United States who recently aged out of fertility have experienced pregnancy loss. One in eight women have experienced two or more pregnancy losses. An average of 1.2 million women experienced pregnancy loss in the United States each year from 2012 to 2019.",
+        "source": "Demography",
+        "issn": "0070-3370",
+        "date": "2026-12-23",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-24",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/gerona/glag294",
         "doi": "10.1093/gerona/glag294",
         "url": "https://doi.org/10.1093/gerona/glag294",
@@ -121047,46 +121195,6 @@
         "domains": [
           "elderCare",
           "agingHealth"
-        ],
-        "firstSeen": "2026-12-24",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1215/00703370-12960264",
-        "doi": "10.1215/00703370-12960264",
-        "url": "https://doi.org/10.1215/00703370-12960264",
-        "title": "Decomposing Change in Single-State and Multistate Life Table Measures",
-        "authors": [
-          "Robert Schoen"
-        ],
-        "abstract": "Highlights                   The Aggregate approach, a new, logical, and straightforward way to decompose life table summary measures, is derived and applied. The Aggregate approach is broadly applicable, straightforward to use, and yields clear, credible, and interpretable results. Three applications are provided, demonstrating the ability of the method to decompose the effects of multiple factors in a range of life table contexts.",
-        "source": "Demography",
-        "issn": "0070-3370",
-        "date": "2026-12-23",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "socialSecurity"
-        ],
-        "firstSeen": "2026-12-24",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1215/00703370-12963220",
-        "doi": "10.1215/00703370-12963220",
-        "url": "https://doi.org/10.1215/00703370-12963220",
-        "title": "Estimates of Pregnancy Loss Among Women in the United States: A Research Note",
-        "authors": [
-          "Amanda Nagle"
-        ],
-        "abstract": "Highlights                   One in three women in the United States who recently aged out of fertility have experienced pregnancy loss. One in eight women have experienced two or more pregnancy losses. An average of 1.2 million women experienced pregnancy loss in the United States each year from 2012 to 2019.",
-        "source": "Demography",
-        "issn": "0070-3370",
-        "date": "2026-12-23",
-        "subjects": [],
-        "domains": [
-          "agingHealth",
-          "socialSecurity"
         ],
         "firstSeen": "2026-12-24",
         "fetched_from": "crossref"
@@ -204089,6 +204197,30 @@
     ],
     "socialWork": [
       {
+        "id": "doi:10.1093/bjsw/bcag325",
+        "doi": "10.1093/bjsw/bcag325",
+        "url": "https://doi.org/10.1093/bjsw/bcag325",
+        "title": "Intimacy in public encounters: Space, materialities, and affections in the implementation of social programs of proximity",
+        "authors": [
+          "Myriam Vásquez",
+          "Francisca Irarrázabal",
+          "Taly Reininger",
+          "Mitzi Duboy-Luengo",
+          "Gianinna Muñoz Arce",
+          "Cristóbal Villalobos"
+        ],
+        "abstract": "Abstract                   This article examines home visits as a distinctive form of public encounter between implementers and users of government programs. Drawing on a qualitative longitudinal study based on ninety ethnographic observations and eighty interviews with frontline professionals and users of Chile’s Families Program, we analyze how state proximity is produced through spatial, material, and affective practices. We advance three arguments. First, home visits take the form of a negotiated public encounter in which families regulate access, exposure and proximity, while professionals adapt their movements and resources to sustain the intervention, thereby shaping what the State can see and do. Second, material objects mediate interactions as affective bridges and boundaries, sources of legitimacy, and devices of control and evidence. Third, digital communication, particularly WhatsApp, extends proximity beyond co-presence, intensifying support while raising ethical risks related to availability, consent, and informal surveillance. Home visits emerge as key sites where care and control intertwine and where the governance of poverty is assembled through everyday practices of legibility. The findings inform proximity policy design and social work practice, especially regarding documentation, digital communication, and organizational safeguards in home-based interventions.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-24",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-25",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/bjsw/bcag327",
         "doi": "10.1093/bjsw/bcag327",
         "url": "https://doi.org/10.1093/bjsw/bcag327",
@@ -221359,11 +221491,11 @@
     ]
   },
   "totals": {
-    "socialSecurity": 1669,
-    "elderCare": 1482,
+    "socialSecurity": 1670,
+    "elderCare": 1484,
     "healthReform": 2148,
-    "agingHealth": 3220,
-    "socialWork": 749
+    "agingHealth": 3222,
+    "socialWork": 750
   },
   "feeds_ok": 41
 }
