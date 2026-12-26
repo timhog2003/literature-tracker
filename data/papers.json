@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "fetched": "2026-12-25T07:54:13+00:00",
+  "date": "2026-12-26",
+  "fetched": "2026-12-26T07:33:34+00:00",
   "domains": {
     "socialSecurity": [
       {
@@ -204197,6 +204197,25 @@
     ],
     "socialWork": [
       {
+        "id": "doi:10.1093/bjsw/bcag314",
+        "doi": "10.1093/bjsw/bcag314",
+        "url": "https://doi.org/10.1093/bjsw/bcag314",
+        "title": "From digital tool to job demand or resource: A mixed-methods study of German social work",
+        "authors": [
+          "Nadine Dominique van der Meulen"
+        ],
+        "abstract": "Abstract                   Digital systems are routine in social work, but their usefulness depends on how they fit everyday tasks and what happens when they fail. This exploratory sequential mixed-methods study in Germany examines how workflow fit and access to technical support shape practitioners’ experiences of digital demands and resources. Reflexive thematic analysis drew on thirty-six qualitative cases involving thirty-nine people. Interim qualitative findings informed an online questionnaire, completed by 206 respondents. Participants described how poorly connected systems added work through repeated recording, reconciliation, and workarounds. Shared records could support continuity when information was accessible at the point of need. In the survey, frustration with technical problems and irritability during system failures were the highest-rated strain items. Easier documentation and more efficient task completion were the highest-rated relief items. Just over half of respondents agreed that help was quickly available. Together, the findings suggest that organizations influence whether digital tools add work or free up capacity by shaping how tasks move across systems and who can resolve failures. Social work providers should evaluate tools in use, resource timely support, and preserve accessible routes into services.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-25",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-26",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/bjsw/bcag325",
         "doi": "10.1093/bjsw/bcag325",
         "url": "https://doi.org/10.1093/bjsw/bcag325",
@@ -221495,7 +221514,7 @@
     "elderCare": 1484,
     "healthReform": 2148,
     "agingHealth": 3222,
-    "socialWork": 750
+    "socialWork": 751
   },
   "feeds_ok": 41
 }
