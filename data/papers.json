@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "fetched": "2026-12-26T07:33:34+00:00",
+  "date": "2026-12-27",
+  "fetched": "2026-12-27T07:33:11+00:00",
   "domains": {
     "socialSecurity": [
       {
@@ -26442,6 +26442,82 @@
       }
     ],
     "elderCare": [
+      {
+        "id": "doi:10.1111/jgs.70929",
+        "doi": "10.1111/jgs.70929",
+        "url": "https://doi.org/10.1111/jgs.70929",
+        "title": "Moral Courage, Scientific Integrity, and the Difficult Choices Facing Early‐Career Health Researchers Working With\n                    <scp>LGBTQ</scp>\n                    + Populations",
+        "authors": [
+          "Miria Kano",
+          "Nelson F. Sanchez",
+          "Irene Tamí‐Maury",
+          "Shine Chang"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-25",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-27",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70927",
+        "doi": "10.1111/jgs.70927",
+        "url": "https://doi.org/10.1111/jgs.70927",
+        "title": "Assessing Associations of Three Types of Higher‐Risk Medication Use and Mortality in Older Adults: Methodological and Reporting Considerations",
+        "authors": [
+          "Cansu Çıkın",
+          "Sude İlhan",
+          "Fatma Sude Kisha",
+          "Cafer Balcı"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-25",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-27",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70910",
+        "doi": "10.1111/jgs.70910",
+        "url": "https://doi.org/10.1111/jgs.70910",
+        "title": "A Systematic Review of Interventions to Enhance Quality of Life in Long‐Term Aged Care",
+        "authors": [
+          "Guogui Huang",
+          "Desiree Firempong",
+          "Maeve Ryan",
+          "Amy D. Nguyen",
+          "Nasir Wabe",
+          "S. Sandun Malpriya Silva",
+          "Andrea Timothy",
+          "Md Bayzidur Rahman",
+          "Jyoti Khadka",
+          "Kate Churruca",
+          "Johanna I. Westbrook"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Quality of life (QOL) is increasingly recognized as a central priority for older adults in long‐term care facilities (LTCFs). However, the scope and effects of interventions targeting residents' QOL have not been comprehensively synthesized. This review aims to characterize QOL‐focused interventions in LTCFs and critically synthesize evidence of their effects.                                                           Methods                     MEDLINE, Embase, PsycINFO, and CINAHL were searched for studies published between January 2014 and November 2026. Eligible studies evaluated interventions targeting QOL in LTCF residents aged ≥ 65 years. Findings were synthesized using a structured approach that distinguished comparative effects from uncontrolled within‐group changes. Individual between‐group effect estimates and 95% confidence intervals were presented without statistical pooling. Methodological quality, risk of bias, and certainty of evidence were assessed using QuADS, RoB 2, ROBINS‐I, and GRADE, as appropriate.                                                           Results                                            A total of 141 studies were included. Interventions were classified into eight categories: physical activity and exercise programs (                       n                        = 31, 22.0%), cognitive and psychological interventions (                       n                        = 20, 14.2%), social and recreational activities (                       n                        = 13, 9.2%), technology‐based interventions (                       n                        = 14, 9.9%), sensory and relaxation therapies (                       n                        = 13, 9.2%), medication and medical management (                       n                        = 12, 8.5%), staff training and care planning interventions (                       n                        = 34, 24.1%), and nature‐ and environment‐based interventions (                       n                        = 4, 2.8%). Quantitative synthesis presented 33 between‐group effect estimates from 29 publications, including 24 standardized estimates and nine estimates in original measurement units. Substantial clinical and methodological heterogeneity precluded statistical pooling. Comparative evidence suggested potential                       QOL                       benefits from staff training, care planning, and physical activity programs, although the certainty of evidence was low or very low across all assessed comparisons.                                                                                Conclusions                     A wide range of interventions have been trialed to improve QOL in LTCFs. Staff training, person‐centered care planning, and structured physical activity represent potentially beneficial approaches, although heterogeneity and methodological limitations constrain conclusions regarding their effects. More rigorous and comparable evaluations are needed to inform intervention selection and implementation.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-25",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-27",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1111/jgs.70903",
         "doi": "10.1111/jgs.70903",
@@ -63861,6 +63937,84 @@
           "healthReform"
         ],
         "firstSeen": "2026-11-25",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmicm2610243",
+        "doi": "10.1056/nejmicm2610243",
+        "url": "https://doi.org/10.1056/nejmicm2610243",
+        "title": "Gallbladder Hydrops",
+        "authors": [
+          "Qi-Cheng Lu",
+          "Jin-Fu Tu"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-26",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-27",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmp2606877",
+        "doi": "10.1056/nejmp2606877",
+        "url": "https://doi.org/10.1056/nejmp2606877",
+        "title": "What Isn’t Yours",
+        "authors": [
+          "Anna DeForest"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-26",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-27",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmp2612756",
+        "doi": "10.1056/nejmp2612756",
+        "url": "https://doi.org/10.1056/nejmp2612756",
+        "title": "International Physicians and the U.S. Medical Workforce — A Vulnerable Pipeline",
+        "authors": [
+          "Oliver J. McElvaney",
+          "Graham T. McMahon"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-26",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-27",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmp2613404",
+        "doi": "10.1056/nejmp2613404",
+        "url": "https://doi.org/10.1056/nejmp2613404",
+        "title": "Surrogacy and Abortion in the United States — What’s in the Contract?",
+        "authors": [
+          "Katie Watson"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-26",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-27",
         "fetched_from": "crossref"
       },
       {
@@ -120942,6 +121096,82 @@
           "healthReform"
         ],
         "firstSeen": "2026-11-25",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70929",
+        "doi": "10.1111/jgs.70929",
+        "url": "https://doi.org/10.1111/jgs.70929",
+        "title": "Moral Courage, Scientific Integrity, and the Difficult Choices Facing Early‐Career Health Researchers Working With\n                    <scp>LGBTQ</scp>\n                    + Populations",
+        "authors": [
+          "Miria Kano",
+          "Nelson F. Sanchez",
+          "Irene Tamí‐Maury",
+          "Shine Chang"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-25",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-27",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70927",
+        "doi": "10.1111/jgs.70927",
+        "url": "https://doi.org/10.1111/jgs.70927",
+        "title": "Assessing Associations of Three Types of Higher‐Risk Medication Use and Mortality in Older Adults: Methodological and Reporting Considerations",
+        "authors": [
+          "Cansu Çıkın",
+          "Sude İlhan",
+          "Fatma Sude Kisha",
+          "Cafer Balcı"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-25",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-27",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70910",
+        "doi": "10.1111/jgs.70910",
+        "url": "https://doi.org/10.1111/jgs.70910",
+        "title": "A Systematic Review of Interventions to Enhance Quality of Life in Long‐Term Aged Care",
+        "authors": [
+          "Guogui Huang",
+          "Desiree Firempong",
+          "Maeve Ryan",
+          "Amy D. Nguyen",
+          "Nasir Wabe",
+          "S. Sandun Malpriya Silva",
+          "Andrea Timothy",
+          "Md Bayzidur Rahman",
+          "Jyoti Khadka",
+          "Kate Churruca",
+          "Johanna I. Westbrook"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Quality of life (QOL) is increasingly recognized as a central priority for older adults in long‐term care facilities (LTCFs). However, the scope and effects of interventions targeting residents' QOL have not been comprehensively synthesized. This review aims to characterize QOL‐focused interventions in LTCFs and critically synthesize evidence of their effects.                                                           Methods                     MEDLINE, Embase, PsycINFO, and CINAHL were searched for studies published between January 2014 and November 2026. Eligible studies evaluated interventions targeting QOL in LTCF residents aged ≥ 65 years. Findings were synthesized using a structured approach that distinguished comparative effects from uncontrolled within‐group changes. Individual between‐group effect estimates and 95% confidence intervals were presented without statistical pooling. Methodological quality, risk of bias, and certainty of evidence were assessed using QuADS, RoB 2, ROBINS‐I, and GRADE, as appropriate.                                                           Results                                            A total of 141 studies were included. Interventions were classified into eight categories: physical activity and exercise programs (                       n                        = 31, 22.0%), cognitive and psychological interventions (                       n                        = 20, 14.2%), social and recreational activities (                       n                        = 13, 9.2%), technology‐based interventions (                       n                        = 14, 9.9%), sensory and relaxation therapies (                       n                        = 13, 9.2%), medication and medical management (                       n                        = 12, 8.5%), staff training and care planning interventions (                       n                        = 34, 24.1%), and nature‐ and environment‐based interventions (                       n                        = 4, 2.8%). Quantitative synthesis presented 33 between‐group effect estimates from 29 publications, including 24 standardized estimates and nine estimates in original measurement units. Substantial clinical and methodological heterogeneity precluded statistical pooling. Comparative evidence suggested potential                       QOL                       benefits from staff training, care planning, and physical activity programs, although the certainty of evidence was low or very low across all assessed comparisons.                                                                                Conclusions                     A wide range of interventions have been trialed to improve QOL in LTCFs. Staff training, person‐centered care planning, and structured physical activity represent potentially beneficial approaches, although heterogeneity and methodological limitations constrain conclusions regarding their effects. More rigorous and comparable evaluations are needed to inform intervention selection and implementation.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-25",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-27",
         "fetched_from": "crossref"
       },
       {
@@ -204197,6 +204427,87 @@
     ],
     "socialWork": [
       {
+        "id": "doi:10.1093/bjsw/bcag322",
+        "doi": "10.1093/bjsw/bcag322",
+        "url": "https://doi.org/10.1093/bjsw/bcag322",
+        "title": "Navigating uncertainty: Discursive construction of professional identity in social work",
+        "authors": [
+          "Orit Bershtling",
+          "Yael Doron"
+        ],
+        "abstract": "Abstract                   Uncertainty is a fundamental feature of human interaction, yet its implications for the everyday practice of social workers remain underexplored. This paper addresses this gap by examining how uncertainty is discursively articulated in telephone interactions between a social worker at a central forensic institute and twelve families coping with sudden death. The social worker’s uncertainty stems from the ambiguous circumstances of the deaths, the lack of prior acquaintance with the family, and the absence of nonverbal cues in telephone conversations. Drawing primarily on Bucholtz and Hall’s sociocultural linguistic approach to identity, the analysis identifies two principal axes—linguistic and structural—that illuminate the experience of uncertainty and the communicative strategies employed to mitigate it. These axes trace how the social worker navigates between professional autonomy and collaborative responsibility, between reflective doubt and decisive action, and between empathic advocacy and boundary-setting under organizational constraints. Thus, the verbal negotiation of uncertainty may serve as a process through which social work identity and values are constructed in relation to both families and medical staff. Rather than an obstacle to be eliminated, uncertainty appears to function as a potential resource that enables context-sensitive communication and adaptable professional positioning amid conditions of inevitable ambiguity.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-26",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-27",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/bjsw/bcag329",
+        "doi": "10.1093/bjsw/bcag329",
+        "url": "https://doi.org/10.1093/bjsw/bcag329",
+        "title": "Loneliness as a mediating variable in the relationship between social support and subjective well-being: A mixed-methods study with Spanish older adults",
+        "authors": [
+          "Lorena Patricia Gallardo-Peralta",
+          "Esteban Sánchez-Moreno",
+          "Pablo de Gea Grela"
+        ],
+        "abstract": "Abstract                   This study examines associations between subjective well-being (SWB), loneliness (distinguishing social and emotional loneliness), and social support by source (partner, son, daughter, grandchildren, friends, and neighbours). It is supplemented with the discourses of older adults, who describe the positive and differentiated impact of social support networks, and will therefore be guided by socioemotional selectivity theory. This is a mixed-methods study, combining data from a survey of 887 participants and thirty semistructured interviews (people aged sixty-five years). The regression model showed an association between SWB and social support from partner, son, grandchildren, and friends together with social and emotional loneliness in addition to which the relationship between social support and SWB was explained by the mediating role of loneliness. During the interviews, the older adults described the importance of family relationships and friendships to their well-being. The specific associations of the study and their implications for practice are discussed.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-26",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-27",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/bjsw/bcag331",
+        "doi": "10.1093/bjsw/bcag331",
+        "url": "https://doi.org/10.1093/bjsw/bcag331",
+        "title": "A scoping study of Korean immigrant parents’ responses to their children’s experiences of racism in the USA",
+        "authors": [
+          "Sookyoung Park",
+          "Wendy Haight"
+        ],
+        "abstract": "Abstract                   This scoping study explores the empirical literature describing the beliefs and practices of South Korean immigrant parents in the USA pertaining to their children’s experiences of anti-Asian racism, and their relationship to children’s psychosocial and educational outcomes. We scoped seventeen studies by searching thirty-one sources. Studies referred to Korean immigrants AND parenting AND racial identity, or acculturation or racism or discrimination. Content was critically interpreted by two reviewers. Eight qualitative studies described parents’ socialization beliefs, including emphasizing children’s psychosocial well-being and education, and discussions during intensified anti-Asian racism during COVID-19. Nine quantitative studies examined adolescents’ and young adults’ psychosocial and educational outcomes related to socialization. Overall, parents’ active support of their children around issues of racism relates to more positive developmental outcomes for children. Future research should address children’s experiences and parents’ socialization practices directly. Korean immigrant parents may benefit from education and support regarding responses to anti-Asian hatred in the USA, especially during periods of intensified anti-Asian racism such as the COVID-19 pandemic. All children may benefit from education on anti-Asian racism and the positive contributions of Asian heritage people to the USA.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-26",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-27",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/bjsw/bcag333",
+        "doi": "10.1093/bjsw/bcag333",
+        "url": "https://doi.org/10.1093/bjsw/bcag333",
+        "title": "Consequences of outsourced youth intervention: Mapping the constraints of social practice in a Barcelona marginalized neighbourhood",
+        "authors": [
+          "Eduard Ballesté-Isern",
+          "Roger Martínez"
+        ],
+        "abstract": "Abstract                   This article presents an ethnographic study of the consequences of outsourcing youth social intervention in a marginalized neighbourhood in Barcelona. Driven by New Public Management and quasi-market logics, the externalization of services to third-sector organizations has introduced competition, individualization, and short-term accountability into welfare provision. Based on two years of fieldwork (2023–5), including participant observation and interviews with twenty social practitioners and forty-three young people, the study shows that in the studied neighbourhood 80–90 percent of youth projects are outsourced. These initiatives mainly focus on “peripheral” areas such as health, leisure, and education, promoting broad ideas like cohesion and empowerment rather than directly addressing structural inequalities related to employment or housing. The findings identify three main constraints. First, there is a persistent mismatch between top-down policy mandates and local social realities. Second, strong accountability pressures prioritize measurable outcomes, generating heavy administrative workloads and undervaluing less tangible but essential practices such as trust- and community-building. Third, outsourcing intensifies labour precarity through low pay, temporary contracts, staff turnover, and excessive workloads, undermining continuity in youth work. The article concludes that these managerial dynamics risk depoliticizing youth inequality by regulating social conduct instead of addressing its socio-economic causes.",
+        "source": "The British Journal of Social Work",
+        "issn": "0045-3102",
+        "date": "2026-12-26",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-27",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/bjsw/bcag314",
         "doi": "10.1093/bjsw/bcag314",
         "url": "https://doi.org/10.1093/bjsw/bcag314",
@@ -221511,10 +221822,10 @@
   },
   "totals": {
     "socialSecurity": 1670,
-    "elderCare": 1484,
-    "healthReform": 2148,
-    "agingHealth": 3222,
-    "socialWork": 751
+    "elderCare": 1487,
+    "healthReform": 2152,
+    "agingHealth": 3225,
+    "socialWork": 755
   },
   "feeds_ok": 41
 }
