@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "fetched": "2026-12-28T08:32:51+00:00",
+  "date": "2026-12-29",
+  "fetched": "2026-12-29T08:40:39+00:00",
   "domains": {
     "socialSecurity": [
       {
@@ -26442,6 +26442,111 @@
       }
     ],
     "elderCare": [
+      {
+        "id": "doi:10.1111/jgs.70930",
+        "doi": "10.1111/jgs.70930",
+        "url": "https://doi.org/10.1111/jgs.70930",
+        "title": "Reply to: Moral Courage, Scientific Integrity, and the Difficult Choices Facing Early‐Career Health Disparities Researchers Working With\n                    <scp>LGBTQ</scp>\n                    + and Other Understudied Populations",
+        "authors": [
+          "Sara G. Jackson"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70915",
+        "doi": "10.1111/jgs.70915",
+        "url": "https://doi.org/10.1111/jgs.70915",
+        "title": "Finding a Sweet Balance: Complex Decision Making in a Nonagenarian With Latent Autoimmune Diabetes in Adults and Hyponatremia",
+        "authors": [
+          "Kayla S. Murphy",
+          "Bethany A. Roehm",
+          "Amy V. Shah",
+          "Jessica H. Voit"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70851",
+        "doi": "10.1111/jgs.70851",
+        "url": "https://doi.org/10.1111/jgs.70851",
+        "title": "Concerns About Selection Bias and Subgroup Interpretation in the\n                    <scp>LifeAfter90</scp>\n                    Study",
+        "authors": [
+          "Xinyue Zhang",
+          "Haiying Lu"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70852",
+        "doi": "10.1111/jgs.70852",
+        "url": "https://doi.org/10.1111/jgs.70852",
+        "title": "Reply to: “Concerns About Selection Bias and Subgroup Interpretation in the\n                    <scp>LifeAfter90</scp>\n                    Study”",
+        "authors": [
+          "Rifat B. Alam",
+          "Alexander Ivan B. Posis",
+          "Rachel A. Whitmer",
+          "Hilary L. Colbeth"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70896",
+        "doi": "10.1111/jgs.70896",
+        "url": "https://doi.org/10.1111/jgs.70896",
+        "title": "Correction to “Effect of Music Therapy on Improving Sleep Quality in Older Adults: A Systematic Review and Meta‐Analysis”",
+        "authors": [],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1111/jgs.70929",
         "doi": "10.1111/jgs.70929",
@@ -63937,6 +64042,137 @@
           "healthReform"
         ],
         "firstSeen": "2026-11-25",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26780",
+        "doi": "10.1001/jama.2026.26780",
+        "url": "https://doi.org/10.1001/jama.2026.26780",
+        "title": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF",
+        "authors": [
+          "Jeffrey J. Goldberger",
+          "Raul D. Mitrani"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26599",
+        "doi": "10.1001/jama.2026.26599",
+        "url": "https://doi.org/10.1001/jama.2026.26599",
+        "title": "Hepatitis C Virus Services at US Outpatient Substance Use Disorder Treatment Facilities",
+        "authors": [
+          "Brendan P. Jacka",
+          "Frederick L. Altice",
+          "Jason Grebely",
+          "Oluwaseun Falade-Nwulia",
+          "John W. Ward",
+          "Judith Feinberg",
+          "Alain H. Litwin",
+          "Timothy R. Morgan",
+          "Susanna Naggie",
+          "Gail V. Matthews"
+        ],
+        "abstract": "This study examines client- and facility-level availability of hepatitis C virus (HCV) testing and treatment services across US outpatient substance use disorder service delivery models.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26777",
+        "doi": "10.1001/jama.2026.26777",
+        "url": "https://doi.org/10.1001/jama.2026.26777",
+        "title": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF",
+        "authors": [
+          "Antoine Da Costa",
+          "Marouane Boukhris",
+          "Karim Benali"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26783",
+        "doi": "10.1001/jama.2026.26783",
+        "url": "https://doi.org/10.1001/jama.2026.26783",
+        "title": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF—Reply",
+        "authors": [
+          "Laurent Roten",
+          "Peter Jüni",
+          "Patrick Badertscher"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.23660",
+        "doi": "10.1001/jama.2026.23660",
+        "url": "https://doi.org/10.1001/jama.2026.23660",
+        "title": "Acute Pulmonary Embolism Evaluation and Treatment",
+        "authors": [
+          "Arman A. Shahriar",
+          "Jason T. Alexander",
+          "Jonathan Paul"
+        ],
+        "abstract": "This JAMA Clinical Guidelines Synopsis summarizes the 2026 American College of Cardiology/American Heart Association guideline on evaluation and management of acute pulmonary embolism (PE) in adults.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26774",
+        "doi": "10.1001/jama.2026.26774",
+        "url": "https://doi.org/10.1001/jama.2026.26774",
+        "title": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF",
+        "authors": [
+          "Marco Bergonti",
+          "Giulio Conte"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-29",
         "fetched_from": "crossref"
       },
       {
@@ -121096,6 +121332,134 @@
           "healthReform"
         ],
         "firstSeen": "2026-11-25",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70930",
+        "doi": "10.1111/jgs.70930",
+        "url": "https://doi.org/10.1111/jgs.70930",
+        "title": "Reply to: Moral Courage, Scientific Integrity, and the Difficult Choices Facing Early‐Career Health Disparities Researchers Working With\n                    <scp>LGBTQ</scp>\n                    + and Other Understudied Populations",
+        "authors": [
+          "Sara G. Jackson"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70915",
+        "doi": "10.1111/jgs.70915",
+        "url": "https://doi.org/10.1111/jgs.70915",
+        "title": "Finding a Sweet Balance: Complex Decision Making in a Nonagenarian With Latent Autoimmune Diabetes in Adults and Hyponatremia",
+        "authors": [
+          "Kayla S. Murphy",
+          "Bethany A. Roehm",
+          "Amy V. Shah",
+          "Jessica H. Voit"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70851",
+        "doi": "10.1111/jgs.70851",
+        "url": "https://doi.org/10.1111/jgs.70851",
+        "title": "Concerns About Selection Bias and Subgroup Interpretation in the\n                    <scp>LifeAfter90</scp>\n                    Study",
+        "authors": [
+          "Xinyue Zhang",
+          "Haiying Lu"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70852",
+        "doi": "10.1111/jgs.70852",
+        "url": "https://doi.org/10.1111/jgs.70852",
+        "title": "Reply to: “Concerns About Selection Bias and Subgroup Interpretation in the\n                    <scp>LifeAfter90</scp>\n                    Study”",
+        "authors": [
+          "Rifat B. Alam",
+          "Alexander Ivan B. Posis",
+          "Rachel A. Whitmer",
+          "Hilary L. Colbeth"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70896",
+        "doi": "10.1111/jgs.70896",
+        "url": "https://doi.org/10.1111/jgs.70896",
+        "title": "Correction to “Effect of Music Therapy on Improving Sleep Quality in Older Adults: A Systematic Review and Meta‐Analysis”",
+        "authors": [],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261517421",
+        "doi": "10.1177/13872877261517421",
+        "url": "https://doi.org/10.1177/13872877261517421",
+        "title": "How does loneliness affect different types of family caregivers?",
+        "authors": [
+          "Amaia Arregi-Amas",
+          "Irene Checa",
+          "Alicia Sales",
+          "Esther Ortiz",
+          "Sacramento Pinazo-Hernandis"
+        ],
+        "abstract": "Background                     Family caregiving for people with dementia or other neurodegenerative diseases is associated with significant psychosocial consequences, including loneliness, although its role within caregiver profiles has been little studied.                                                           Objective                     To identify latent profiles of family caregivers based on psychosocial variables relevant to the caregiving process and to analyze their relationship with indicators of psychosocial well-being.                                                           Methods                     A cross-sectional study involving 234 caregivers (mean age = 59.82; 82.1% women). A latent profile analysis was conducted, including loneliness, guilt, life satisfaction, life purpose, and hours of caregiving. Differences between profiles were analyzed using the Bolck-Croon-Hagenaars and distal categorical outcome procedures.                                                           Results                     The profiles showed significant differences in burden, anxiety, ambivalence, and positive aspects of caregiving (p &lt; 0.001). Loneliness emerged as a significant dimension, particularly in the “overwhelmed” and “demanding” profiles and was associated with other psychosocial variables in the configuration of the profiles.                                                           Conclusions                     The results highlight the diversity of caregiving experiences and underscore the need for person-centered interventions that address the various psychosocial factors involved in caregiving. Identifying different profiles helps optimize available resources and develop more individualized intervention models, which are potentially more effective than one-size-fits-all approaches.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-29",
         "fetched_from": "crossref"
       },
       {
@@ -204427,6 +204791,29 @@
     ],
     "socialWork": [
       {
+        "id": "doi:10.1177/10497315261519301",
+        "doi": "10.1177/10497315261519301",
+        "url": "https://doi.org/10.1177/10497315261519301",
+        "title": "Enhancing Work Self-Efficacy Among Employees With Disabilities in an Auxiliary Employment Organization in China: A Randomized Controlled Trial",
+        "authors": [
+          "Yang Luo",
+          "Yihua Liu",
+          "Xuefang Ou",
+          "Weiwei Gao",
+          "Xiaoge Zhao"
+        ],
+        "abstract": "Purpose                     This exploratory mixed-methods randomized controlled trial evaluated a social cognitive theory-based group intervention designed to strengthen work self-efficacy among employees with disabilities in an auxiliary employment organization in China.                                                           Method                     Twenty employees were randomly assigned in a 1:1 ratio to a 10-session intervention or an attention-control condition. Work self-efficacy was the primary outcome; vocational motivation and disability-related self-stigma were secondary outcomes. Measures were administered at baseline, immediately postintervention, and at 2-month follow-up. Semistructured interviews were conducted with all 10 intervention-group participants after the posttest.                                                           Results                                            Significant group-by-time interactions were found for work self-efficacy (                       p                        = .007, partial η                       2                        = 0.29), vocational motivation (                       p                        &lt; .001, partial η                       2                        = 0.38), and disability-related self-stigma (                       p                        = .019, partial η                       2                        = 0.23). In the intervention group, work self-efficacy increased and self-stigma decreased from baseline to posttest, with changes maintained at follow-up. Vocational motivation did not change significantly from baseline to posttest but was significantly higher at follow-up. Qualitative findings broadly converged with the quantitative results: participants described greater confidence, stronger interest in vocational development, reduced self-devaluation, and more autonomy-supportive responses from family members and organizational staff, while concerns about competitive employment persisted.                                                                                Discussion                     The findings provide preliminary support for an integrated intervention that combines occupation-specific skill practice, psychosocial strategies, and proximal environmental support to strengthen work-related psychological resources in auxiliary employment. Larger multisite trials with longer follow-up and employment-transition outcomes are needed.",
+        "source": "Research on Social Work Practice",
+        "issn": "1049-7315",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "socialWork"
+        ],
+        "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1093/bjsw/bcag322",
         "doi": "10.1093/bjsw/bcag322",
         "url": "https://doi.org/10.1093/bjsw/bcag322",
@@ -221822,10 +222209,10 @@
   },
   "totals": {
     "socialSecurity": 1670,
-    "elderCare": 1487,
-    "healthReform": 2152,
-    "agingHealth": 3225,
-    "socialWork": 755
+    "elderCare": 1492,
+    "healthReform": 2158,
+    "agingHealth": 3231,
+    "socialWork": 756
   },
   "feeds_ok": 41
 }
