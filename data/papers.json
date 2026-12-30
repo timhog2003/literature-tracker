@@ -1,8 +1,79 @@
 {
-  "date": "2026-12-29",
-  "fetched": "2026-12-29T08:40:39+00:00",
+  "date": "2026-12-30",
+  "fetched": "2026-12-30T08:12:55+00:00",
   "domains": {
     "socialSecurity": [
+      {
+        "id": "doi:10.1111/1468-0009.70149",
+        "doi": "10.1111/1468-0009.70149",
+        "url": "https://doi.org/10.1111/1468-0009.70149",
+        "title": "Dismantling Preparedness: The Second Trump Administration and the Erosion of US Public Health Emergency and Disaster Response Systems",
+        "authors": [
+          "KATARZYNA A. KLASA",
+          "BENJAMIN D. TRUMP",
+          "SCOTT L. GREER"
+        ],
+        "abstract": "Policy Points                                                                                                                                         The second Trump administration has simultaneously eroded authority, bureaucratic structures, and operational capacity across the three federal agencies most critical to health emergency response (Federal Emergency Management Agency, Administration for Strategic Preparedness and Response, and Centers for Disease Control and Prevention), compounding structural vulnerabilities exposed by COVID‐19.                                                                                         Maintaining organizational independence and structural stability is essential for federal agencies responsible for crisis response, as the institutional limbo created by prolonged or contested reorganizations can hollow out statutory mandates and paralyze their operational readiness.                                                                                         Congressional appropriations have partially counteracted executive retrenchment, but much of this support goes to strengthening biosecurity instead of public health capacity.                                                                                         Local health and emergency management departments are facing an intergovernmental dependence crisis due to unpredictable disaster and public health funding and the politicization of the declaration process. This hinders long‐term planning and leaves underresourced communities most vulnerable to disaster and public health emergency risks.                                                                                                                                                                                        Context                     The COVID‐19 pandemic exposed foundational weaknesses in US public health and disaster response. Rather than addressing these structural deficiencies, executive actions during the second Trump presidency have systematically dismantled postpandemic reforms while further eroding federal capacity across three agencies critical to crisis response: Federal Emergency Management Agency (FEMA), Administration for Strategic Preparedness and Response (ASPR), and Centers for Disease Control and Prevention (CDC). No prior studies examine these agencies jointly or trace how changes in authority, organizational design, and capacity interact to degrade the overall system.                                                           Methods                     We conducted a policy analysis of federal actions affecting FEMA, ASPR, and CDC between January 2025 and April 2026 using primary government sources triangulated with Congressional Research Service and Government Accountability Office reports, peer‐reviewed research, and gray literature. Each action was coded for implementation status. Using the ABC framework (authority, bureaucratic structures, capacity), we trace how changes in one dimension neutralize, redirect, or amplify the effects of changes in another.                                                           Findings                     The analysis identifies five interaction patterns. At ASPR, statutory authority was hollowed by a contested structural reorganization, decreased biopreparedness funding, and congressional inaction. The CDC faced institutional overload as its mission expanded without commensurate resources. At FEMA, authority was rendered performative by capacity erosion. Politicized disaster declarations weaponized authority and degraded intergovernmental trust. Finally, workforce losses cascaded across all three dimensions simultaneously. Congress partially counteracted this retrenchment, but only temporarily. The simultaneous degradation of all three agencies creates systemic vulnerabilities that no single‐agency analysis can capture.                                                           Conclusions                     The United States faces elevated disaster and pandemic risks despite diminished federal response capacity. The compounding erosion of authority, intergovernmental coordination, and capacity across FEMA, ASPR, and CDC requires congressional reauthorization of the Pandemic and All‐Hazards Preparedness Act, stabilization of the public health workforce, and institutional reforms that insulate emergency management from political volatility.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70152",
+        "doi": "10.1111/1468-0009.70152",
+        "url": "https://doi.org/10.1111/1468-0009.70152",
+        "title": "Separating Compensation From Blame: Medical Liability Design, Defensive Practice, and Access to Redress in Ten High‐Income Jurisdictions",
+        "authors": [
+          "OR FRIEDMAN",
+          "MIRI MIZRAHI REUVENI",
+          "DAVID MAIERSHON",
+          "ARNON AFEK"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Tort litigation compensates a small minority of patients injured by negligent care and incurs administrative and legal costs of roughly 54 cents per dollar of compensation, whereas evidence that liability pressure improves quality of care is weak.                                                                                         Administrative compensation programs in the Nordic countries and New Zealand compensate a far larger share of claimants, at lower cost and within months rather than years, but claims volumes rise and defensive practice persists.                                                                                         The generalizable lesson is institutional separation: compensation decided administratively on an avoidability standard, accountability channeled through regulators and complaints bodies, and claims data used for learning.                                                                                                                                                                                        Context                     Medical liability systems are expected to compensate injured patients, hold providers accountable, and deter substandard care. Concern that tort litigation produces defensive practice and denies most injured patients redress has prompted calls for reform, most recently in England, where a parliamentary committee recommended an administrative program and a government review is pending.                                                           Methods                     This analysis examined ten high‐income jurisdictions of three institutional types: tort‐based systems (United States, England), administrative compensation programs (Sweden, Denmark, Norway, New Zealand), and hybrid systems that retain fault‐based liability alongside an administrative or solidarity route (France, Belgium, Germany, Japan). Peer‐reviewed studies, program statistics, statutes, and parliamentary reports were reviewed on four dimensions: compensation criterion and forum, access to compensation, defensive practice, and liability pressure in relation to quality.                                                           Findings                     In tort systems, 1.5% to 3% of patients injured by negligence file claims, administrative and legal costs amount to 54 cents per dollar of compensation, and 78% of claims close without payment. Administrative programs accept roughly half of claims, decide them within months, and generate safety surveillance data. Defensive practice is reported by 76% of physicians globally and 93% of high‐risk US specialists, yet it is also documented in Denmark and New Zealand, and Belgium's 2010 administrative route was followed by a modest increase in reported defensiveness. A review of 37 studies found no consistent association between liability pressure and quality of care.                                                           Conclusions                     The record supports a narrower claim than reform advocates often make. Administrative compensation improves access to redress and lowers administrative and legal costs; it has not been shown to substantially reduce defensive practice, and it does not by itself secure accountability, requiring separate regulatory institutions. Change across the sample has run in one direction, toward adding administrative elements to litigation; specialty‐specific and communication‐and‐resolution programs offer tested entry points where comprehensive reform is not feasible.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70141",
+        "doi": "10.1111/1468-0009.70141",
+        "url": "https://doi.org/10.1111/1468-0009.70141",
+        "title": "How Does the US Food and Drug Administration Assess Causality of Adverse Drug Events? A Documentary Analysis of Agency Guidance and Review Procedures",
+        "authors": [
+          "SARAH TANVEER",
+          "WENDY CAMELO CASTILLO",
+          "LINDA WASTILA",
+          "TAREK A. HAMMAD",
+          "CATHERINE E. COOKE",
+          "JOHN P.A. IOANNIDIS",
+          "PETER DOSHI"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Causality assessment of adverse drug events is a critical component of evaluating the benefit–risk profile of a drug during both the premarketing and postmarketing periods.                                                                                         The US Food and Drug Administration (FDA) performs causality assessments during the premarketing and postmarketing period.                                                                                         However, a comprehensive examination of how FDA approaches causality assessment has not been conducted.                                                                                         This paper reviews regulatory policy documents and provides an analysis of FDA's policies and procedures for causality assessment of adverse drug events.                                                                                                                                                                                        Context                     Relatively little is understood about the process by which regulatory agencies approach the causality assessment of adverse drug events in the premarketing and postmarketing periods.                                                           Methods                     We conducted a document analysis of 26 US Food and Drug Administration (FDA) policy documents published from inception until June 2024 to identify causality assessment factors and frameworks.                                                           Findings                     Our analysis found there is no single document focused on describing causality assessment methodology. However, we found several factors that are important to consider when assessing the causal relationship between an adverse event and a drug, including: a plausible temporal relationship; dechallenge and rechallenge information; clinical, pharmacologic, and/or biological plausibility; alternative etiologies or confounding factors; factors regarding the rate/occurrence and frequency of reporting; factors related to the strength and totality of evidence sources, including nonclinical evidence; consistency of the safety findings among the data sources; and the role of precedents and class effects.                                                           Conclusions                     This study of the FDA's causality assessment policies and procedures reveals that FDA documents do not specify any formal or structured causality assessment methods but rather integrate multiple factors when assessing the relationship between a drug and adverse event. Drug regulators such as the FDA could consider developing methodological standards that can be used to transparently state which factors are important in causality reasoning in the premarketing and postmarketing period. These standards can be integrated into FDA's existing benefit–risk framework and clearly articulated within a formal FDA guidance document. Future research can empirically compare existing structured causality tools against the themes identified in this analysis.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1111/jori.70091",
         "doi": "10.1111/jori.70091",
@@ -26442,6 +26513,145 @@
       }
     ],
     "elderCare": [
+      {
+        "id": "doi:10.1111/jgs.70894",
+        "doi": "10.1111/jgs.70894",
+        "url": "https://doi.org/10.1111/jgs.70894",
+        "title": "Population‐Based Trends in Polypharmacy and Potentially Inappropriate Medications in Older Adults in Quebec, Canada: Analysis of Sex Differences",
+        "authors": [
+          "Béatrice Martin",
+          "Marc Simard",
+          "Véronique Boiteau",
+          "Caroline Sirois"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Medication use is prevalent among older adults, with potentially inappropriate medications (PIMs) being a common concern. However, detailed patterns and sex‐based comparisons in polypharmacy and PIM use remain insufficiently explored. This study aimed to examine sex‐based trends in polypharmacy and PIM dispensing across a 20‐year period in Quebec, Canada.                                                           Methods                     We performed a repeated cross‐sectional population‐based study of community‐dwelling individuals (≥ 65 years) from 2003 to 2023 using the Quebec Integrated Chronic Disease Surveillance System. The total number of medications and PIMs claimed at least once by each individual was calculated yearly. Polypharmacy was defined as the dispensation of at least 5, 10, or 15 medications/year. Results were stratified by sex, and age‐standardized proportions were used to compare the prevalence of dispensed medication.                                                           Results                     From 2003 to 2023, polypharmacy prevalence increased by 7.3 percentage points in older males (from 59.9% to 67.2%) and 1.6 in older females (from 69.6% to 71.2%), illustrating a narrowing in the sex gap. PIM dispensation declined by 3.2 percentage points in older males (from 42.9% to 39.7%) and 10 in older females (from 59.6% to 49.6%). Benzodiazepine claims declined more in females but remained higher than in males, while proton pump inhibitor claims increased similarly in both sexes, with females consistently more exposed.                                                           Conclusion                     While the prevalence of polypharmacy remains higher in older females, a more pronounced increase was observed over time in older males. The implications of sex differences in polypharmacy and PIM use remain unclear. Future studies should explore sex/gender as a critical factor in medication use.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70925",
+        "doi": "10.1111/jgs.70925",
+        "url": "https://doi.org/10.1111/jgs.70925",
+        "title": "Reply to: Comment on “Osteoporosis and Risk of Hearing Loss: Protective Effects of Zoledronic Acid and Denosumab in a Nationwide Cohort”",
+        "authors": [
+          "Chun‐Feng Huang",
+          "Jason C. Hsu",
+          "Shih‐Han Hung",
+          "John J. Carey",
+          "James F. Griffith",
+          "Wing P. Chan"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70924",
+        "doi": "10.1111/jgs.70924",
+        "url": "https://doi.org/10.1111/jgs.70924",
+        "title": "Comment on: Osteoporosis and Risk of Hearing Loss: Protective Effects of Zoledronic Acid and Denosumab in a Nationwide Cohort",
+        "authors": [
+          "Mustafa Levent"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70911",
+        "doi": "10.1111/jgs.70911",
+        "url": "https://doi.org/10.1111/jgs.70911",
+        "title": "Variation in Provision of High‐Intensity Care Among the Largest Hospices",
+        "authors": [
+          "Helen P. Knight",
+          "Lauren J. Hunt",
+          "Siqi Gan",
+          "Krista L. Harrison",
+          "Melissa D. Aldridge",
+          "James A. Tulsky",
+          "Claire K. Ankuda"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70913",
+        "doi": "10.1111/jgs.70913",
+        "url": "https://doi.org/10.1111/jgs.70913",
+        "title": "Trends in Medication Use Among Nursing Home Residents at End of Life",
+        "authors": [
+          "Kezia Owusu Nti",
+          "Nana Ofori Adomako",
+          "G. Caleb Alexander",
+          "Hemalkumar B. Mehta"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Medication burden and potentially inappropriate prescribing are common among nursing home residents near the end of life, but national patterns and changes as death approaches are not well characterized. We characterized medication burden, potentially inappropriate medication (PIM) use, and palliative medication use among U.S. nursing home residents during the final year of life.                                                           Methods                     We conducted a retrospective cohort study using linked Minimum Data Set 3.0 and Medicare claims data from 2015 to 2020. We included individuals aged ≥ 66 years with continuous Medicare Parts A, B, and D enrollment who resided in nursing homes for 12 months before death. We examined medication burden, PIMs using STOPP‐Frail criteria, and palliative medications at 12, 6, 3, and 1 month before death. We used descriptive statistics to characterize medication use patterns across all intervals and conducted a secondary analysis stratified by hospice enrollment.                                                           Results                     Among 140,079 residents (mean age 86.2 years; 70.7% female; 85.3% White), the mean number of active medications declined from 5.6 (SD 3.8) at 12 months to 5.1 (SD 3.8) at 1 month before death. The prevalence of any potentially inappropriate medication declined from 52.6% to 45.4%, including preventive medications with delayed benefit (33.4% to 27.0%), medications with limited benefit near end of life (22.1%–18.6%), and high‐risk medications (15.2%–14.2%). Documented palliative medication use remained similar over time (32.5% at 12 months; 31.8% at 1 month).                                                           Conclusion                     Medication burden and PIM use decreased slightly as death approached but remained prevalent throughout the final year of life. Given prognostic uncertainty in nursing homes and limitations of claims‐based medication capture near death, particularly for hospice enrollees, these findings support systematic medication review and deprescribing approaches that align prescribing with likely time to benefit and goals of care.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70933",
+        "doi": "10.1111/jgs.70933",
+        "url": "https://doi.org/10.1111/jgs.70933",
+        "title": "Changes in Mobility After Serious Health Events Among Community‐Living Older Persons",
+        "authors": [
+          "Thomas M. Gill",
+          "Evelyne A. Gahbauer",
+          "Ling Han"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Maintaining independent mobility is an important goal for older persons. Serious health events have pronounced deleterious effects on other geriatric outcomes. Our objective was to determine how serious health events relate to subsequent changes in mobility.                                                           Methods                     Participants were community‐living persons age 70 years and older (mean age 78.9 years) enrolled in a longitudinal study and prospectively followed monthly for over 26 years. Serious health events, including critical illness, major surgery (non‐elective and elective), and other hospitalization, were ascertained through linkages with Medicare data. For five mobility activities (walk across room, climb flight of stairs, lift and carry 10 pounds, walk quarter mile, and driving), monthly changes from no disability to disability and death were calculated in the setting of each serious health event and in the absence of a serious health event.                                                           Results                     In multivariable analyses that included several prognostic factors, the relative and absolute effects of the serious health events on changes in each mobility activity were pronounced, with adjusted risk ratios as high as 62.8 and absolute risk differences as high as 75.8. Non‐elective major surgery had the largest deleterious effects on changes from no disability to disability. Hospitalization for other reasons had the smallest effects on changes to disability. The magnitude of effect on these specific changes in disability was intermediate for critical illness and elective major surgery. Critical illness was most strongly associated with death after no disability. The magnitude of effect was comparable for the three other serious health events for death after no disability.                                                           Conclusions                     Changes in mobility are driven primarily by the occurrence of serious health events, and the magnitude of effect on these changes differs according to the specific type of event.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1111/jgs.70930",
         "doi": "10.1111/jgs.70930",
@@ -64042,6 +64252,237 @@
           "healthReform"
         ],
         "firstSeen": "2026-11-25",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.19241",
+        "doi": "10.1001/jama.2026.19241",
+        "url": "https://doi.org/10.1001/jama.2026.19241",
+        "title": "Incorrect Information on Secondary Outcomes",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26949",
+        "doi": "10.1001/jama.2026.26949",
+        "url": "https://doi.org/10.1001/jama.2026.26949",
+        "title": "Dying of Neglect",
+        "authors": [
+          "Christina Mangurian"
+        ],
+        "abstract": "In this narrative essay, a physician reflects on her own experiences advocating for her father to highlight the dangers older adults can experience when they enter acute and postacute care settings and to make commonsense recommendations for remedying the problem.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26786",
+        "doi": "10.1001/jama.2026.26786",
+        "url": "https://doi.org/10.1001/jama.2026.26786",
+        "title": "Permissive Blood Pressure Targets and Norms in Pediatric Critical Care",
+        "authors": [
+          "Ari R. Joffe",
+          "Allan R. deCaen"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.19239",
+        "doi": "10.1001/jama.2026.19239",
+        "url": "https://doi.org/10.1001/jama.2026.19239",
+        "title": "Incorrect Author Middle Initial",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26789",
+        "doi": "10.1001/jama.2026.26789",
+        "url": "https://doi.org/10.1001/jama.2026.26789",
+        "title": "Permissive Blood Pressure Targets and Norms in Pediatric Critical Care—Reply",
+        "authors": [
+          "David P. Inwald",
+          "Samiran Ray",
+          "Paul R. Mouncey"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.26934",
+        "doi": "10.1001/jama.2026.26934",
+        "url": "https://doi.org/10.1001/jama.2026.26934",
+        "title": "Incidence of Venous Thromboembolism After Admission to Postacute Skilled Nursing Facility",
+        "authors": [
+          "Sandra Shi",
+          "Eunji G. Kim",
+          "Elizabeth Chung",
+          "Chan Mi Park",
+          "Sarah D. Berry",
+          "Dae Hyun Kim"
+        ],
+        "abstract": "This study used a Medicare fee-for-service sample to characterize the incidence of venous thromboembolism among older adults admitted to skilled nursing facilities for postacute care.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.25362",
+        "doi": "10.1001/jama.2026.25362",
+        "url": "https://doi.org/10.1001/jama.2026.25362",
+        "title": "A 22-Year-Old With Chronic Cough and Pulmonary Cavitation",
+        "authors": [
+          "Tai Wei Guo",
+          "Alexander Matelski",
+          "Andrew R. Motzer"
+        ],
+        "abstract": "A 22-year-old nonsmoking patient from Arizona had worsening cough, dyspnea on exertion, fever, and intermittent hemoptysis; chest imaging showed pulmonary cavitation, and results of testing for serum aspergillus galactomannan, acid-fast bacilli, and                     Mycobacterium tuberculosis                     were negative. What is the diagnosis and what would you do next?",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70149",
+        "doi": "10.1111/1468-0009.70149",
+        "url": "https://doi.org/10.1111/1468-0009.70149",
+        "title": "Dismantling Preparedness: The Second Trump Administration and the Erosion of US Public Health Emergency and Disaster Response Systems",
+        "authors": [
+          "KATARZYNA A. KLASA",
+          "BENJAMIN D. TRUMP",
+          "SCOTT L. GREER"
+        ],
+        "abstract": "Policy Points                                                                                                                                         The second Trump administration has simultaneously eroded authority, bureaucratic structures, and operational capacity across the three federal agencies most critical to health emergency response (Federal Emergency Management Agency, Administration for Strategic Preparedness and Response, and Centers for Disease Control and Prevention), compounding structural vulnerabilities exposed by COVID‐19.                                                                                         Maintaining organizational independence and structural stability is essential for federal agencies responsible for crisis response, as the institutional limbo created by prolonged or contested reorganizations can hollow out statutory mandates and paralyze their operational readiness.                                                                                         Congressional appropriations have partially counteracted executive retrenchment, but much of this support goes to strengthening biosecurity instead of public health capacity.                                                                                         Local health and emergency management departments are facing an intergovernmental dependence crisis due to unpredictable disaster and public health funding and the politicization of the declaration process. This hinders long‐term planning and leaves underresourced communities most vulnerable to disaster and public health emergency risks.                                                                                                                                                                                        Context                     The COVID‐19 pandemic exposed foundational weaknesses in US public health and disaster response. Rather than addressing these structural deficiencies, executive actions during the second Trump presidency have systematically dismantled postpandemic reforms while further eroding federal capacity across three agencies critical to crisis response: Federal Emergency Management Agency (FEMA), Administration for Strategic Preparedness and Response (ASPR), and Centers for Disease Control and Prevention (CDC). No prior studies examine these agencies jointly or trace how changes in authority, organizational design, and capacity interact to degrade the overall system.                                                           Methods                     We conducted a policy analysis of federal actions affecting FEMA, ASPR, and CDC between January 2025 and April 2026 using primary government sources triangulated with Congressional Research Service and Government Accountability Office reports, peer‐reviewed research, and gray literature. Each action was coded for implementation status. Using the ABC framework (authority, bureaucratic structures, capacity), we trace how changes in one dimension neutralize, redirect, or amplify the effects of changes in another.                                                           Findings                     The analysis identifies five interaction patterns. At ASPR, statutory authority was hollowed by a contested structural reorganization, decreased biopreparedness funding, and congressional inaction. The CDC faced institutional overload as its mission expanded without commensurate resources. At FEMA, authority was rendered performative by capacity erosion. Politicized disaster declarations weaponized authority and degraded intergovernmental trust. Finally, workforce losses cascaded across all three dimensions simultaneously. Congress partially counteracted this retrenchment, but only temporarily. The simultaneous degradation of all three agencies creates systemic vulnerabilities that no single‐agency analysis can capture.                                                           Conclusions                     The United States faces elevated disaster and pandemic risks despite diminished federal response capacity. The compounding erosion of authority, intergovernmental coordination, and capacity across FEMA, ASPR, and CDC requires congressional reauthorization of the Pandemic and All‐Hazards Preparedness Act, stabilization of the public health workforce, and institutional reforms that insulate emergency management from political volatility.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70152",
+        "doi": "10.1111/1468-0009.70152",
+        "url": "https://doi.org/10.1111/1468-0009.70152",
+        "title": "Separating Compensation From Blame: Medical Liability Design, Defensive Practice, and Access to Redress in Ten High‐Income Jurisdictions",
+        "authors": [
+          "OR FRIEDMAN",
+          "MIRI MIZRAHI REUVENI",
+          "DAVID MAIERSHON",
+          "ARNON AFEK"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Tort litigation compensates a small minority of patients injured by negligent care and incurs administrative and legal costs of roughly 54 cents per dollar of compensation, whereas evidence that liability pressure improves quality of care is weak.                                                                                         Administrative compensation programs in the Nordic countries and New Zealand compensate a far larger share of claimants, at lower cost and within months rather than years, but claims volumes rise and defensive practice persists.                                                                                         The generalizable lesson is institutional separation: compensation decided administratively on an avoidability standard, accountability channeled through regulators and complaints bodies, and claims data used for learning.                                                                                                                                                                                        Context                     Medical liability systems are expected to compensate injured patients, hold providers accountable, and deter substandard care. Concern that tort litigation produces defensive practice and denies most injured patients redress has prompted calls for reform, most recently in England, where a parliamentary committee recommended an administrative program and a government review is pending.                                                           Methods                     This analysis examined ten high‐income jurisdictions of three institutional types: tort‐based systems (United States, England), administrative compensation programs (Sweden, Denmark, Norway, New Zealand), and hybrid systems that retain fault‐based liability alongside an administrative or solidarity route (France, Belgium, Germany, Japan). Peer‐reviewed studies, program statistics, statutes, and parliamentary reports were reviewed on four dimensions: compensation criterion and forum, access to compensation, defensive practice, and liability pressure in relation to quality.                                                           Findings                     In tort systems, 1.5% to 3% of patients injured by negligence file claims, administrative and legal costs amount to 54 cents per dollar of compensation, and 78% of claims close without payment. Administrative programs accept roughly half of claims, decide them within months, and generate safety surveillance data. Defensive practice is reported by 76% of physicians globally and 93% of high‐risk US specialists, yet it is also documented in Denmark and New Zealand, and Belgium's 2010 administrative route was followed by a modest increase in reported defensiveness. A review of 37 studies found no consistent association between liability pressure and quality of care.                                                           Conclusions                     The record supports a narrower claim than reform advocates often make. Administrative compensation improves access to redress and lowers administrative and legal costs; it has not been shown to substantially reduce defensive practice, and it does not by itself secure accountability, requiring separate regulatory institutions. Change across the sample has run in one direction, toward adding administrative elements to litigation; specialty‐specific and communication‐and‐resolution programs offer tested entry points where comprehensive reform is not feasible.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70141",
+        "doi": "10.1111/1468-0009.70141",
+        "url": "https://doi.org/10.1111/1468-0009.70141",
+        "title": "How Does the US Food and Drug Administration Assess Causality of Adverse Drug Events? A Documentary Analysis of Agency Guidance and Review Procedures",
+        "authors": [
+          "SARAH TANVEER",
+          "WENDY CAMELO CASTILLO",
+          "LINDA WASTILA",
+          "TAREK A. HAMMAD",
+          "CATHERINE E. COOKE",
+          "JOHN P.A. IOANNIDIS",
+          "PETER DOSHI"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Causality assessment of adverse drug events is a critical component of evaluating the benefit–risk profile of a drug during both the premarketing and postmarketing periods.                                                                                         The US Food and Drug Administration (FDA) performs causality assessments during the premarketing and postmarketing period.                                                                                         However, a comprehensive examination of how FDA approaches causality assessment has not been conducted.                                                                                         This paper reviews regulatory policy documents and provides an analysis of FDA's policies and procedures for causality assessment of adverse drug events.                                                                                                                                                                                        Context                     Relatively little is understood about the process by which regulatory agencies approach the causality assessment of adverse drug events in the premarketing and postmarketing periods.                                                           Methods                     We conducted a document analysis of 26 US Food and Drug Administration (FDA) policy documents published from inception until June 2024 to identify causality assessment factors and frameworks.                                                           Findings                     Our analysis found there is no single document focused on describing causality assessment methodology. However, we found several factors that are important to consider when assessing the causal relationship between an adverse event and a drug, including: a plausible temporal relationship; dechallenge and rechallenge information; clinical, pharmacologic, and/or biological plausibility; alternative etiologies or confounding factors; factors regarding the rate/occurrence and frequency of reporting; factors related to the strength and totality of evidence sources, including nonclinical evidence; consistency of the safety findings among the data sources; and the role of precedents and class effects.                                                           Conclusions                     This study of the FDA's causality assessment policies and procedures reveals that FDA documents do not specify any formal or structured causality assessment methods but rather integrate multiple factors when assessing the relationship between a drug and adverse event. Drug regulators such as the FDA could consider developing methodological standards that can be used to transparently state which factors are important in causality reasoning in the premarketing and postmarketing period. These standards can be integrated into FDA's existing benefit–risk framework and clearly articulated within a formal FDA guidance document. Future research can empirically compare existing structured causality tools against the themes identified in this analysis.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1097/ede.0000000000002079",
+        "doi": "10.1097/ede.0000000000002079",
+        "url": "https://doi.org/10.1097/ede.0000000000002079",
+        "title": "Considerations in choosing methods for cross-ancestry Mendelian randomization",
+        "authors": [
+          "Fangyu Liu",
+          "Joy Shi"
+        ],
+        "abstract": "",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-30",
         "fetched_from": "crossref"
       },
       {
@@ -121332,6 +121773,329 @@
           "healthReform"
         ],
         "firstSeen": "2026-11-25",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70894",
+        "doi": "10.1111/jgs.70894",
+        "url": "https://doi.org/10.1111/jgs.70894",
+        "title": "Population‐Based Trends in Polypharmacy and Potentially Inappropriate Medications in Older Adults in Quebec, Canada: Analysis of Sex Differences",
+        "authors": [
+          "Béatrice Martin",
+          "Marc Simard",
+          "Véronique Boiteau",
+          "Caroline Sirois"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Medication use is prevalent among older adults, with potentially inappropriate medications (PIMs) being a common concern. However, detailed patterns and sex‐based comparisons in polypharmacy and PIM use remain insufficiently explored. This study aimed to examine sex‐based trends in polypharmacy and PIM dispensing across a 20‐year period in Quebec, Canada.                                                           Methods                     We performed a repeated cross‐sectional population‐based study of community‐dwelling individuals (≥ 65 years) from 2003 to 2023 using the Quebec Integrated Chronic Disease Surveillance System. The total number of medications and PIMs claimed at least once by each individual was calculated yearly. Polypharmacy was defined as the dispensation of at least 5, 10, or 15 medications/year. Results were stratified by sex, and age‐standardized proportions were used to compare the prevalence of dispensed medication.                                                           Results                     From 2003 to 2023, polypharmacy prevalence increased by 7.3 percentage points in older males (from 59.9% to 67.2%) and 1.6 in older females (from 69.6% to 71.2%), illustrating a narrowing in the sex gap. PIM dispensation declined by 3.2 percentage points in older males (from 42.9% to 39.7%) and 10 in older females (from 59.6% to 49.6%). Benzodiazepine claims declined more in females but remained higher than in males, while proton pump inhibitor claims increased similarly in both sexes, with females consistently more exposed.                                                           Conclusion                     While the prevalence of polypharmacy remains higher in older females, a more pronounced increase was observed over time in older males. The implications of sex differences in polypharmacy and PIM use remain unclear. Future studies should explore sex/gender as a critical factor in medication use.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70925",
+        "doi": "10.1111/jgs.70925",
+        "url": "https://doi.org/10.1111/jgs.70925",
+        "title": "Reply to: Comment on “Osteoporosis and Risk of Hearing Loss: Protective Effects of Zoledronic Acid and Denosumab in a Nationwide Cohort”",
+        "authors": [
+          "Chun‐Feng Huang",
+          "Jason C. Hsu",
+          "Shih‐Han Hung",
+          "John J. Carey",
+          "James F. Griffith",
+          "Wing P. Chan"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70924",
+        "doi": "10.1111/jgs.70924",
+        "url": "https://doi.org/10.1111/jgs.70924",
+        "title": "Comment on: Osteoporosis and Risk of Hearing Loss: Protective Effects of Zoledronic Acid and Denosumab in a Nationwide Cohort",
+        "authors": [
+          "Mustafa Levent"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70911",
+        "doi": "10.1111/jgs.70911",
+        "url": "https://doi.org/10.1111/jgs.70911",
+        "title": "Variation in Provision of High‐Intensity Care Among the Largest Hospices",
+        "authors": [
+          "Helen P. Knight",
+          "Lauren J. Hunt",
+          "Siqi Gan",
+          "Krista L. Harrison",
+          "Melissa D. Aldridge",
+          "James A. Tulsky",
+          "Claire K. Ankuda"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70913",
+        "doi": "10.1111/jgs.70913",
+        "url": "https://doi.org/10.1111/jgs.70913",
+        "title": "Trends in Medication Use Among Nursing Home Residents at End of Life",
+        "authors": [
+          "Kezia Owusu Nti",
+          "Nana Ofori Adomako",
+          "G. Caleb Alexander",
+          "Hemalkumar B. Mehta"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Medication burden and potentially inappropriate prescribing are common among nursing home residents near the end of life, but national patterns and changes as death approaches are not well characterized. We characterized medication burden, potentially inappropriate medication (PIM) use, and palliative medication use among U.S. nursing home residents during the final year of life.                                                           Methods                     We conducted a retrospective cohort study using linked Minimum Data Set 3.0 and Medicare claims data from 2015 to 2020. We included individuals aged ≥ 66 years with continuous Medicare Parts A, B, and D enrollment who resided in nursing homes for 12 months before death. We examined medication burden, PIMs using STOPP‐Frail criteria, and palliative medications at 12, 6, 3, and 1 month before death. We used descriptive statistics to characterize medication use patterns across all intervals and conducted a secondary analysis stratified by hospice enrollment.                                                           Results                     Among 140,079 residents (mean age 86.2 years; 70.7% female; 85.3% White), the mean number of active medications declined from 5.6 (SD 3.8) at 12 months to 5.1 (SD 3.8) at 1 month before death. The prevalence of any potentially inappropriate medication declined from 52.6% to 45.4%, including preventive medications with delayed benefit (33.4% to 27.0%), medications with limited benefit near end of life (22.1%–18.6%), and high‐risk medications (15.2%–14.2%). Documented palliative medication use remained similar over time (32.5% at 12 months; 31.8% at 1 month).                                                           Conclusion                     Medication burden and PIM use decreased slightly as death approached but remained prevalent throughout the final year of life. Given prognostic uncertainty in nursing homes and limitations of claims‐based medication capture near death, particularly for hospice enrollees, these findings support systematic medication review and deprescribing approaches that align prescribing with likely time to benefit and goals of care.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70933",
+        "doi": "10.1111/jgs.70933",
+        "url": "https://doi.org/10.1111/jgs.70933",
+        "title": "Changes in Mobility After Serious Health Events Among Community‐Living Older Persons",
+        "authors": [
+          "Thomas M. Gill",
+          "Evelyne A. Gahbauer",
+          "Ling Han"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Maintaining independent mobility is an important goal for older persons. Serious health events have pronounced deleterious effects on other geriatric outcomes. Our objective was to determine how serious health events relate to subsequent changes in mobility.                                                           Methods                     Participants were community‐living persons age 70 years and older (mean age 78.9 years) enrolled in a longitudinal study and prospectively followed monthly for over 26 years. Serious health events, including critical illness, major surgery (non‐elective and elective), and other hospitalization, were ascertained through linkages with Medicare data. For five mobility activities (walk across room, climb flight of stairs, lift and carry 10 pounds, walk quarter mile, and driving), monthly changes from no disability to disability and death were calculated in the setting of each serious health event and in the absence of a serious health event.                                                           Results                     In multivariable analyses that included several prognostic factors, the relative and absolute effects of the serious health events on changes in each mobility activity were pronounced, with adjusted risk ratios as high as 62.8 and absolute risk differences as high as 75.8. Non‐elective major surgery had the largest deleterious effects on changes from no disability to disability. Hospitalization for other reasons had the smallest effects on changes to disability. The magnitude of effect on these specific changes in disability was intermediate for critical illness and elective major surgery. Critical illness was most strongly associated with death after no disability. The magnitude of effect was comparable for the three other serious health events for death after no disability.                                                           Conclusions                     Changes in mobility are driven primarily by the occurrence of serious health events, and the magnitude of effect on these changes differs according to the specific type of event.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1097/ede.0000000000002079",
+        "doi": "10.1097/ede.0000000000002079",
+        "url": "https://doi.org/10.1097/ede.0000000000002079",
+        "title": "Considerations in choosing methods for cross-ancestry Mendelian randomization",
+        "authors": [
+          "Fangyu Liu",
+          "Joy Shi"
+        ],
+        "abstract": "",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261518050",
+        "doi": "10.1177/13872877261518050",
+        "url": "https://doi.org/10.1177/13872877261518050",
+        "title": "Isoflavonoids: protective compounds against Alzheimer's disease in estrogen-deficient women",
+        "authors": [
+          "Edwin D. Lephart",
+          "Shawn D. Gale",
+          "Dawson W. Hedges"
+        ],
+        "abstract": "Phytoestrogens are derived from plants with polyphenolic structures that have weak estrogen-like activity through binding to estrogen receptors, particularly estrogen receptor beta, which is highly expressed in the brain. Their potential protective and beneficial role in Alzheimer's disease (AD) is of particular interest in postmenopausal women, who experience a substantial decline in endogenous estrogen levels. Estrogen deficiency has been linked to several processes implicated in AD pathogenesis, including increased amyloid-β accumulation, tau hyperphosphorylation, oxidative stress, neuroinflammation, mitochondrial dysfunction, and impaired synaptic plasticity. Phytoestrogens like the isoflavones daidzein, equol, and genistein may partially restore diminished estrogenic signaling while potentially avoiding some of the adverse effects associated with conventional hormone replacement therapy. Experimental evidence indicates that these compounds possess antioxidant and anti-inflammatory properties, support neuronal survival, enhance mitochondrial function, and promote neurogenesis and synaptic connectivity. In addition, phytoestrogens may influence amyloid-β protein precursor processing and inhibit amyloid-β aggregation, potentially mitigating the progression of neurodegenerative changes associated with AD.                     In vitro                     , animal models, and preclinical evidence indicate that diets rich in phytoestrogens or via nutraceutical supplementation may support cognitive function, although clinical findings are lacking with mixed results that could depend on timing of intervention, individual metabolism, and menopausal status, which are reviewed herein. Also, presented, in brief, are the global aspects of aging by country to better understand and address the diverse needs of aging populations and especially that of women. Overall, phytoestrogens represent a promising adjunctive strategy for reducing AD risk and progression in estrogen-deficient women.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261517259",
+        "doi": "10.1177/13872877261517259",
+        "url": "https://doi.org/10.1177/13872877261517259",
+        "title": "Increasing resting cardiac output in older adults produces sustained cognitive improvement",
+        "authors": [
+          "Kenneth J. McLeod",
+          "Kyle R. Washington",
+          "Tamara Alibrahim",
+          "Mei-Hsiu Chen"
+        ],
+        "abstract": "Background                     Age-related cognitive decline precedes the development of cognitive impairment and progression to Alzheimer's disease and other dementias. Cognitive decline also parallels the age-related decline in cardiac output. We propose that insufficient cerebral perfusion is a common factor linking cognitive decline, cognitive impairment, and dementia. Increasing resting cardiac output may sufficiently enhance cerebral perfusion to slow or reverse this progression.                                                           Objective                     Evaluate the feasibility of achieving a sustained increase in resting cardiac output, through plantar nerve modulation, sufficient to significantly improve cognitive performance in older adults.                                                           Methods                     A longitudinal, study involving 24 men and women aged 65–91 years, with cognitive performance levels below the 65-year-old average, was undertaken. Cognition was evaluated using a computer assisted assessment, and cardiac index was assessed by bio-reactance. Assessments were repeated monthly for six months and analyzed using linear mixed-effects modelling.                                                           Results                                            Plantar nerve modulation (average of 3.0 h/day) increased cardiac index 0.017 (L/min)/m                       2                       ) (95% confidence interval [0.011, 0.023]) per month, per hour of daily intervention, or an average of 0.3 L/min/m                       2                       over six months Cognitive performance improved proportionally to the increase in cardiac index, with a median improvement of 18 points.                                                                                Conclusions                     Increasing cardiac output, through enhancement of venous return, for six months, resulted in significant improvement in cognitive performance. Cognitive improvements were independent of participant age or initial level of cognitive performance. These results support the feasibility of undertaking a randomized, placebo controlled, clinical trial to determine the effectiveness of cardiac output enhancement as an intervention for early cognitive impairment.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261517290",
+        "doi": "10.1177/13872877261517290",
+        "url": "https://doi.org/10.1177/13872877261517290",
+        "title": "Multidimensional cognitive reserve and cognitive performance in dementia with Lewy bodies: An FDG-PET study",
+        "authors": [
+          "Nicola Girtler",
+          "Pilar Ferraro",
+          "Paolo Alessandro Alì",
+          "Luigi Lorenzini",
+          "Francesca Riccardi",
+          "Federico Massa",
+          "Beatrice Orso",
+          "Pietro Mattioli",
+          "Stefano Caneva",
+          "Mattia Losa",
+          "Silvia Morbelli",
+          "Stefano Raffa",
+          "Luca Sofia",
+          "Martina Pulze",
+          "Gianmario Sambuceti",
+          "Luca Roccatagliata",
+          "Noemi Epis",
+          "Francesca Calcaterra",
+          "Elena Sentieri",
+          "Virginia Pelagotti",
+          "Wendy Kreshpa",
+          "Francesca De Cesari",
+          "Giulia Tomassini",
+          "Giulia Bozzo",
+          "Antonio Uccelli",
+          "Piero Cai",
+          "Dario Arnaldi",
+          "Andrea Brugnolo",
+          "Matteo Pardini"
+        ],
+        "abstract": "Background                     Cognitive reserve has been studied mainly in Alzheimer's disease, where lifetime reserve-related experiences are linked to cognitive performance despite disease burden. Whether a multidimensional reserve framework also accounts for cognitive variability in dementia with Lewy bodies (DLB) is unclear.                                                           Objective                     To test whether the Cognitive Reserve Index questionnaire (CRIq) total score was associated with global cognition beyond age and disease-related cerebral metabolism, and to examine CRIq component associations with cognitive domains.                                                           Methods                     Twenty-eight patients with probable DLB underwent neuropsychological assessment, CRIq administration, and [18F]FDG-PET. A DLB-region metabolic index summarized normalized [18F]FDG uptake, and global cognition was derived from nine tests. The primary model included CRIq total, age, and metabolism, with permutation testing. Secondary analyses examined education, working activity, and leisure time across five cognitive domains, with false-discovery-rate (FDR) correction.                                                           Results                     Higher CRIq total was associated with better global cognition (standardized β = 0.621, 95% HC3 CI 0.297–0.945; permutation p &lt; 0.001), independently of age and metabolism. The three components jointly explained 39.4% of residual variance (p = 0.010; q = 0.061). In separate models, leisure time was associated with global cognition, attention/executive performance, and verbal fluency, and working activity with span/working memory (all q &lt; 0.05 across 18 tests). No component retained significance when the three were entered together, and no CRIq-by-metabolism interaction was detected.                                                           Conclusions                     A multidimensional CRIq proxy of lifetime reserve-related experiences was associated with global cognitive performance in DLB beyond age and metabolism, whereas component-level associations were not confirmed as independent effects. The small cross-sectional sample precludes causal or component-specific conclusions; independent replication is required.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261517356",
+        "doi": "10.1177/13872877261517356",
+        "url": "https://doi.org/10.1177/13872877261517356",
+        "title": "Longitudinal semantic fluency decline and lexical simplification in preclinical Alzheimer's disease: Associations with dementia conversion and biomarkers",
+        "authors": [
+          "Wenli Xie",
+          "Kimberly D. Mueller",
+          "Isabel Elaine Allen",
+          "Christopher Seaman",
+          "Joseph L. Austerweil",
+          "Jeffrey C. Zemla",
+          "Jet M.J. Vonk"
+        ],
+        "abstract": "Background                     Cognitive change in preclinical Alzheimer's disease (AD) is subtle and often undetected at a single time point. Semantic fluency assesses semantic memory, an early-vulnerable domain in AD, and item-level metrics may capture change beyond total output.                                                           Objective                     To determine whether pre-dementia change is better indexed by declining word production or by item-level lexical simplification, and whether these trajectories align with AD biomarker status.                                                           Methods                                            Seventy-four older adults without dementia at baseline completed semantic fluency assessments over up to six years; 36 later converted to dementia. In a subset (n = 35), baseline cerebrospinal-fluid biomarkers (Aβ                       42/40                       , pTau181, NfL) were related to baseline performance and slopes. Item-level metrics were mean lexical frequency and age of acquisition (AoA); sensitivity analyses used each participant's 10 lowest-frequency and 10 latest-acquired words.                                                                                Results                                            Total words declined in both groups; in primary analyses, change in total words, lexical frequency, and AoA did not differ significantly between converters and non-converters, including after adjustment for baseline cognition. In sensitivity analyses using the 10 most lexically difficult words, converters showed a steeper decline in AoA (slope difference = −0.162/year; p &lt; 0.001). Item-level metrics, but not total words, showed cross-sectional relationships with NfL (lexical frequency OR = 0.29, p = 0.029; AoA OR = 0.40, p = 0.042; total words OR = 0.51, p = 0.113). Baseline Aβ                       42/40                       (b = −0.275, p = 0.009), pTau181 (b = −0.315, p = 0.001), and NfL (b = −0.370, p &lt; 0.001) positivity predicted steeper longitudinal decline in total words.                                                                                Conclusions                     Preclinical AD is characterized by declining semantic fluency productivity, accompanied by a gradual shift toward lexically simpler output. Changes in the lexical properties of produced words appeared largely coupled with declining productivity. Longitudinal assessment may capture subtle changes not apparent from performance at a single time point, supporting repeated, low-burden fluency assessment as a complement to biological markers for monitoring pre-dementia change.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261518705",
+        "doi": "10.1177/13872877261518705",
+        "url": "https://doi.org/10.1177/13872877261518705",
+        "title": "Body mass index and cognitive aging: sarcopenia and biological aging as opposing mediators",
+        "authors": [
+          "Jianzhun Chen",
+          "Ruihan Wang",
+          "Hanlin Cai",
+          "Feng Yang",
+          "Qian Liao",
+          "Qin Chen"
+        ],
+        "abstract": "Background                     The relationship between body mass index (BMI) and cognitive decline in older adults is controversial, and the mediating roles of sarcopenia and biological aging remain unclear.                                                           Objective                     We examined whether BMI exerts opposing effects through sarcopenia reduction and accelerated biological aging.                                                           Methods                     Using China Health and Retirement Longitudinal Study (CHARLS) data (2011–2018), group-based trajectory modeling identified high-stable and low-declining cognitive trajectories. Logistic regression and mediation analysis assessed BMI, sarcopenia, and biological aging associations. Mendelian randomization (MR) validated causal effects on Alzheimer's disease (AD); eQTL MR and colocalization identified mediator genes, followed by GO/KEGG enrichment.                                                           Results                     Sarcopenia (OR 1.66, 95% CI 1.37–2.03) and biological aging (OR 1.02, 95% CI 1.01–1.03) increased cognitive decline risk, while higher BMI was protective (OR 0.94, 95% CI 0.92–0.96), but only without sarcopenia. Mediation showed BMI reduced risk by lowering sarcopenia (43.5%) but increased risk via accelerated biological aging (4.2%). MR confirmed protective effects of BMI (OR 0.914, p = 0.049), appendicular lean mass (OR 0.887, p = 0.001), and grip strength (OR 0.709, p = 0.013) on AD; Hannum epigenetic age acceleration increased AD risk (OR 1.057, p = 0.019). Enrichment analyses implicated MHC class II antigen presentation, immune dysregulation, neuroendocrine dysfunction, synaptic plasticity, lipid metabolism, endoplasmic reticulum stress, and ubiquitin-proteasome pathways.                                                           Conclusions                     The obesity paradox in cognitive aging arises from opposing mediating mechanisms; sarcopenia status determines whether higher BMI is beneficial or harmful.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1177/13872877261519837",
+        "doi": "10.1177/13872877261519837",
+        "url": "https://doi.org/10.1177/13872877261519837",
+        "title": "Normative scores for Montreal Cognitive Assessment and Mini-Mental State Examination in the HUNT study: A comparison of linear regression and GAMLSS",
+        "authors": [
+          "Jūratė Šaltytė Benth",
+          "Maria Lie Selle",
+          "Owen Matthew Truscott Thomas",
+          "Bjørn-Eivind Kirsebom",
+          "Geir Selbæk",
+          "Knut Engedal"
+        ],
+        "abstract": "Background                     Norms of cognitive tests are commonly derived using linear regression (LR), which assumes homoscedasticity and normally distributed residuals. Generalized additive models for location, scale, and shape (GAMLSS) offer greater flexibility by explicitly modelling variance, skewness, and kurtosis.                                                           Objective                     To compare LR and GAMLSS for deriving normative values for the Montreal Cognitive Assessment (MoCA) and Mini-Mental State Examination (MMSE).                                                           Methods                     LR and GAMLSS were applied to empirical MoCA and MMSE data and evaluated using likelihood-based criteria, residual diagnostics, and predictive accuracy. A simulation study assessed model performance under controlled combinations of heteroscedasticity, skewness, kurtosis, and sample size.                                                           Results                     For MoCA, LR- and GAMLSS-based norms were highly concordant, with only minor differences. For MMSE, systematic discrepancies emerged, particularly at clinically relevant cut-offs (−1.5SD and −2SD), among older adults and individuals with lower education, where GAMLSS-based norms were up to three points lower. Simulations supported the empirical findings: LR and GAMLSS performed similarly under simple distributional settings, whereas increasing distributional complexity favored flexible GAMLSS. Larger sample sizes improved performance for MoCA, while for MMSE the impact was more heterogeneous and depended on distributional complexity. Updated normative MMSE data were implemented as an online tool.                                                           Conclusions                     LR yields clinically adequate norms for approximately normally distributed tests such as MoCA. For MMSE, characterized by skewness and ceiling effects, flexible GAMLSS provides more appropriate norms. The identified differences may shift individuals across impairment thresholds relevant to Alzheimer's disease and related dementias, especially among older adults and those with lower education.",
+        "source": "Journal of Alzheimer’s Disease",
+        "issn": "1387-2877",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-30",
         "fetched_from": "crossref"
       },
       {
@@ -222208,10 +222972,10 @@
     ]
   },
   "totals": {
-    "socialSecurity": 1670,
-    "elderCare": 1492,
-    "healthReform": 2158,
-    "agingHealth": 3231,
+    "socialSecurity": 1673,
+    "elderCare": 1498,
+    "healthReform": 2169,
+    "agingHealth": 3244,
     "socialWork": 756
   },
   "feeds_ok": 41
