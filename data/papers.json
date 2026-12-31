@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "fetched": "2026-12-30T08:12:55+00:00",
+  "date": "2026-12-31",
+  "fetched": "2026-12-31T08:13:46+00:00",
   "domains": {
     "socialSecurity": [
       {
@@ -26513,6 +26513,124 @@
       }
     ],
     "elderCare": [
+      {
+        "id": "doi:10.1093/gerona/glag295",
+        "doi": "10.1093/gerona/glag295",
+        "url": "https://doi.org/10.1093/gerona/glag295",
+        "title": "The Cultural Meaning of Cognitive Decline: Internal Causal Attributions and Dementia-Prevention Lifestyle Factors among Indigenous and Non-Indigenous Older Adults",
+        "authors": [
+          "José M Aravena",
+          "Moisés H Sandoval",
+          "Karen Wang",
+          "Cecilia Albala",
+          "Becca R Levy"
+        ],
+        "abstract": "Abstract                                        Background                     Adopting dementia-prevention lifestyle factors is important for healthy cognitive aging, yet the role of causal beliefs about cognitive decline in these behaviors remains poorly understood. Memory loss and Alzheimer's disease may carry different meanings across sociocultural populations, potentially influencing engagement in dementia-prevention practices. We examined associations between internal causal attributions regarding memory loss and Alzheimer's disease and dementia-prevention lifestyle factors among Indigenous and non-Indigenous older adults.                                                           Methods                     We conducted a sequential mixed-methods study among Indigenous (Mapuche; n = 167) and non-Indigenous (n = 248) adults aged ≥60 years in Chile. Causal attributions regarding memory loss and Alzheimer's disease were assessed and quantified according to the predominance of internal versus external explanations. Dementia-prevention lifestyle factors were measured using a composite brain-healthy lifestyle index comprising physical activity, smoking, alcohol intake, and cardiometabolic health. Fully adjusted multivariable linear regression models examined associations.                                                           Results                     Greater internal causal attribution regarding memory loss and Alzheimer's disease was associated with healthier dementia-prevention lifestyle profiles in the overall sample (n = 415; memory loss B: 0.023, SE: 0.010, p: 0.028; AD B: 0.039, SE: 0.012, p: 0.002). Among Mapuche participants, this association was observed for causal attribution regarding memory loss (B: 0.037, SE: 0.018, p: 0.041), whereas among non-Indigenous participants, it was observed for causal attribution regarding Alzheimer's disease (B: 0.044, SE: 0.015, p: 0.004).                                                           Conclusions                     Greater internal causal attribution regarding cognitive decline was associated with healthier dementia-prevention lifestyle profiles. These findings highlight the relevance of culturally meaningful understandings of cognitive decline and their potential implications for culturally responsive dementia-prevention strategies.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70835",
+        "doi": "10.1111/jgs.70835",
+        "url": "https://doi.org/10.1111/jgs.70835",
+        "title": "Engaging an Advisory Council of Adults With Cognitive Impairment to Adapt a Pain Self‐Management Intervention",
+        "authors": [
+          "Charity M. Hoffman",
+          "Hannah C. Ratliff",
+          "Elizabeth Brines",
+          "Baylee Rogers",
+          "Molly Turnwald",
+          "Rebecca Lindsay",
+          "Donovan T. Maust",
+          "Mary R. Janevic"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Cognitive impairment (CI) impacts a large and growing segment of U.S. adults. While there is an enormous body of dementia‐focused research, persons with lived experience of CI are rarely engaged in the process of developing the studies or interventions intended to benefit them.                                                           Methods                     We convened an advisory council of seven individuals living with CI to provide input on adapting a chronic pain self‐management program to be cognitively inclusive. We analyzed minutes of the Advisory Council sessions to identify recommendations for program adaptations. During the first Advisory Council meetings, we sought input on how best to run inclusive council meetings for those with CI. After 1 year of meeting, we conducted brief interviews with members to gather feedback on their experiences. We used a modified rapid qualitative analysis method to analyze interview data.                                                           Results                     Council members provided valuable guidance on how to adapt the advisory council process (e.g., limit agenda items, keep questions simple and focused) and the chronic pain management program (e.g., provide more reminders, use uncluttered design). Qualitative interview feedback showed council members valued their involvement and experienced a sense of inclusion and contribution.                                                           Conclusion                     With appropriate adaptations, we successfully engaged an advisory council of people living with CI to inform modifications to a chronic pain management program. Future CI research may benefit from advisory councils of people with lived experience.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70877",
+        "doi": "10.1111/jgs.70877",
+        "url": "https://doi.org/10.1111/jgs.70877",
+        "title": "Reply to: Comment on “\n                    <scp>SGLT2</scp>\n                    Inhibitors in Older Adults With Cardiovascular Disease: A Systematic Review and Meta‐Analysis”",
+        "authors": [
+          "Kota Minami",
+          "Rika Terashima",
+          "Satoshi Miyashita"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70876",
+        "doi": "10.1111/jgs.70876",
+        "url": "https://doi.org/10.1111/jgs.70876",
+        "title": "Comment on “\n                    <scp>SGLT2</scp>\n                    Inhibitors in Older Adults With Cardiovascular Disease: A Systematic Review and Meta‐Analysis”",
+        "authors": [
+          "Bingjun Che",
+          "Lijiang Li"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70932",
+        "doi": "10.1111/jgs.70932",
+        "url": "https://doi.org/10.1111/jgs.70932",
+        "title": "Time at Home After Hospitalization: Development of a Risk Score for Older Adults",
+        "authors": [
+          "Sandra Shi",
+          "Kailin Xu",
+          "Kevin Pritchard",
+          "Jonathan F. Bean",
+          "Dae Hyun Kim"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Time at home, defined as days alive and spent outside institutional care, is an increasingly recognized patient‐centered post‐acute outcome among older adults. However, tools to identify patients at risk of reduced time at home early in hospitalization are limited.                                                           Objective                     To develop a simple risk score that predicts time at home after hospitalization.                                                           Design                     Retrospective cohort study using a nationally representative survey and claims data.                                                           Participants                     Community‐dwelling Traditional Medicare beneficiaries aged ≥ 65 years hospitalized between 2016 and 2020 in the Medicare Current Beneficiary Survey.                                                           Main Measures                     Candidate predictors were identified based on literature review framed around World Health Organization International Classification of Functioning domains. We randomly split the sample into 80% training and 20% testing datasets. Using group least absolute shrinkage and selection operator (LASSO) logistic regression with 1000 bootstrap resampling, we selected variables that predicted short time at home during the 6‐months post‐discharge (&lt; 173 days).                                                           Results                                            The study sample included                       n                        = 2227 survey respondents, representing 8.1 million hospitalized Medicare beneficiaries. Their average age was 76.8 (SD: 7.9), 54.2% were women, 81.5% were White, and 35.8% had short time at home. The final model (score range 0–20; higher numbers are worse) included seven predictors: living alone, dementia, being unmarried, having difficulty with bathing, difficulty with errands, difficulty with heavy housework, and an admission diagnosis of hip fracture or intracranial hemorrhage. The model demonstrated a                       C                       ‐statistic of 0.71 in development and 0.66 in validation with good calibration. Higher scores were associated with shorter time at home and a greater risk of hospitalization and death.                                                                                Conclusions                     A simple, seven‐item risk score measurable at hospital admission can identify older adults at risk of reduced time at home. This tool may support early identification of patients who could benefit from acute and post‐acute interventions.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
       {
         "id": "doi:10.1111/jgs.70894",
         "doi": "10.1111/jgs.70894",
@@ -64255,6 +64373,639 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1056/nejmc2613411",
+        "doi": "10.1056/nejmc2613411",
+        "url": "https://doi.org/10.1056/nejmc2613411",
+        "title": "Outbreak of Severe Methemoglobinemia during Maritime Migration",
+        "authors": [],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-31",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmc2613553",
+        "doi": "10.1056/nejmc2613553",
+        "url": "https://doi.org/10.1056/nejmc2613553",
+        "title": "Esophageal Cancer",
+        "authors": [],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-31",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmc2613881",
+        "doi": "10.1056/nejmc2613881",
+        "url": "https://doi.org/10.1056/nejmc2613881",
+        "title": "Anticoagulation for Atrial Fibrillation with Intermediate Stroke Risk",
+        "authors": [],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-31",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmc2614033",
+        "doi": "10.1056/nejmc2614033",
+        "url": "https://doi.org/10.1056/nejmc2614033",
+        "title": "Giredestrant plus Everolimus in Advanced Breast Cancer",
+        "authors": [],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-31",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmcpc2603189",
+        "doi": "10.1056/nejmcpc2603189",
+        "url": "https://doi.org/10.1056/nejmcpc2603189",
+        "title": "Case 37-2026: A 66-Year-Old Woman with Fever, Headache, and Altered Mental Status",
+        "authors": [
+          "Carolyn V. Commissaris",
+          "Hillary R. Kelly",
+          "Gabriela S. Hobbs",
+          "Caroline P. Meehan",
+          "Miekan A. Stonhill"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-31",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejme2614337",
+        "doi": "10.1056/nejme2614337",
+        "url": "https://doi.org/10.1056/nejme2614337",
+        "title": "Harnessing the Potential of CPR to Save Lives — The RACE to Respond",
+        "authors": [
+          "Sarah M. Perman",
+          "Benjamin S. Abella"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-31",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmicm2609831",
+        "doi": "10.1056/nejmicm2609831",
+        "url": "https://doi.org/10.1056/nejmicm2609831",
+        "title": "Copper Deficiency Mimicking Myelodysplastic Neoplasm",
+        "authors": [
+          "Baldeep Wirk",
+          "Michele Rose Anderson"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-31",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmicm2611994",
+        "doi": "10.1056/nejmicm2611994",
+        "url": "https://doi.org/10.1056/nejmicm2611994",
+        "title": "Amlodipine-Induced Gingival Overgrowth",
+        "authors": [
+          "Ali Nural",
+          "Ahmet Lutfullah Orhan"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-31",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmoa2511031",
+        "doi": "10.1056/nejmoa2511031",
+        "url": "https://doi.org/10.1056/nejmoa2511031",
+        "title": "Zidesamtinib in Previously Treated\n                    <i>ROS1</i>\n                    Fusion–Positive Non–Small-Cell Lung Cancer",
+        "authors": [
+          "Alexander Drilon",
+          "Byoung Chul Cho",
+          "Jessica J. Lin",
+          "Benjamin J. Solomon",
+          "Chia-Chi Lin",
+          "Adrianus Johannes de Langen",
+          "Enriqueta Felip",
+          "Joel W. Neal",
+          "Stephen V. Liu",
+          "Ross Andrew Soo",
+          "Steven Kao",
+          "Jürgen Wolf",
+          "Geoffrey Liu",
+          "Christina S. Baik",
+          "Christophe Dooms",
+          "Misako Nagasaka",
+          "Anthonie J. van der Wekken",
+          "D. Ross Camidge",
+          "Tatsuya Yoshida",
+          "Chien-Chung Lin",
+          "Gee-Chen Chang",
+          "Myung-Ju Ahn",
+          "Jessica R. Bauman",
+          "Shirish Gadgeel",
+          "Antonio Calles",
+          "Elvire Pons-Tostivint",
+          "Daniel S.W. Tan",
+          "Melissa Johnson",
+          "Chiara Bennati",
+          "Gianluca Spitaleri",
+          "Saiama Waqar",
+          "Sanjay Popat",
+          "Hidetoshi Hayashi",
+          "Daniel Haggstrom",
+          "Maria de Miguel Luken",
+          "Aurelie Swalduz",
+          "Giulia Pasello",
+          "Lorenza Landi",
+          "Gilberto de Lima Lopes",
+          "George Blumenschein",
+          "Dong-Wan Kim",
+          "Luis G. Paz-Ares",
+          "Ryo Ariyasu",
+          "Jonathan W. Riess",
+          "Kiichiro Ninomiya",
+          "Quincy Chu",
+          "Dwight H. Owen",
+          "Ji-Youn Han",
+          "Julien Mazières",
+          "Maria Rosario García Campelo",
+          "Elaine Shum",
+          "Santiago Viteri",
+          "Manoj Samant",
+          "Junwu Shen",
+          "Viola W. Zhu",
+          "Vivek A. Upadhyay",
+          "Benjamin Besse"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-31",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmra2604654",
+        "doi": "10.1056/nejmra2604654",
+        "url": "https://doi.org/10.1056/nejmra2604654",
+        "title": "Pericarditis",
+        "authors": [
+          "Tom Kai Ming Wang",
+          "Massimo Imazio",
+          "Allan L. Klein"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-31",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.27280",
+        "doi": "10.1001/jama.2026.27280",
+        "url": "https://doi.org/10.1001/jama.2026.27280",
+        "title": "Who Decides? Courts, Parents, and Severe Congenital Anomalies",
+        "authors": [
+          "Aliza Olive",
+          "Katie Watson",
+          "Justin R. Lappen",
+          "Eric Kodish"
+        ],
+        "abstract": "This Perspective discusses parents’ authority to decide on treatment options in the case of severe congenital anomalies following a court order mandating life-sustaining treatment for a neonate born with hypoplastic left heart syndrome.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.25911",
+        "doi": "10.1001/jama.2026.25911",
+        "url": "https://doi.org/10.1001/jama.2026.25911",
+        "title": "What Is Postherpetic Neuralgia?",
+        "authors": [
+          "Kristin L. Walter"
+        ],
+        "abstract": "This JAMA Patient Page describes the symptoms of and treatments for postherpetic neuralgia and refractory postherpetic neuralgia.",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.20895",
+        "doi": "10.1001/jama.2026.20895",
+        "url": "https://doi.org/10.1001/jama.2026.20895",
+        "title": "Popular Medical Information",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24978",
+        "doi": "10.1001/jama.2026.24978",
+        "url": "https://doi.org/10.1001/jama.2026.24978",
+        "title": "Autonomous AI vs AI-Supported Physicians",
+        "authors": [
+          "Stephen W. Russell",
+          "Kerri R. Baker",
+          "Brian T. Garibaldi"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.29458",
+        "doi": "10.1001/jama.2026.29458",
+        "url": "https://doi.org/10.1001/jama.2026.29458",
+        "title": "Incomplete Conflict of Interest Disclosures",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24972",
+        "doi": "10.1001/jama.2026.24972",
+        "url": "https://doi.org/10.1001/jama.2026.24972",
+        "title": "Autonomous AI vs AI-Supported Physicians",
+        "authors": [
+          "Willie Underwood"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24975",
+        "doi": "10.1001/jama.2026.24975",
+        "url": "https://doi.org/10.1001/jama.2026.24975",
+        "title": "Autonomous AI vs AI-Supported Physicians",
+        "authors": [
+          "Haavi Morreim"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24984",
+        "doi": "10.1001/jama.2026.24984",
+        "url": "https://doi.org/10.1001/jama.2026.24984",
+        "title": "Autonomous AI vs AI-Supported Physicians—Reply",
+        "authors": [
+          "Ezekiel J. Emanuel",
+          "Abe Baker-Butler"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24969",
+        "doi": "10.1001/jama.2026.24969",
+        "url": "https://doi.org/10.1001/jama.2026.24969",
+        "title": "Autonomous AI vs AI-Supported Physicians",
+        "authors": [
+          "Kaustav Bera",
+          "Nikhil H. Ramaiya",
+          "Sree Harsha Tirumani"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.27164",
+        "doi": "10.1001/jama.2026.27164",
+        "url": "https://doi.org/10.1001/jama.2026.27164",
+        "title": "Autonomous AI vs AI-Supported Physicians",
+        "authors": [
+          "Thomas W. Kuhn"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24966",
+        "doi": "10.1001/jama.2026.24966",
+        "url": "https://doi.org/10.1001/jama.2026.24966",
+        "title": "Autonomous AI vs AI-Supported Physicians",
+        "authors": [
+          "Sharon Reece"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.29030",
+        "doi": "10.1001/jama.2026.29030",
+        "url": "https://doi.org/10.1001/jama.2026.29030",
+        "title": "Corrections to Data and Incomplete Conflict of Interest Disclosure",
+        "authors": [],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24981",
+        "doi": "10.1001/jama.2026.24981",
+        "url": "https://doi.org/10.1001/jama.2026.24981",
+        "title": "Autonomous AI vs AI-Supported Physicians",
+        "authors": [
+          "Robert Hoyt",
+          "Piyush Mathur",
+          "Anthony Chang"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1001/jama.2026.24963",
+        "doi": "10.1001/jama.2026.24963",
+        "url": "https://doi.org/10.1001/jama.2026.24963",
+        "title": "Autonomous AI vs AI-Supported Physicians",
+        "authors": [
+          "Richard G. Stefanacci",
+          "Michael Wasserman"
+        ],
+        "abstract": "",
+        "source": "JAMA",
+        "issn": "0098-7484",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1056/nejmp2613930",
+        "doi": "10.1056/nejmp2613930",
+        "url": "https://doi.org/10.1056/nejmp2613930",
+        "title": "Medicare and Multicancer Screening Tests — Coverage before Proof?",
+        "authors": [
+          "Ariadna Tibau",
+          "Aaron S. Kesselheim",
+          "Thomas J. Hwang"
+        ],
+        "abstract": "",
+        "source": "New England Journal of Medicine",
+        "issn": "0028-4793",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag326",
+        "doi": "10.1093/aje/kwag326",
+        "url": "https://doi.org/10.1093/aje/kwag326",
+        "title": "Association between polysubstance use disorder and substance use disorder treatment non-completion in patients admitted to multiple treatments between 2010-2025 in Chile",
+        "authors": [
+          "Andrés González-Santa Cruz",
+          "José Ruiz-Tagle Maturana",
+          "Mariel Mateo Pinones",
+          "Álvaro Castillo-Carniglia"
+        ],
+        "abstract": "Abstract                   We examined the association between polysubstance use disorder (PSUD) and substance use disorder (SUD) treatment non-completion, specifically testing for heterogeneity across five settings observed at the first (index) admission: basic ambulatory, general-population intensive ambulatory and residential, and women-only intensive ambulatory and residential. We conducted a retrospective cohort study using nationwide Chilean administrative healthcare records (2010-2025), encompassing 27,445 adults across 67,957 treatment episodes. The primary exposure was PSUD (diagnoses of ≥2 SUDs); the outcome was treatment non-completion (dropouts/relocation/misconduct-driven dismissal). To estimate relative risks (RR), we used modified Poisson generalized estimating equations with inverse-intensity weighting, adjusted for sociodemographics, mental health, and substance use patterns. We derived intensity weights from Cox models with fixed lag predictors to account for informative readmission rates. The association between PSUD and non-completion varied across settings (Cochran’s Q=8.30, P=.08). Compared to patients with a single SUD, risk was higher in general-population (mixed-gender) basic (RR=1.05, 95% CI [confidence intervals]: 1.03, 1.07), intensive ambulatory (RR=1.04, 95% CI: 1.01, 1.06), and in women-only residential settings (RR=1.12, 95% CI: 1.06, 1.18). Our findings indicate that PSUD is associated with increased non-completion risk, depending on entry setting. Tailored interventions are needed to address structural care disparities, complex patient needs, and improve treatment outcomes.",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70149",
+        "doi": "10.1111/1468-0009.70149",
+        "url": "https://doi.org/10.1111/1468-0009.70149",
+        "title": "Dismantling Preparedness: The Second Trump Administration and the Erosion of US Public Health Emergency and Disaster Response Systems",
+        "authors": [
+          "KATARZYNA A. KLASA",
+          "BENJAMIN D. TRUMP",
+          "SCOTT L. GREER"
+        ],
+        "abstract": "Policy Points                                                                                                                                         The second Trump administration has simultaneously eroded authority, bureaucratic structures, and operational capacity across the three federal agencies most critical to health emergency response (Federal Emergency Management Agency, Administration for Strategic Preparedness and Response, and Centers for Disease Control and Prevention), compounding structural vulnerabilities exposed by COVID‐19.                                                                                         Maintaining organizational independence and structural stability is essential for federal agencies responsible for crisis response, as the institutional limbo created by prolonged or contested reorganizations can hollow out statutory mandates and paralyze their operational readiness.                                                                                         Congressional appropriations have partially counteracted executive retrenchment, but much of this support goes to strengthening biosecurity instead of public health capacity.                                                                                         Local health and emergency management departments are facing an intergovernmental dependence crisis due to unpredictable disaster and public health funding and the politicization of the declaration process. This hinders long‐term planning and leaves underresourced communities most vulnerable to disaster and public health emergency risks.                                                                                                                                                                                        Context                     The COVID‐19 pandemic exposed foundational weaknesses in US public health and disaster response. Rather than addressing these structural deficiencies, executive actions during the second Trump presidency have systematically dismantled postpandemic reforms while further eroding federal capacity across three agencies critical to crisis response: Federal Emergency Management Agency (FEMA), Administration for Strategic Preparedness and Response (ASPR), and Centers for Disease Control and Prevention (CDC). No prior studies examine these agencies jointly or trace how changes in authority, organizational design, and capacity interact to degrade the overall system.                                                           Methods                     We conducted a policy analysis of federal actions affecting FEMA, ASPR, and CDC between January 2025 and April 2026 using primary government sources triangulated with Congressional Research Service and Government Accountability Office reports, peer‐reviewed research, and gray literature. Each action was coded for implementation status. Using the ABC framework (authority, bureaucratic structures, capacity), we trace how changes in one dimension neutralize, redirect, or amplify the effects of changes in another.                                                           Findings                     The analysis identifies five interaction patterns. At ASPR, statutory authority was hollowed by a contested structural reorganization, decreased biopreparedness funding, and congressional inaction. The CDC faced institutional overload as its mission expanded without commensurate resources. At FEMA, authority was rendered performative by capacity erosion. Politicized disaster declarations weaponized authority and degraded intergovernmental trust. Finally, workforce losses cascaded across all three dimensions simultaneously. Congress partially counteracted this retrenchment, but only temporarily. The simultaneous degradation of all three agencies creates systemic vulnerabilities that no single‐agency analysis can capture.                                                           Conclusions                     The United States faces elevated disaster and pandemic risks despite diminished federal response capacity. The compounding erosion of authority, intergovernmental coordination, and capacity across FEMA, ASPR, and CDC requires congressional reauthorization of the Pandemic and All‐Hazards Preparedness Act, stabilization of the public health workforce, and institutional reforms that insulate emergency management from political volatility.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70152",
+        "doi": "10.1111/1468-0009.70152",
+        "url": "https://doi.org/10.1111/1468-0009.70152",
+        "title": "Separating Compensation From Blame: Medical Liability Design, Defensive Practice, and Access to Redress in Ten High‐Income Jurisdictions",
+        "authors": [
+          "OR FRIEDMAN",
+          "MIRI MIZRAHI REUVENI",
+          "DAVID MAIERSHON",
+          "ARNON AFEK"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Tort litigation compensates a small minority of patients injured by negligent care and incurs administrative and legal costs of roughly 54 cents per dollar of compensation, whereas evidence that liability pressure improves quality of care is weak.                                                                                         Administrative compensation programs in the Nordic countries and New Zealand compensate a far larger share of claimants, at lower cost and within months rather than years, but claims volumes rise and defensive practice persists.                                                                                         The generalizable lesson is institutional separation: compensation decided administratively on an avoidability standard, accountability channeled through regulators and complaints bodies, and claims data used for learning.                                                                                                                                                                                        Context                     Medical liability systems are expected to compensate injured patients, hold providers accountable, and deter substandard care. Concern that tort litigation produces defensive practice and denies most injured patients redress has prompted calls for reform, most recently in England, where a parliamentary committee recommended an administrative program and a government review is pending.                                                           Methods                     This analysis examined ten high‐income jurisdictions of three institutional types: tort‐based systems (United States, England), administrative compensation programs (Sweden, Denmark, Norway, New Zealand), and hybrid systems that retain fault‐based liability alongside an administrative or solidarity route (France, Belgium, Germany, Japan). Peer‐reviewed studies, program statistics, statutes, and parliamentary reports were reviewed on four dimensions: compensation criterion and forum, access to compensation, defensive practice, and liability pressure in relation to quality.                                                           Findings                     In tort systems, 1.5% to 3% of patients injured by negligence file claims, administrative and legal costs amount to 54 cents per dollar of compensation, and 78% of claims close without payment. Administrative programs accept roughly half of claims, decide them within months, and generate safety surveillance data. Defensive practice is reported by 76% of physicians globally and 93% of high‐risk US specialists, yet it is also documented in Denmark and New Zealand, and Belgium's 2010 administrative route was followed by a modest increase in reported defensiveness. A review of 37 studies found no consistent association between liability pressure and quality of care.                                                           Conclusions                     The record supports a narrower claim than reform advocates often make. Administrative compensation improves access to redress and lowers administrative and legal costs; it has not been shown to substantially reduce defensive practice, and it does not by itself secure accountability, requiring separate regulatory institutions. Change across the sample has run in one direction, toward adding administrative elements to litigation; specialty‐specific and communication‐and‐resolution programs offer tested entry points where comprehensive reform is not feasible.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/1468-0009.70141",
+        "doi": "10.1111/1468-0009.70141",
+        "url": "https://doi.org/10.1111/1468-0009.70141",
+        "title": "How Does the US Food and Drug Administration Assess Causality of Adverse Drug Events? A Documentary Analysis of Agency Guidance and Review Procedures",
+        "authors": [
+          "SARAH TANVEER",
+          "WENDY CAMELO CASTILLO",
+          "LINDA WASTILA",
+          "TAREK A. HAMMAD",
+          "CATHERINE E. COOKE",
+          "JOHN P.A. IOANNIDIS",
+          "PETER DOSHI"
+        ],
+        "abstract": "Policy Points                                                                                                                                         Causality assessment of adverse drug events is a critical component of evaluating the benefit–risk profile of a drug during both the premarketing and postmarketing periods.                                                                                         The US Food and Drug Administration (FDA) performs causality assessments during the premarketing and postmarketing period.                                                                                         However, a comprehensive examination of how FDA approaches causality assessment has not been conducted.                                                                                         This paper reviews regulatory policy documents and provides an analysis of FDA's policies and procedures for causality assessment of adverse drug events.                                                                                                                                                                                        Context                     Relatively little is understood about the process by which regulatory agencies approach the causality assessment of adverse drug events in the premarketing and postmarketing periods.                                                           Methods                     We conducted a document analysis of 26 US Food and Drug Administration (FDA) policy documents published from inception until June 2024 to identify causality assessment factors and frameworks.                                                           Findings                     Our analysis found there is no single document focused on describing causality assessment methodology. However, we found several factors that are important to consider when assessing the causal relationship between an adverse event and a drug, including: a plausible temporal relationship; dechallenge and rechallenge information; clinical, pharmacologic, and/or biological plausibility; alternative etiologies or confounding factors; factors regarding the rate/occurrence and frequency of reporting; factors related to the strength and totality of evidence sources, including nonclinical evidence; consistency of the safety findings among the data sources; and the role of precedents and class effects.                                                           Conclusions                     This study of the FDA's causality assessment policies and procedures reveals that FDA documents do not specify any formal or structured causality assessment methods but rather integrate multiple factors when assessing the relationship between a drug and adverse event. Drug regulators such as the FDA could consider developing methodological standards that can be used to transparently state which factors are important in causality reasoning in the premarketing and postmarketing period. These standards can be integrated into FDA's existing benefit–risk framework and clearly articulated within a formal FDA guidance document. Future research can empirically compare existing structured causality tools against the themes identified in this analysis.",
+        "source": "The Milbank Quarterly",
+        "issn": "0887-378X",
+        "date": "2026-12-29",
+        "subjects": [],
+        "domains": [
+          "healthReform",
+          "socialSecurity"
+        ],
+        "firstSeen": "2026-12-30",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1001/jama.2026.19241",
         "doi": "10.1001/jama.2026.19241",
         "url": "https://doi.org/10.1001/jama.2026.19241",
@@ -64389,77 +65140,6 @@
         "subjects": [],
         "domains": [
           "healthReform"
-        ],
-        "firstSeen": "2026-12-30",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1111/1468-0009.70149",
-        "doi": "10.1111/1468-0009.70149",
-        "url": "https://doi.org/10.1111/1468-0009.70149",
-        "title": "Dismantling Preparedness: The Second Trump Administration and the Erosion of US Public Health Emergency and Disaster Response Systems",
-        "authors": [
-          "KATARZYNA A. KLASA",
-          "BENJAMIN D. TRUMP",
-          "SCOTT L. GREER"
-        ],
-        "abstract": "Policy Points                                                                                                                                         The second Trump administration has simultaneously eroded authority, bureaucratic structures, and operational capacity across the three federal agencies most critical to health emergency response (Federal Emergency Management Agency, Administration for Strategic Preparedness and Response, and Centers for Disease Control and Prevention), compounding structural vulnerabilities exposed by COVID‐19.                                                                                         Maintaining organizational independence and structural stability is essential for federal agencies responsible for crisis response, as the institutional limbo created by prolonged or contested reorganizations can hollow out statutory mandates and paralyze their operational readiness.                                                                                         Congressional appropriations have partially counteracted executive retrenchment, but much of this support goes to strengthening biosecurity instead of public health capacity.                                                                                         Local health and emergency management departments are facing an intergovernmental dependence crisis due to unpredictable disaster and public health funding and the politicization of the declaration process. This hinders long‐term planning and leaves underresourced communities most vulnerable to disaster and public health emergency risks.                                                                                                                                                                                        Context                     The COVID‐19 pandemic exposed foundational weaknesses in US public health and disaster response. Rather than addressing these structural deficiencies, executive actions during the second Trump presidency have systematically dismantled postpandemic reforms while further eroding federal capacity across three agencies critical to crisis response: Federal Emergency Management Agency (FEMA), Administration for Strategic Preparedness and Response (ASPR), and Centers for Disease Control and Prevention (CDC). No prior studies examine these agencies jointly or trace how changes in authority, organizational design, and capacity interact to degrade the overall system.                                                           Methods                     We conducted a policy analysis of federal actions affecting FEMA, ASPR, and CDC between January 2025 and April 2026 using primary government sources triangulated with Congressional Research Service and Government Accountability Office reports, peer‐reviewed research, and gray literature. Each action was coded for implementation status. Using the ABC framework (authority, bureaucratic structures, capacity), we trace how changes in one dimension neutralize, redirect, or amplify the effects of changes in another.                                                           Findings                     The analysis identifies five interaction patterns. At ASPR, statutory authority was hollowed by a contested structural reorganization, decreased biopreparedness funding, and congressional inaction. The CDC faced institutional overload as its mission expanded without commensurate resources. At FEMA, authority was rendered performative by capacity erosion. Politicized disaster declarations weaponized authority and degraded intergovernmental trust. Finally, workforce losses cascaded across all three dimensions simultaneously. Congress partially counteracted this retrenchment, but only temporarily. The simultaneous degradation of all three agencies creates systemic vulnerabilities that no single‐agency analysis can capture.                                                           Conclusions                     The United States faces elevated disaster and pandemic risks despite diminished federal response capacity. The compounding erosion of authority, intergovernmental coordination, and capacity across FEMA, ASPR, and CDC requires congressional reauthorization of the Pandemic and All‐Hazards Preparedness Act, stabilization of the public health workforce, and institutional reforms that insulate emergency management from political volatility.",
-        "source": "The Milbank Quarterly",
-        "issn": "0887-378X",
-        "date": "2026-12-29",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "socialSecurity"
-        ],
-        "firstSeen": "2026-12-30",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1111/1468-0009.70152",
-        "doi": "10.1111/1468-0009.70152",
-        "url": "https://doi.org/10.1111/1468-0009.70152",
-        "title": "Separating Compensation From Blame: Medical Liability Design, Defensive Practice, and Access to Redress in Ten High‐Income Jurisdictions",
-        "authors": [
-          "OR FRIEDMAN",
-          "MIRI MIZRAHI REUVENI",
-          "DAVID MAIERSHON",
-          "ARNON AFEK"
-        ],
-        "abstract": "Policy Points                                                                                                                                         Tort litigation compensates a small minority of patients injured by negligent care and incurs administrative and legal costs of roughly 54 cents per dollar of compensation, whereas evidence that liability pressure improves quality of care is weak.                                                                                         Administrative compensation programs in the Nordic countries and New Zealand compensate a far larger share of claimants, at lower cost and within months rather than years, but claims volumes rise and defensive practice persists.                                                                                         The generalizable lesson is institutional separation: compensation decided administratively on an avoidability standard, accountability channeled through regulators and complaints bodies, and claims data used for learning.                                                                                                                                                                                        Context                     Medical liability systems are expected to compensate injured patients, hold providers accountable, and deter substandard care. Concern that tort litigation produces defensive practice and denies most injured patients redress has prompted calls for reform, most recently in England, where a parliamentary committee recommended an administrative program and a government review is pending.                                                           Methods                     This analysis examined ten high‐income jurisdictions of three institutional types: tort‐based systems (United States, England), administrative compensation programs (Sweden, Denmark, Norway, New Zealand), and hybrid systems that retain fault‐based liability alongside an administrative or solidarity route (France, Belgium, Germany, Japan). Peer‐reviewed studies, program statistics, statutes, and parliamentary reports were reviewed on four dimensions: compensation criterion and forum, access to compensation, defensive practice, and liability pressure in relation to quality.                                                           Findings                     In tort systems, 1.5% to 3% of patients injured by negligence file claims, administrative and legal costs amount to 54 cents per dollar of compensation, and 78% of claims close without payment. Administrative programs accept roughly half of claims, decide them within months, and generate safety surveillance data. Defensive practice is reported by 76% of physicians globally and 93% of high‐risk US specialists, yet it is also documented in Denmark and New Zealand, and Belgium's 2010 administrative route was followed by a modest increase in reported defensiveness. A review of 37 studies found no consistent association between liability pressure and quality of care.                                                           Conclusions                     The record supports a narrower claim than reform advocates often make. Administrative compensation improves access to redress and lowers administrative and legal costs; it has not been shown to substantially reduce defensive practice, and it does not by itself secure accountability, requiring separate regulatory institutions. Change across the sample has run in one direction, toward adding administrative elements to litigation; specialty‐specific and communication‐and‐resolution programs offer tested entry points where comprehensive reform is not feasible.",
-        "source": "The Milbank Quarterly",
-        "issn": "0887-378X",
-        "date": "2026-12-29",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "socialSecurity"
-        ],
-        "firstSeen": "2026-12-30",
-        "fetched_from": "crossref"
-      },
-      {
-        "id": "doi:10.1111/1468-0009.70141",
-        "doi": "10.1111/1468-0009.70141",
-        "url": "https://doi.org/10.1111/1468-0009.70141",
-        "title": "How Does the US Food and Drug Administration Assess Causality of Adverse Drug Events? A Documentary Analysis of Agency Guidance and Review Procedures",
-        "authors": [
-          "SARAH TANVEER",
-          "WENDY CAMELO CASTILLO",
-          "LINDA WASTILA",
-          "TAREK A. HAMMAD",
-          "CATHERINE E. COOKE",
-          "JOHN P.A. IOANNIDIS",
-          "PETER DOSHI"
-        ],
-        "abstract": "Policy Points                                                                                                                                         Causality assessment of adverse drug events is a critical component of evaluating the benefit–risk profile of a drug during both the premarketing and postmarketing periods.                                                                                         The US Food and Drug Administration (FDA) performs causality assessments during the premarketing and postmarketing period.                                                                                         However, a comprehensive examination of how FDA approaches causality assessment has not been conducted.                                                                                         This paper reviews regulatory policy documents and provides an analysis of FDA's policies and procedures for causality assessment of adverse drug events.                                                                                                                                                                                        Context                     Relatively little is understood about the process by which regulatory agencies approach the causality assessment of adverse drug events in the premarketing and postmarketing periods.                                                           Methods                     We conducted a document analysis of 26 US Food and Drug Administration (FDA) policy documents published from inception until June 2024 to identify causality assessment factors and frameworks.                                                           Findings                     Our analysis found there is no single document focused on describing causality assessment methodology. However, we found several factors that are important to consider when assessing the causal relationship between an adverse event and a drug, including: a plausible temporal relationship; dechallenge and rechallenge information; clinical, pharmacologic, and/or biological plausibility; alternative etiologies or confounding factors; factors regarding the rate/occurrence and frequency of reporting; factors related to the strength and totality of evidence sources, including nonclinical evidence; consistency of the safety findings among the data sources; and the role of precedents and class effects.                                                           Conclusions                     This study of the FDA's causality assessment policies and procedures reveals that FDA documents do not specify any formal or structured causality assessment methods but rather integrate multiple factors when assessing the relationship between a drug and adverse event. Drug regulators such as the FDA could consider developing methodological standards that can be used to transparently state which factors are important in causality reasoning in the premarketing and postmarketing period. These standards can be integrated into FDA's existing benefit–risk framework and clearly articulated within a formal FDA guidance document. Future research can empirically compare existing structured causality tools against the themes identified in this analysis.",
-        "source": "The Milbank Quarterly",
-        "issn": "0887-378X",
-        "date": "2026-12-29",
-        "subjects": [],
-        "domains": [
-          "healthReform",
-          "socialSecurity"
         ],
         "firstSeen": "2026-12-30",
         "fetched_from": "crossref"
@@ -64614,6 +65294,26 @@
           "healthReform"
         ],
         "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1097/ede.0000000000002078",
+        "doi": "10.1097/ede.0000000000002078",
+        "url": "https://doi.org/10.1097/ede.0000000000002078",
+        "title": "Re: Sharing Software Code: Why Put Off Until Tomorrow What We Can Do Today?",
+        "authors": [
+          "Neal D. Goldstein"
+        ],
+        "abstract": "",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
         "fetched_from": "crossref"
       },
       {
@@ -121776,6 +122476,147 @@
         "fetched_from": "crossref"
       },
       {
+        "id": "doi:10.1093/gerona/glag295",
+        "doi": "10.1093/gerona/glag295",
+        "url": "https://doi.org/10.1093/gerona/glag295",
+        "title": "The Cultural Meaning of Cognitive Decline: Internal Causal Attributions and Dementia-Prevention Lifestyle Factors among Indigenous and Non-Indigenous Older Adults",
+        "authors": [
+          "José M Aravena",
+          "Moisés H Sandoval",
+          "Karen Wang",
+          "Cecilia Albala",
+          "Becca R Levy"
+        ],
+        "abstract": "Abstract                                        Background                     Adopting dementia-prevention lifestyle factors is important for healthy cognitive aging, yet the role of causal beliefs about cognitive decline in these behaviors remains poorly understood. Memory loss and Alzheimer's disease may carry different meanings across sociocultural populations, potentially influencing engagement in dementia-prevention practices. We examined associations between internal causal attributions regarding memory loss and Alzheimer's disease and dementia-prevention lifestyle factors among Indigenous and non-Indigenous older adults.                                                           Methods                     We conducted a sequential mixed-methods study among Indigenous (Mapuche; n = 167) and non-Indigenous (n = 248) adults aged ≥60 years in Chile. Causal attributions regarding memory loss and Alzheimer's disease were assessed and quantified according to the predominance of internal versus external explanations. Dementia-prevention lifestyle factors were measured using a composite brain-healthy lifestyle index comprising physical activity, smoking, alcohol intake, and cardiometabolic health. Fully adjusted multivariable linear regression models examined associations.                                                           Results                     Greater internal causal attribution regarding memory loss and Alzheimer's disease was associated with healthier dementia-prevention lifestyle profiles in the overall sample (n = 415; memory loss B: 0.023, SE: 0.010, p: 0.028; AD B: 0.039, SE: 0.012, p: 0.002). Among Mapuche participants, this association was observed for causal attribution regarding memory loss (B: 0.037, SE: 0.018, p: 0.041), whereas among non-Indigenous participants, it was observed for causal attribution regarding Alzheimer's disease (B: 0.044, SE: 0.015, p: 0.004).                                                           Conclusions                     Greater internal causal attribution regarding cognitive decline was associated with healthier dementia-prevention lifestyle profiles. These findings highlight the relevance of culturally meaningful understandings of cognitive decline and their potential implications for culturally responsive dementia-prevention strategies.",
+        "source": "The Journals of Gerontology, Series A: Biological Sciences and Medical Sciences",
+        "issn": "1079-5006",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "elderCare"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70835",
+        "doi": "10.1111/jgs.70835",
+        "url": "https://doi.org/10.1111/jgs.70835",
+        "title": "Engaging an Advisory Council of Adults With Cognitive Impairment to Adapt a Pain Self‐Management Intervention",
+        "authors": [
+          "Charity M. Hoffman",
+          "Hannah C. Ratliff",
+          "Elizabeth Brines",
+          "Baylee Rogers",
+          "Molly Turnwald",
+          "Rebecca Lindsay",
+          "Donovan T. Maust",
+          "Mary R. Janevic"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Cognitive impairment (CI) impacts a large and growing segment of U.S. adults. While there is an enormous body of dementia‐focused research, persons with lived experience of CI are rarely engaged in the process of developing the studies or interventions intended to benefit them.                                                           Methods                     We convened an advisory council of seven individuals living with CI to provide input on adapting a chronic pain self‐management program to be cognitively inclusive. We analyzed minutes of the Advisory Council sessions to identify recommendations for program adaptations. During the first Advisory Council meetings, we sought input on how best to run inclusive council meetings for those with CI. After 1 year of meeting, we conducted brief interviews with members to gather feedback on their experiences. We used a modified rapid qualitative analysis method to analyze interview data.                                                           Results                     Council members provided valuable guidance on how to adapt the advisory council process (e.g., limit agenda items, keep questions simple and focused) and the chronic pain management program (e.g., provide more reminders, use uncluttered design). Qualitative interview feedback showed council members valued their involvement and experienced a sense of inclusion and contribution.                                                           Conclusion                     With appropriate adaptations, we successfully engaged an advisory council of people living with CI to inform modifications to a chronic pain management program. Future CI research may benefit from advisory councils of people with lived experience.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70877",
+        "doi": "10.1111/jgs.70877",
+        "url": "https://doi.org/10.1111/jgs.70877",
+        "title": "Reply to: Comment on “\n                    <scp>SGLT2</scp>\n                    Inhibitors in Older Adults With Cardiovascular Disease: A Systematic Review and Meta‐Analysis”",
+        "authors": [
+          "Kota Minami",
+          "Rika Terashima",
+          "Satoshi Miyashita"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70876",
+        "doi": "10.1111/jgs.70876",
+        "url": "https://doi.org/10.1111/jgs.70876",
+        "title": "Comment on “\n                    <scp>SGLT2</scp>\n                    Inhibitors in Older Adults With Cardiovascular Disease: A Systematic Review and Meta‐Analysis”",
+        "authors": [
+          "Bingjun Che",
+          "Lijiang Li"
+        ],
+        "abstract": "",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1111/jgs.70932",
+        "doi": "10.1111/jgs.70932",
+        "url": "https://doi.org/10.1111/jgs.70932",
+        "title": "Time at Home After Hospitalization: Development of a Risk Score for Older Adults",
+        "authors": [
+          "Sandra Shi",
+          "Kailin Xu",
+          "Kevin Pritchard",
+          "Jonathan F. Bean",
+          "Dae Hyun Kim"
+        ],
+        "abstract": "ABSTRACT                                        Background                     Time at home, defined as days alive and spent outside institutional care, is an increasingly recognized patient‐centered post‐acute outcome among older adults. However, tools to identify patients at risk of reduced time at home early in hospitalization are limited.                                                           Objective                     To develop a simple risk score that predicts time at home after hospitalization.                                                           Design                     Retrospective cohort study using a nationally representative survey and claims data.                                                           Participants                     Community‐dwelling Traditional Medicare beneficiaries aged ≥ 65 years hospitalized between 2016 and 2020 in the Medicare Current Beneficiary Survey.                                                           Main Measures                     Candidate predictors were identified based on literature review framed around World Health Organization International Classification of Functioning domains. We randomly split the sample into 80% training and 20% testing datasets. Using group least absolute shrinkage and selection operator (LASSO) logistic regression with 1000 bootstrap resampling, we selected variables that predicted short time at home during the 6‐months post‐discharge (&lt; 173 days).                                                           Results                                            The study sample included                       n                        = 2227 survey respondents, representing 8.1 million hospitalized Medicare beneficiaries. Their average age was 76.8 (SD: 7.9), 54.2% were women, 81.5% were White, and 35.8% had short time at home. The final model (score range 0–20; higher numbers are worse) included seven predictors: living alone, dementia, being unmarried, having difficulty with bathing, difficulty with errands, difficulty with heavy housework, and an admission diagnosis of hip fracture or intracranial hemorrhage. The model demonstrated a                       C                       ‐statistic of 0.71 in development and 0.66 in validation with good calibration. Higher scores were associated with shorter time at home and a greater risk of hospitalization and death.                                                                                Conclusions                     A simple, seven‐item risk score measurable at hospital admission can identify older adults at risk of reduced time at home. This tool may support early identification of patients who could benefit from acute and post‐acute interventions.",
+        "source": "Journal of the American Geriatrics Society",
+        "issn": "0002-8614",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "elderCare",
+          "agingHealth"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1093/aje/kwag326",
+        "doi": "10.1093/aje/kwag326",
+        "url": "https://doi.org/10.1093/aje/kwag326",
+        "title": "Association between polysubstance use disorder and substance use disorder treatment non-completion in patients admitted to multiple treatments between 2010-2025 in Chile",
+        "authors": [
+          "Andrés González-Santa Cruz",
+          "José Ruiz-Tagle Maturana",
+          "Mariel Mateo Pinones",
+          "Álvaro Castillo-Carniglia"
+        ],
+        "abstract": "Abstract                   We examined the association between polysubstance use disorder (PSUD) and substance use disorder (SUD) treatment non-completion, specifically testing for heterogeneity across five settings observed at the first (index) admission: basic ambulatory, general-population intensive ambulatory and residential, and women-only intensive ambulatory and residential. We conducted a retrospective cohort study using nationwide Chilean administrative healthcare records (2010-2025), encompassing 27,445 adults across 67,957 treatment episodes. The primary exposure was PSUD (diagnoses of ≥2 SUDs); the outcome was treatment non-completion (dropouts/relocation/misconduct-driven dismissal). To estimate relative risks (RR), we used modified Poisson generalized estimating equations with inverse-intensity weighting, adjusted for sociodemographics, mental health, and substance use patterns. We derived intensity weights from Cox models with fixed lag predictors to account for informative readmission rates. The association between PSUD and non-completion varied across settings (Cochran’s Q=8.30, P=.08). Compared to patients with a single SUD, risk was higher in general-population (mixed-gender) basic (RR=1.05, 95% CI [confidence intervals]: 1.03, 1.07), intensive ambulatory (RR=1.04, 95% CI: 1.01, 1.06), and in women-only residential settings (RR=1.12, 95% CI: 1.06, 1.18). Our findings indicate that PSUD is associated with increased non-completion risk, depending on entry setting. Tailored interventions are needed to address structural care disparities, complex patient needs, and improve treatment outcomes.",
+        "source": "American Journal Of Epidemiology",
+        "issn": "0002-9262",
+        "date": "2026-12-30",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
+        "fetched_from": "crossref"
+      },
+      {
         "id": "doi:10.1111/jgs.70894",
         "doi": "10.1111/jgs.70894",
         "url": "https://doi.org/10.1111/jgs.70894",
@@ -122224,6 +123065,26 @@
           "agingHealth"
         ],
         "firstSeen": "2026-12-29",
+        "fetched_from": "crossref"
+      },
+      {
+        "id": "doi:10.1097/ede.0000000000002078",
+        "doi": "10.1097/ede.0000000000002078",
+        "url": "https://doi.org/10.1097/ede.0000000000002078",
+        "title": "Re: Sharing Software Code: Why Put Off Until Tomorrow What We Can Do Today?",
+        "authors": [
+          "Neal D. Goldstein"
+        ],
+        "abstract": "",
+        "source": "Epidemiology",
+        "issn": "1044-3983",
+        "date": "2026-12-28",
+        "subjects": [],
+        "domains": [
+          "agingHealth",
+          "healthReform"
+        ],
+        "firstSeen": "2026-12-31",
         "fetched_from": "crossref"
       },
       {
@@ -222973,9 +223834,9 @@
   },
   "totals": {
     "socialSecurity": 1673,
-    "elderCare": 1498,
-    "healthReform": 2169,
-    "agingHealth": 3244,
+    "elderCare": 1503,
+    "healthReform": 2196,
+    "agingHealth": 3251,
     "socialWork": 756
   },
   "feeds_ok": 41
